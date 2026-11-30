@@ -2,16 +2,16 @@
 
 Sito statico con teoria ed esercizi svolti, pubblicato con GitHub Pages.
 
-- `index.html`: home del corso; `gravitazione/`: lezioni, verifica e formulario.
+- `index.html`: home del corso; `gravitazione/` e `onde/`: lezioni, verifica e formulario di ogni unità.
 - `assets/style.css`: stile comune, con i colori dei riquadri del corso di Fisica per Medicina.
 - `figure/src/figure.tex`: figure e grafici in TikZ/pgfplots, convertiti in SVG in `assets/fig/`.
-- `tools/numeri.py`: calcola tutti i risultati degli esercizi.
+- `tools/numeri.py` e `tools/numeri_onde.py`: calcolano tutti i risultati degli esercizi.
 
 ## Figure
 
 ```
 cd figure && pdflatex -output-directory build src/figure.tex
-for i in $(seq 1 11); do pdftocairo -svg -f $i -l $i build/figure.pdf ../assets/fig/f$(printf %02d $i).svg; done
+for i in $(seq 1 23); do pdftocairo -svg -f $i -l $i build/figure.pdf ../assets/fig/f$(printf %02d $i).svg; done
 ```
 
 ## Controlli prima del deploy

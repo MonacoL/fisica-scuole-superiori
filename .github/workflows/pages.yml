@@ -33,7 +33,7 @@ jobs:
       - name: Prepara il sito
         run: |
           mkdir _site
-          cp -r index.html .nojekyll assets gravitazione _site/
+          cp -r index.html .nojekyll assets gravitazione onde _site/
       - uses: actions/upload-pages-artifact@v5
         with:
           path: _site

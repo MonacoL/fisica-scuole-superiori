@@ -1,0 +1,3 @@
+# Esercizi originali, numeri da script, materiale dello studente fuori da git
+
+Il materiale dello studente (foto del libro di testo, verifiche della scuola) serve solo a capire il programma: il sito usa la sua stessa successione di argomenti ma testi, figure ed esercizi sono scritti da capo, e le cartelle `materiale_*` sono in `.gitignore`. Copiare esempi e dati del libro sarebbe stato più rapido, ma il sito è pubblico su GitHub Pages e il libro è protetto dal diritto d'autore. Ogni numero che compare in un risultato o in una soluzione viene da `tools/numeri*.py`, così una correzione si fa in un posto solo e i passaggi intermedi restano coerenti con il risultato finale.
