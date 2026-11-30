@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verifica sulle onde</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Onde e suono</a> / Verifica</div>
+<h1>Verifica finale sulle onde</h1>
+<p class="sub">Otto domande di teoria e tredici problemi su tutta l’unità, con due compiti di prova da un’ora e da due ore.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#compiti">Compiti di prova</a><a href="#teoria">Domande</a><a href="#grandezze">Grandezze</a><a href="#corde">Corde</a><a href="#equazione">Equazione</a><a href="#suono">Suono e terremoti</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="box attenzione"><div class="bt">Come usarla</div><div class="bb">
+<p>Prova a rispondere senza guardare la teoria, poi apri il risultato. Se il tuo è diverso, rifai il calcolo prima di aprire la soluzione svolta. Nelle domande di teoria il link “Ripassa” porta alla parte della lezione da rileggere.</p>
+<p>Dati: velocità del suono nell’aria 340 m/s, velocità della luce \(3{,}00\cdot10^8\) m/s. Nelle equazioni \(x\) e \(y\) sono in metri e \(t\) in secondi. Le formule sono nel <a href="formulario.html">formulario</a>.</p>
+</div></div>
+
+<h2 id="compiti">Compiti di prova</h2>
+<p>Per allenarti nelle condizioni di un compito in classe, fai di seguito gli esercizi di uno dei due compiti, senza formulario e con il tempo misurato; puoi usare solo la calcolatrice. Correggi solo alla fine.</p>
+<div class="cards">
+<div class="card"><span class="k">1 ora</span><h3>Compito breve</h3><p>Domande <a href="#a1">A1</a> e <a href="#a3">A3</a>; problemi <a href="#b1">B1</a>, <a href="#b5">B5</a> e <a href="#b8">B8</a>.</p></div>
+<div class="card"><span class="k">2 ore</span><h3>Compito completo</h3><p>Domande <a href="#a1">A1</a>, <a href="#a3">A3</a>, <a href="#a5">A5</a> e <a href="#a8">A8</a>; problemi <a href="#b1">B1</a>, <a href="#b5">B5</a>, <a href="#b6">B6</a>, <a href="#b7">B7</a>, <a href="#b8">B8</a> e <a href="#b9">B9</a>.</p></div>
+</div>
+<p>In un compito conta anche come scrivi: parti dalla formula generale, ricava l’incognita in simboli e sostituisci i numeri solo alla fine, con le unità di misura.</p>
+<div class="box attenzione"><div class="bt">Errori frequenti nei compiti</div><div class="bb">
+<ul>
+<li>Confondere la velocità dell’onda con la velocità dei punti del mezzo, che oscillano sul posto.</li>
+<li>Prendere come ampiezza la distanza tra cresta e ventre, che invece vale \(2A\).</li>
+<li>Leggere un periodo su un grafico in funzione di \(x\), o una lunghezza d’onda su un grafico in funzione di \(t\).</li>
+<li>Lasciare la massa della corda in grammi, o usare la massa totale invece della densità lineare \(\mu=\dfrac{m}{L}\).</li>
+<li>Pensare che cambiando la frequenza cambi la velocità dell’onda: su un mezzo fissato cambia la lunghezza d’onda.</li>
+<li>Calcolare il seno di una fase con la calcolatrice in gradi. Dimenticare che l’eco percorre la distanza due volte.</li>
+</ul>
+</div></div>
+
+<h2 id="teoria">Parte A: domande di teoria</h2>
+
+<div class="ex" id="a1"><div class="head"><span class="n">A1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Che differenza c’è tra un’onda trasversale e un’onda longitudinale? Fai un esempio di ciascuna.</p>
+<details class="ris"><summary>Risultato</summary>Nella trasversale le particelle oscillano perpendicolarmente alla direzione di propagazione, nella longitudinale parallelamente. Esempi: corda di chitarra; suono.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Si confronta il moto delle particelle del mezzo con la direzione in cui l’onda avanza. In un’onda trasversale sono perpendicolari: i punti di una corda vanno su e giù mentre l’onda corre lungo la corda (anche le onde S dei terremoti). In un’onda longitudinale sono paralleli: le molecole d’aria vanno avanti e indietro lungo la direzione del suono, formando compressioni e rarefazioni (anche le onde P). <a href="1-tipi-di-onde.html#trasversali">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a2"><div class="head"><span class="n">A2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un’onda trasporta materia? Trasporta energia? Spiega con un esempio.</p>
+<details class="ris"><summary>Risultato</summary>Trasporta energia ma non materia.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Ogni particella del mezzo oscilla attorno alla sua posizione di equilibrio e, passata l’onda, ci torna. Quello che viaggia è la perturbazione, con la sua energia. Una foglia su uno stagno sale e scende al passaggio delle onde ma resta circa dov’è; l’energia invece arriva fino alla riva. <a href="1-tipi-di-onde.html#perturbazione">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a3"><div class="head"><span class="n">A3</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Definisci ampiezza, lunghezza d’onda, periodo e frequenza di un’onda periodica. Su quale grafico leggi la lunghezza d’onda e su quale il periodo?</p>
+<details class="ris"><summary>Risultato</summary>\(\lambda\) sul grafico spaziale (\(y\) in funzione di \(x\)), \(T\) sul grafico temporale (\(y\) in funzione di \(t\)).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ul><li>Ampiezza \(A\): spostamento massimo dalla posizione di equilibrio.</li>
+<li>Lunghezza d’onda \(\lambda\): distanza tra due creste vicine; si legge sulla “fotografia” dell’onda, \(y\) in funzione di \(x\).</li>
+<li>Periodo \(T\): tempo di un’oscillazione completa di un punto; si legge sul grafico \(y\) in funzione di \(t\).</li>
+<li>Frequenza \(f=\dfrac{1}{T}\): oscillazioni al secondo, in hertz.</li></ul>
+<p><a href="2-onde-periodiche.html#spazio">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a4"><div class="head"><span class="n">A4</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una corda tesa produci un’onda e poi raddoppi la frequenza con cui muovi l’estremo. Che cosa succede alla velocità e alla lunghezza d’onda? E se invece raddoppi la tensione?</p>
+<details class="ris"><summary>Risultato</summary>Frequenza doppia: \(v\) uguale, \(\lambda\) dimezzata. Tensione doppia: \(v\) moltiplicata per \(\sqrt2\approx1{,}41\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>La velocità dipende solo dalla corda e dalla tensione, \(v=\sqrt{\dfrac{F}{\mu}}\). Se cambi solo la frequenza, \(v\) resta uguale e da \(\lambda=\dfrac{v}{f}\) la lunghezza d’onda si dimezza. Se raddoppi \(F\), la velocità diventa \(\sqrt2\) volte più grande. <a href="2-onde-periodiche.html#corda">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a5"><div class="head"><span class="n">A5</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Spiega come un altoparlante produce un suono e perché sulla Luna due astronauti senza radio non si sentirebbero parlare.</p>
+<details class="ris"><summary>Risultato</summary>La membrana che vibra crea compressioni e rarefazioni nell’aria; sulla Luna non c’è aria che le trasmetta.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Quando la membrana va avanti comprime l’aria davanti a sé (compressione); quando torna indietro lascia una zona a pressione più bassa (rarefazione). Queste zone si propagano a circa 340 m/s: è l’onda sonora, longitudinale. Il suono è un’onda meccanica e ha bisogno di un mezzo: sulla Luna non c’è atmosfera, quindi tra i due caschi il suono non passa. <a href="3-equazione-suono.html#suono">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a6"><div class="head"><span class="n">A6</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Che cosa sono le onde P e le onde S? Quali arrivano prima a un sismografo, e quali non attraversano i liquidi?</p>
+<details class="ris"><summary>Risultato</summary>P longitudinali, S trasversali. Arrivano prima le P; le S non attraversano i liquidi.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Sono le onde sismiche che partono da un terremoto. Le onde P comprimono e dilatano la roccia nella direzione di propagazione (longitudinali) e sono le più veloci, quindi arrivano per prime. Le onde S spostano la roccia di lato (trasversali); un liquido non riporta indietro le particelle spostate di lato, e le S non lo attraversano. <a href="1-tipi-di-onde.html#sismiche">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a7"><div class="head"><span class="n">A7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Nell’equazione \(y=A\sin\left(2\pi ft\mp\dfrac{2\pi x}{\lambda}\right)\), come capisci il verso di propagazione? Che cosa rappresenta il termine \(\dfrac{x}{v}\) che compare riscrivendo la fase?</p>
+<details class="ris"><summary>Risultato</summary>Segno meno verso \(+x\), segno più verso \(-x\). \(\dfrac{x}{v}\) è il ritardo con cui il punto \(x\) ripete il moto dell’origine.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Con \(\lambda f=v\) la fase diventa \(2\pi f\left(t-\dfrac{x}{v}\right)\): il punto in \(x\) fa quello che faceva l’origine un tempo \(\dfrac{x}{v}\) prima, cioè il tempo che l’onda impiega ad arrivare fin lì. Questo succede se l’onda va verso \(+x\), e corrisponde al segno meno. Con il segno più il ritardo diventa un anticipo: l’onda arriva prima in \(x\) e poi nell’origine, cioè va verso \(-x\). <a href="3-equazione-suono.html#equazione">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a8"><div class="head"><span class="n">A8</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Che cos’è un fronte d’onda? Che differenza c’è tra un’onda sferica e un’onda piana?</p>
+<details class="ris"><summary>Risultato</summary>Un insieme di punti vicini con la stessa fase. Sferica: fronti sferici attorno a una sorgente piccola. Piana: fronti piani e paralleli, come diventano lontano dalla sorgente.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>In tutti i punti di un fronte d’onda lo spostamento è lo stesso in ogni istante. Lo scoppio di un petardo produce fronti sferici che si allargano dalla sorgente (sulla superficie dell’acqua, circolari). Molto lontano dalla sorgente, in una regione piccola, quei fronti sono quasi piatti e paralleli: è un’onda piana. <a href="3-equazione-suono.html#fronti">Ripassa</a>.</p>
+</details></div>
+
+<h2 id="grandezze">Parte B: problemi</h2>
+<h3>Grandezze di un’onda</h3>
+
+<div class="ex" id="b1"><div class="head"><span class="n">B1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>In una piscina un galleggiante sale e scende 10 volte in 6,0 s mentre passano le onde. La distanza tra due creste vicine è 0,54 m.</p>
+<ul class="req"><li>Calcola frequenza e periodo delle onde.</li><li>Con che velocità si propagano?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(f=1{,}67\) Hz, \(T=0{,}60\) s; \(v=0{,}90\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f=\dfrac{10}{6{,}0\ \text{s}}=1{,}67\) Hz; \(T=\dfrac{6{,}0}{10}=0{,}60\) s.</li>
+<li>\(v=\dfrac{\lambda}{T}=\dfrac{0{,}54}{0{,}60}=0{,}90\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="b2"><div class="head"><span class="n">B2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due diapason emettono suoni a 256 Hz e a 2048 Hz.</p>
+<ul class="req"><li>Calcola le lunghezze d’onda dei due suoni nell’aria.</li></ul>
+<details class="ris"><summary>Risultato</summary>1,33 m e 0,166 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\lambda=\dfrac{v}{f}=\dfrac{340}{256}=1{,}33\) m.</li>
+<li>\(\lambda=\dfrac{340}{2048}=0{,}166\) m. La frequenza è 8 volte più grande, la lunghezza d’onda 8 volte più piccola.</li></ol>
+</details></div>
+
+<div class="ex" id="b3"><div class="head"><span class="n">B3</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una stazione radio trasmette a 96 MHz.</p>
+<ul class="req"><li>Quanto è lunga l’onda?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\lambda=3{,}1\) m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(96\) MHz \(=9{,}6\cdot10^7\) Hz.</li>
+<li>\(\lambda=\dfrac{c}{f}=\dfrac{3{,}00\cdot10^8}{9{,}6\cdot10^7}=3{,}1\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="b4"><div class="head"><span class="n">B4</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una corda passa un’onda con ampiezza 4,0 cm, frequenza 1,5 Hz e lunghezza d’onda 2,0 m.</p>
+<ul class="req"><li>Che strada percorre un punto della corda in 10 s?</li><li>Di quanto avanza l’onda nello stesso tempo?</li></ul>
+<details class="ris"><summary>Risultato</summary>Il punto percorre 2,4 m su e giù; l’onda avanza di 30 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>In un’oscillazione il punto percorre \(4A=16\) cm. In 10 s le oscillazioni sono \(1{,}5\cdot10=15\): \(15\cdot16=240\) cm \(=2{,}4\) m, sempre attorno alla stessa posizione.</li>
+<li>\(v=\lambda f=2{,}0\cdot1{,}5=3{,}0\) m/s; in 10 s l’onda avanza di 30 m.</li></ol>
+</details></div>
+
+<h3 id="corde">Onde su una corda</h3>
+
+<div class="ex" id="b5"><div class="head"><span class="n">B5</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una corda lunga 60 cm ha massa 4,8 g ed è tesa con una forza di 120 N.</p>
+<ul class="req"><li>Calcola la densità lineare e la velocità delle onde.</li><li>Quanto tempo impiega un impulso a percorrere la corda?</li><li>Con quale tensione la velocità sarebbe 150 m/s?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\mu=8{,}0\cdot10^{-3}\) kg/m, \(v=122\) m/s; 4,9 ms; 180 N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\mu=\dfrac{m}{L}=\dfrac{4{,}8\cdot10^{-3}}{0{,}60}=8{,}0\cdot10^{-3}\) kg/m.</li>
+<li>\(v=\sqrt{\dfrac{120}{8{,}0\cdot10^{-3}}}=\sqrt{1{,}5\cdot10^4}=122\) m/s.</li>
+<li>\(t=\dfrac{L}{v}=\dfrac{0{,}60}{122}=4{,}9\cdot10^{-3}\) s \(=4{,}9\) ms.</li>
+<li>\(F=\mu v^2=8{,}0\cdot10^{-3}\cdot150^2=180\) N.</li></ol>
+</details></div>
+
+<div class="ex" id="b6"><div class="head"><span class="n">B6</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una corda con densità lineare \(3{,}0\cdot10^{-3}\) kg/m è tesa con una forza di 200 N e il suo estremo viene fatto vibrare a 330 Hz.</p>
+<ul class="req"><li>Calcola la velocità delle onde e la lunghezza d’onda.</li><li>Quanto diventa la velocità se la tensione quadruplica?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(v=258\) m/s, \(\lambda=0{,}782\) m; con tensione quadrupla \(v=516\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(v=\sqrt{\dfrac{200}{3{,}0\cdot10^{-3}}}=\sqrt{6{,}67\cdot10^4}=258\) m/s.</li>
+<li>\(\lambda=\dfrac{v}{f}=\dfrac{258}{330}=0{,}782\) m.</li>
+<li>Tensione \(\times4\), velocità \(\times\sqrt4=\times2\): \(v=516\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="b7"><div class="head"><span class="n">B7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una corda con densità lineare \(6{,}0\cdot10^{-3}\) kg/m un impulso percorre 1,5 m in 0,060 s.</p>
+<ul class="req"><li>Con quale forza è tesa la corda?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(F=3{,}8\) N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(v=\dfrac{1{,}5}{0{,}060}=25\) m/s.</li>
+<li>\(F=\mu v^2=6{,}0\cdot10^{-3}\cdot25^2=3{,}75\) N, cioè 3,8 N con due cifre significative.</li></ol>
+</details></div>
+
+<h3 id="equazione">Equazione d’onda</h3>
+
+<div class="ex" id="b8"><div class="head"><span class="n">B8</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un’onda è descritta da \(y=0{,}015\sin\left(20\pi t-5{,}0\pi x\right)\).</p>
+<ul class="req"><li>Trova ampiezza, frequenza, periodo, lunghezza d’onda, velocità e verso di propagazione.</li><li>Calcola lo spostamento del punto \(x=0{,}10\) m all’istante \(t=0{,}050\) s.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(A=1{,}5\) cm, \(f=10\) Hz, \(T=0{,}10\) s, \(\lambda=0{,}40\) m, \(v=4{,}0\) m/s verso \(+x\); \(y=1{,}5\) cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(2\pi f=20\pi\Rightarrow f=10\) Hz, \(T=0{,}10\) s. \(\dfrac{2\pi}{\lambda}=5{,}0\pi\Rightarrow\lambda=0{,}40\) m.</li>
+<li>\(v=\lambda f=4{,}0\) m/s; segno meno, verso \(+x\).</li>
+<li>Fase: \(20\pi\cdot0{,}050-5{,}0\pi\cdot0{,}10=\pi-0{,}5\pi=\dfrac{\pi}{2}\); \(y=0{,}015\sin\dfrac{\pi}{2}=0{,}015\) m: il punto è su una cresta.</li></ol>
+</details></div>
+
+<div class="ex" id="b9"><div class="head"><span class="n">B9</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Al largo, le onde del mare hanno ampiezza 0,30 m, lunghezza d’onda 24 m e velocità 6,0 m/s, verso le \(x\) positive. Nell’origine \(y=0\) per \(t=0\).</p>
+<ul class="req"><li>Calcola il periodo.</li><li>Scrivi l’equazione dell’onda.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(T=4{,}0\) s; \(y=0{,}30\sin\left(0{,}50\pi t-\dfrac{2\pi x}{24}\right)\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(T=\dfrac{\lambda}{v}=\dfrac{24}{6{,}0}=4{,}0\) s, quindi \(f=0{,}25\) Hz.</li>
+<li>\(2\pi f=0{,}50\pi\). Verso \(+x\), segno meno: \(y=0{,}30\sin\left(0{,}50\pi t-\dfrac{2\pi x}{24}\right)\).</li></ol>
+</details></div>
+
+<div class="ex" id="b10"><div class="head"><span class="n">B10</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un’onda ha lunghezza d’onda 1,2 m. Due punti distano 0,30 m.</p>
+<ul class="req"><li>Quanto vale la loro differenza di fase?</li><li>A che distanza minima dal primo punto se ne trova uno in opposizione di fase?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\Delta\varphi=\dfrac{\pi}{2}\); 0,60 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\Delta\varphi=\dfrac{2\pi\cdot0{,}30}{1{,}2}=\dfrac{\pi}{2}\).</li>
+<li>Opposizione di fase: \(\Delta\varphi=\pi\), cioè \(\Delta x=\dfrac{\lambda}{2}=0{,}60\) m.</li></ol>
+</details></div>
+
+<h3 id="suono">Suono e terremoti</h3>
+
+<div class="ex" id="b11"><div class="head"><span class="n">B11</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Durante un temporale conti 4,5 s tra il lampo e il tuono.</p>
+<ul class="req"><li>Quanto è lontano il fulmine?</li></ul>
+<details class="ris"><summary>Risultato</summary>1530 m, circa 1,5 km.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>La luce arriva quasi subito; il ritardo è del suono.</li>
+<li>\(d=340\cdot4{,}5=1530\) m. Con la regola dei 3 secondi: \(\dfrac{4{,}5}{3}=1{,}5\) km.</li></ol>
+</details></div>
+
+<div class="ex" id="b12"><div class="head"><span class="n">B12</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Gridi dentro un pozzo vuoto e senti l’eco dal fondo dopo 0,40 s.</p>
+<ul class="req"><li>Quanto è profondo il pozzo?</li></ul>
+<details class="ris"><summary>Risultato</summary>68 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Andata e ritorno: \(2d=340\cdot0{,}40=136\) m.</li>
+<li>\(d=68\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="b13"><div class="head"><span class="n">B13</span><span class="lvl" data-l="livello 3"></span></div>
+<p>In una zona le onde P viaggiano a 7,0 km/s e le onde S a 4,0 km/s. Un sismografo registra le onde S 30 s dopo le onde P.</p>
+<ul class="req"><li>A che distanza è avvenuto il terremoto?</li><li>Quanto tempo dopo la scossa sono arrivate le onde P?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(d=280\) km; le P arrivano dopo 40 s (le S dopo 70 s).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\Delta t=d\left(\dfrac{1}{v_S}-\dfrac{1}{v_P}\right)\), con \(\dfrac{1}{4{,}0\cdot10^3}-\dfrac{1}{7{,}0\cdot10^3}=1{,}07\cdot10^{-4}\) s/m.</li>
+<li>\(d=\dfrac{30}{1{,}07\cdot10^{-4}}=2{,}8\cdot10^5\) m \(=280\) km.</li>
+<li>\(t_P=\dfrac{2{,}8\cdot10^5}{7{,}0\cdot10^3}=40\) s; controllo: \(t_S=\dfrac{2{,}8\cdot10^5}{4{,}0\cdot10^3}=70\) s, differenza 30 s.</li></ol>
+</details></div>
+
+<div class="pager"><a href="3-equazione-suono.html">Indietro: lezione 3</a><a href="formulario.html">Avanti: formulario</a></div>
+</main>
+<footer>Fisica per le superiori, unità sulle onde e il suono</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

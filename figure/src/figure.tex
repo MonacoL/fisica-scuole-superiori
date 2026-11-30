@@ -126,4 +126,142 @@
 \node[esempio,font=\small,anchor=west] at (-0.4,4.3) {parabola, $E=0$};
 \node[attenzione,font=\small,anchor=west] at (0.2,3.5) {iperbole, $E>0$};
 \end{tikzpicture}\end{preview}
+% ===== Onde e suono =====
+% 12 impulso su una corda
+\begin{preview}\begin{tikzpicture}[yscale=1]
+\foreach \c/\r/\lab in {2/0/A,4/-1.6/B,6/-3.2/C}{
+ \begin{scope}[shift={(0,\r)}]
+ \node[font=\small\bfseries,formula] at (-0.6,0.2) {\lab};
+ \draw[thick,domain=0:8.5,samples=120] plot (\x,{0.7*exp(-((\x-\c)/0.55)^2)});
+ \draw[freccia,attenzione] (\c-0.3,1.0)--(\c+0.7,1.0);
+ \fill[esempio] (4,{0.7*exp(-((4-\c)/0.55)^2)}) circle (0.09);
+ \end{scope}}
+\draw[esempio,<->,thick] (4.35,-1.55)--(4.35,-0.95);
+\node[esempio,font=\small,anchor=west] at (4.5,-1.15) {il punto segnato sale e scende};
+\node[attenzione,font=\small,anchor=west] at (2.8,1.0) {l'impulso avanza};
+\draw[gray,dashed] (4,-3.5)--(4,1.2);
+\end{tikzpicture}\end{preview}
+% 13 trasversale e longitudinale con le particelle del mezzo
+\begin{preview}\begin{tikzpicture}
+\def\lam{4}
+\begin{scope}
+\node[anchor=west,font=\small\bfseries] at (0,2.25) {onda trasversale (come le onde S)};
+\foreach \i in {0,...,24}{\foreach \j in {0,...,3}{
+ \pgfmathsetmacro{\xx}{\i*0.33}\pgfmathsetmacro{\yy}{\j*0.45+0.3*sin(360*\xx/\lam)}
+ \ifnum\i=9 \fill[esempio] (\xx,\yy) circle (0.07); \else \fill[formula] (\xx,\yy) circle (0.05); \fi}}
+\draw[esempio,<->,thick] (2.97,-0.62)--(2.97,-0.02);
+\draw[freccia,attenzione] (5.2,-0.55)--(7.4,-0.55) node[right,font=\small] {propagazione};
+\end{scope}
+\begin{scope}[shift={(0,-3.7)}]
+\node[anchor=west,font=\small\bfseries] at (0,2.25) {onda longitudinale (come le onde P e il suono)};
+\foreach \i in {0,...,24}{\foreach \j in {0,...,3}{
+ \pgfmathsetmacro{\xx}{\i*0.33+0.3*sin(360*\i*0.33/\lam)}\pgfmathsetmacro{\yy}{\j*0.45}
+ \ifnum\i=9 \fill[esempio] (\xx,\yy) circle (0.07); \else \fill[formula] (\xx,\yy) circle (0.05); \fi}}
+\draw[esempio,<->,thick] (2.65,-0.35)--(3.35,-0.35);
+\draw[freccia,attenzione] (5.2,-0.55)--(7.4,-0.55) node[right,font=\small] {propagazione};
+\end{scope}
+\node[esempio,font=\small,anchor=west] at (0,-4.65) {in arancione: una colonna di particelle e il loro moto};
+\end{tikzpicture}\end{preview}
+% 14 molla longitudinale: compressioni e rarefazioni (lambda = 3, cioe' 120 gradi per unita')
+\begin{preview}\begin{tikzpicture}
+\foreach \i in {0,...,60}{\pgfmathsetmacro{\xx}{\i*0.15+0.35*sin(120*(\i*0.15))}
+ \draw[thick] (\xx,0)--(\xx,0.8);}
+\draw[thick] (-0.1,0.4)--(9.4,0.4);
+\foreach \c in {1.5,4.5,7.5}{\draw[attenzione,decorate,decoration={brace,amplitude=4pt}] (\c-0.45,0.95)--(\c+0.45,0.95);
+ \node[attenzione,font=\scriptsize] at (\c,1.35) {compressione};}
+\foreach \c in {3,6}{\draw[formula,decorate,decoration={brace,amplitude=4pt,mirror}] (\c-0.6,-0.15)--(\c+0.6,-0.15);
+ \node[formula,font=\scriptsize] at (\c,-0.55) {rarefazione};}
+\draw[<->,thick] (1.5,-1.05)--(4.5,-1.05) node[midway,below,font=\small] {lunghezza d'onda $\lambda$};
+\draw[gray,dashed] (1.5,-1.15)--(1.5,0); \draw[gray,dashed] (4.5,-1.15)--(4.5,0);
+\draw[freccia,attenzione] (7,-1.05)--(9,-1.05) node[midway,below,font=\small] {propagazione};
+\end{tikzpicture}\end{preview}
+% 15 onde superficiali
+\begin{preview}\begin{tikzpicture}
+\fill[terra,opacity=.18] plot[domain=0:10,samples=100] (\x,{0.4*sin(\x*72)}) -- (10,-3.2) -- (0,-3.2) -- cycle;
+\draw[formula,very thick,domain=0:10,samples=100] plot (\x,{0.4*sin(\x*72)});
+\draw[gray,dashed] (0,0)--(10,0);
+\foreach \x in {1.25,3.75,6.25,8.75}{
+ \foreach \d/\r in {0/0.4,-1.1/0.22,-2.1/0.11}{\draw[attenzione,thick,-{Stealth[length=1.5mm]}] (\x+\r,\d) arc (0:-330:\r);}}
+\node[font=\small,anchor=west] at (10.2,0) {superficie};
+\node[font=\small,anchor=west,align=left] at (10.2,-1.6) {i cerchi diventano\\più piccoli\\con la profondità};
+\draw[freccia,attenzione] (3,1.0)--(5,1.0) node[right,font=\small] {propagazione};
+\end{tikzpicture}\end{preview}
+% 16 rappresentazione spaziale
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=11cm,height=5.5cm,xmin=0,xmax=2.75,ymin=-1.5,ymax=2.0,axis lines=middle,grid=none,xtick=\empty,ytick=\empty,xlabel={$x$},ylabel={$y$},xlabel style={anchor=west},ylabel style={anchor=south}]
+\fill[esempio,opacity=.15] (axis cs:0.75,-1.5) rectangle (axis cs:1.75,2.0);
+\addplot[formula,very thick,domain=0:2.7,samples=200] {-sin(deg(2*pi*x))};
+\draw[<->,thick] (axis cs:0.75,1.55)--(axis cs:1.75,1.55) node[midway,above,font=\small] {lunghezza d'onda $\lambda$};
+\draw[<->,thick,attenzione] (axis cs:2.75-0.03,0)--(axis cs:2.75-0.03,1) node[midway,left,font=\small] {$A$};
+\node[font=\small,esempio,anchor=east] at (axis cs:0.7,1.05) {cresta};
+\node[font=\small,esempio,anchor=north] at (axis cs:1.25,-1.0) {ventre};
+\fill[esempio] (axis cs:0.75,1) circle (2pt); \fill[esempio] (axis cs:1.25,-1) circle (2pt);
+\end{axis}\end{tikzpicture}\end{preview}
+% 17 rappresentazione temporale
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=11cm,height=5.5cm,xmin=0,xmax=2.75,ymin=-1.5,ymax=2.0,axis lines=middle,grid=none,xtick=\empty,ytick=\empty,xlabel={$t$},ylabel={$y$},xlabel style={anchor=west},ylabel style={anchor=south}]
+\fill[esempio,opacity=.15] (axis cs:0.25,-1.5) rectangle (axis cs:1.25,2.0);
+\addplot[attenzione,very thick,domain=0:2.7,samples=200] {sin(deg(2*pi*x))};
+\draw[<->,thick] (axis cs:0.25,1.55)--(axis cs:1.25,1.55) node[midway,above,font=\small] {periodo $T$};
+\draw[<->,thick,formula] (axis cs:2.25,0)--(axis cs:2.25,1) node[midway,left,font=\small] {$A$};
+\end{axis}\end{tikzpicture}\end{preview}
+% 18 velocità su una corda in funzione della tensione
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=10cm,height=6cm,xlabel={tensione $F$ (N)},ylabel={velocità $v$ (m/s)},xmin=0,xmax=210,ymin=0,ymax=170]
+\addplot[formula,very thick,domain=0:205,samples=120] {sqrt(x/0.008)};
+\addplot[only marks,mark=*,esempio,nodes near coords,point meta=explicit symbolic,every node near coord/.style={font=\scriptsize,black,anchor=north west}] coordinates {(20,50)[20 N: 50 m/s] (80,100)[80 N: 100 m/s] (180,150)[180 N: 150 m/s]};
+\end{axis}\end{tikzpicture}\end{preview}
+% 19 istantanee a quarti di periodo
+\begin{preview}\begin{tikzpicture}
+\foreach \t/\lab [count=\k from 0] in {0/{t=0},0.25/{t=\tfrac14T},0.5/{t=\tfrac12T},0.75/{t=\tfrac34T},1/{t=T}}{
+ \begin{scope}[shift={(0,-1.45*\k)}]
+ \draw[->,gray] (-0.1,0)--(8.4,0) node[right,font=\scriptsize] {$x$};
+ \draw[gray] (0,-0.6)--(0,0.6);
+ \draw[formula,very thick,domain=0:8,samples=160] plot (\x,{0.5*sin(360*(\t-\x/4))});
+ \pgfmathsetmacro{\xc}{4*(0.75+\t)}
+ \fill[esempio] (\xc,0.5) circle (0.09);
+ \pgfmathsetmacro{\yo}{0.5*sin(360*\t)}
+ \fill[attenzione] (0,\yo) circle (0.09);
+ \node[font=\small,anchor=west] at (8.8,0) {$\lab$};
+ \end{scope}}
+\draw[esempio,->,thick] (3,0.85)--(7,0.85) node[right,font=\scriptsize,align=left] {la cresta\\avanza};
+\end{tikzpicture}\end{preview}
+% 20 fronti d'onda
+\begin{preview}\begin{tikzpicture}
+\fill[formula] (0,0) circle (0.09);
+\foreach \r in {0.5,1.0,...,2.5}{\draw[formula,thick] (0,0) circle (\r);}
+\draw[freccia,attenzione] (0,0)--(35:3.1);
+\node[font=\small] at (0,-3) {fronti d'onda sferici};
+\foreach \x in {5,5.5,...,7}{\draw[formula,thick] (\x,-2.3)--(\x,2.3);}
+\draw[freccia,attenzione] (4.6,0)--(7.6,0);
+\node[font=\small] at (6,-3) {fronti d'onda piani};
+\end{tikzpicture}\end{preview}
+% 21 altoparlante e onda sonora
+\begin{preview}\begin{tikzpicture}
+\def\lam{3}
+\pgfmathsetseed{7}
+\fill[gray!60] (-0.9,0.35) rectangle (-0.5,1.45); \fill[gray!40] (-0.5,0.35)--(-0.1,0)--(-0.1,1.8)--(-0.5,1.45)--cycle;
+\draw (-0.05,0)--(9.2,0); \draw (-0.05,1.8)--(9.2,1.8);
+\foreach \i in {0,...,90}{\pgfmathsetmacro{\xb}{\i*0.1}\pgfmathsetmacro{\xx}{\xb+0.35*sin(360*\xb/\lam)}
+ \foreach \j in {1,...,7}{\pgfmathsetmacro{\yy}{0.1+1.6*rnd}\fill[formula] (\xx,\yy) circle (0.028);}}
+\begin{scope}[shift={(0,-2.6)}]
+\draw[->] (0,0)--(9.3,0) node[right,font=\scriptsize] {$x$};
+\draw[->] (0,-1)--(0,1.2) node[above,font=\scriptsize] {pressione};
+\draw[gray,dashed] (0,0)--(9,0);
+\draw[attenzione,very thick,domain=0:9,samples=150] plot (\x,{-0.8*cos(360*\x/\lam)});
+\node[font=\scriptsize,gray,anchor=west] at (9.3,-0.35) {pressione normale};
+\end{scope}
+\foreach \c in {1.5,4.5,7.5}{\draw[gray,dashed] (\c,-1.8)--(\c,1.8); \node[font=\scriptsize,attenzione] at (\c,2.1) {compressione};}
+\draw[<->,thick] (1.5,-4)--(4.5,-4) node[midway,below,font=\small] {$\lambda$};
+\end{tikzpicture}\end{preview}
+% 22 esercizio: grafico spaziale con i numeri
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=11cm,height=5.5cm,xlabel={$x$ (m)},ylabel={$y$ (cm)},xmin=0,xmax=2,ymin=-4,ymax=4,xtick={0,0.2,...,2.0},ytick={-4,-3,...,4},grid=both,minor tick num=1,minor grid style={gray!12},axis lines=left,xticklabel style={/pgf/number format/use comma}]
+\addplot[formula,very thick,domain=0:2,samples=200] {-3*sin(deg(2*pi*x/0.8))};
+\end{axis}\end{tikzpicture}\end{preview}
+% 23 esercizio: grafico temporale con i numeri
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=11cm,height=5.5cm,xlabel={$t$ (s)},ylabel={$y$ (cm)},xmin=0,xmax=0.8,ymin=-3,ymax=3,xtick={0,0.1,...,0.8},ytick={-3,-2,...,3},grid=both,minor tick num=1,minor grid style={gray!12},axis lines=left,xticklabel style={/pgf/number format/use comma,/pgf/number format/fixed}]
+\addplot[attenzione,very thick,domain=0:0.8,samples=200] {2*sin(deg(2*pi*x/0.25))};
+\end{axis}\end{tikzpicture}\end{preview}
 \end{document}

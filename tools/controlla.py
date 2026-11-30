@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ESCLUSI = {"materiale_gravitazione", "figure", "tools", "docs", ".git"}
+ESCLUSI = {"materiale_gravitazione", "materiale_nuovo", "figure", "tools", "docs", ".git"}
 CDN_OK = ("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/",)
 # Tracce del piano di lezione per il docente che non devono finire nel sito per gli studenti.
 VOCE_DOCENTE = re.compile(r"\b(ragazzo|fagli|chiedi|libro|scheda|venerd[iì]|sabato|marted[iì]|lavagna)\b|es\. \d", re.I)

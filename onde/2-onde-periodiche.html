@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onde periodiche</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Onde e suono</a> / Lezione 2</div>
+<h1>Lezione 2: le onde periodiche</h1>
+<p class="sub">Ampiezza, lunghezza d’onda, periodo e frequenza; la relazione \(v=\lambda f\) e la velocità delle onde su una corda.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#periodiche">Onde periodiche</a><a href="#spazio">Nello spazio</a><a href="#tempo">Nel tempo</a><a href="#velocita">Velocità</a><a href="#corda">Corde</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>leggere su un grafico l’ampiezza, la lunghezza d’onda e il periodo di un’onda;</li>
+<li>usare \(f=\dfrac{1}{T}\) e \(v=\dfrac{\lambda}{T}=\lambda f\);</li>
+<li>calcolare la velocità di un’onda su una corda con \(v=\sqrt{\dfrac{F}{\mu}}\) e prevedere come cambia se cambi la tensione o la corda.</li></ul></div>
+
+<h2 id="periodiche"><span class="num">1</span>Onde periodiche e onde armoniche</h2>
+<p>Nella <a href="1-tipi-di-onde.html">lezione 1</a> la mano dava un solo colpo alla corda. Se invece la muovi su e giù di continuo, sempre allo stesso ritmo, lungo la corda corre una fila di gobbe tutte uguali: un’<b>onda periodica</b>. È fatta di <b>cicli</b> che si ripetono uguali, e ogni punto della corda ripete lo stesso movimento della mano, con un ritardo pari al tempo che l’onda impiega ad arrivare fin lì.</p>
+<p>Se la mano si muove di moto armonico, cioè come un pesetto appeso a una molla, l’onda si chiama <b>onda armonica</b> e la sua forma è quella di una funzione seno.</p>
+<p>In un’onda ci sono sempre <b>due moti</b> da tenere distinti:</p>
+<ul>
+<li>il <b>moto dell’onda</b>, che avanza lungo la corda con velocità \(v\);</li>
+<li>il <b>moto di ogni punto</b> della corda, che oscilla su e giù attorno alla sua posizione di equilibrio.</li>
+</ul>
+<p>Per descriverli usiamo due grafici: uno fa una “fotografia” di tutta la corda in un istante, l’altro segue un solo punto nel tempo.</p>
+
+<h2 id="spazio"><span class="num">2</span>La fotografia dell’onda: ampiezza e lunghezza d’onda</h2>
+<p>Fissiamo un istante e guardiamo dove si trovano tutti i punti della corda: in orizzontale la posizione \(x\) lungo la corda, in verticale lo spostamento \(y\) dalla posizione di equilibrio. È la <b>rappresentazione spaziale</b> dell’onda, la sua forma in quell’istante.</p>
+<div class="fig w-lg"><img src="../assets/fig/f16.svg" alt="Grafico dello spostamento y in funzione della posizione x: una sinusoide con un ciclo evidenziato, la lunghezza d'onda tra due creste e l'ampiezza A"><div class="cap">La parte colorata è un ciclo. Il grafico mostra la corda in un istante fissato.</div></div>
+<ul>
+<li>La <b>cresta</b> è un punto più alto, il <b>ventre</b> un punto più basso.</li>
+<li>L’<b>ampiezza</b> \(A\) è lo spostamento massimo dalla posizione di equilibrio: la distanza tra la linea di equilibrio e una cresta (o un ventre). <i>Non</i> è la distanza tra cresta e ventre, che vale \(2A\).</li>
+<li>La <b>lunghezza d’onda</b> \(\lambda\) (si legge “lambda”) è la lunghezza di un ciclo: la distanza tra due creste vicine, o tra due ventri vicini. Si misura in metri.</li>
+</ul>
+
+<h2 id="tempo"><span class="num">3</span>Un punto nel tempo: periodo e frequenza</h2>
+<p>Ora fissiamo un punto della corda e seguiamo come cambia il suo spostamento \(y\) nel tempo. È la <b>rappresentazione temporale</b>: il punto oscilla di moto armonico attorno alla posizione di equilibrio, con la stessa ampiezza \(A\).</p>
+<div class="fig w-lg"><img src="../assets/fig/f17.svg" alt="Grafico dello spostamento y di un punto in funzione del tempo t: una sinusoide con il periodo T tra due massimi e l'ampiezza A"><div class="cap">Stesso aspetto del grafico precedente, ma in orizzontale c’è il tempo: la distanza tra due massimi è il periodo.</div></div>
+<ul>
+<li>Il <b>periodo</b> \(T\) è il tempo di un’oscillazione completa del punto. È anche il tempo che l’onda impiega per avanzare di una lunghezza d’onda.</li>
+<li>La <b>frequenza</b> \(f\) è il numero di oscillazioni compiute in un secondo.</li>
+</ul>
+<div class="box formula"><div class="bt">Frequenza e periodo</div><div class="bb">
+\[ f=\frac{1}{T}\qquad\qquad T=\frac{1}{f} \]
+<p>\(T\) in secondi, \(f\) in \(\mathrm{s^{-1}}\), che si chiama <b>hertz</b> (Hz). 1 kHz \(=10^3\) Hz, 1 MHz \(=10^6\) Hz.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: un altoparlante</div><div class="bb">
+<p>Un altoparlante collegato a un generatore vibra 50 volte al secondo. Quanto dura una vibrazione?</p>
+\[ T=\frac{1}{f}=\frac{1}{50\ \text{Hz}}=0{,}020\ \text{s}=20\ \text{ms} \]
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>I due grafici si somigliano, ma in uno in orizzontale c’è \(x\) (e la distanza tra due creste è \(\lambda\), in metri), nell’altro c’è \(t\) (e la distanza tra due massimi è \(T\), in secondi). Leggi sempre l’etichetta dell’asse.</li>
+<li>Se sai che un punto compie \(n\) oscillazioni in un tempo \(t\), allora \(f=\dfrac{n}{t}\) e \(T=\dfrac{t}{n}\).</li></ul>
+</div></div>
+
+<h2 id="velocita"><span class="num">4</span>La velocità di un’onda</h2>
+<p>Sei fermo a un passaggio a livello e passa un treno fatto di vagoni tutti uguali, ciascuno lungo \(\lambda\). Con un cronometro misuri il tempo \(T\) tra il passaggio di un vagone e quello del successivo. In quel tempo il treno è avanzato di un vagone, quindi la sua velocità è \(\dfrac{\lambda}{T}\).</p>
+<p>Per un’onda è lo stesso: in un periodo \(T\) l’onda avanza di una lunghezza d’onda \(\lambda\).</p>
+<div class="box formula"><div class="bt">Velocità di propagazione di un’onda periodica</div><div class="bb">
+\[ v=\frac{\lambda}{T}=\lambda f \]
+<p>Vale per le onde trasversali e per quelle longitudinali.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: le onde al largo</div><div class="bb">
+<p>Da una barca ferma al largo vedi passare le creste delle onde una ogni 4,0 s; due creste vicine distano 24 m. Con che velocità avanzano le onde?</p>
+\[ v=\frac{\lambda}{T}=\frac{24\ \text{m}}{4{,}0\ \text{s}}=6{,}0\ \text{m/s} \]
+</div></div>
+<p>La velocità di un’onda dipende <b>dal mezzo</b>, non da quanto velocemente muovi la mano. Se su una stessa corda raddoppi la frequenza, la velocità resta la stessa e quindi la lunghezza d’onda si dimezza: \(\lambda=\dfrac{v}{f}\).</p>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Su una corda un’onda ha \(\lambda=2{,}0\) m e \(f=3{,}0\) Hz. Se porti la frequenza a 6,0 Hz, quanto diventa la lunghezza d’onda?</p>
+<details><summary>Risposta</summary>1,0 m. La velocità dipende dalla corda e resta \(v=2{,}0\cdot3{,}0=6{,}0\) m/s, quindi \(\lambda=\dfrac{6{,}0}{6{,}0}=1{,}0\) m.</details>
+</div></div>
+
+<h2 id="corda"><span class="num">5</span>Onde su una corda</h2>
+<p>Quanto veloce va un’onda su una corda? Dipende da due cose:</p>
+<ul>
+<li>la <b>tensione</b> \(F\) (in newton): più la corda è tirata, più forte ogni pezzo richiama il vicino, e l’onda va più veloce;</li>
+<li>la <b>densità lineare</b> \(\mu=\dfrac{m}{L}\) (si legge “mu”), cioè la massa di un metro di corda (in kg/m): una corda più pesante è più lenta a mettersi in moto, e l’onda va più piano.</li>
+</ul>
+<div class="box formula"><div class="bt">Velocità delle onde su una corda</div><div class="bb">
+\[ v=\sqrt{\frac{F}{\mu}}\qquad\qquad \mu=\frac{m}{L} \]
+<p>\(F\) tensione in N, \(m\) massa della corda in kg, \(L\) lunghezza della corda in m. Vale per oscillazioni piccole.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: una corda di nylon</div><div class="bb">
+<p>Una corda lunga 1,5 m ha massa 12 g ed è tesa con una forza di 80 N. Con che velocità si propaga un’onda trasversale?</p>
+<ol><li>Massa in kg: \(m=12\ \text{g}=1{,}2\cdot10^{-2}\) kg.</li>
+<li>Densità lineare: \(\mu=\dfrac{m}{L}=\dfrac{1{,}2\cdot10^{-2}}{1{,}5}=8{,}0\cdot10^{-3}\) kg/m.</li>
+<li>\(v=\sqrt{\dfrac{80}{8{,}0\cdot10^{-3}}}=\sqrt{1{,}0\cdot10^4}=100\) m/s.</li></ol>
+</div></div>
+<div class="fig w-lg"><img src="../assets/fig/f18.svg" alt="Grafico della velocità in funzione della tensione per la corda dell'esempio: 50 m/s a 20 N, 100 m/s a 80 N, 150 m/s a 180 N"><div class="cap">La corda dell’esempio con tensioni diverse. Per raddoppiare la velocità serve una tensione quattro volte più grande.</div></div>
+<div class="box richiamo"><div class="bt">Richiamo di matematica: radici e proporzioni</div><div class="bb">
+<p>Se \(v=\sqrt{\dfrac{F}{\mu}}\), allora \(v\) è proporzionale a \(\sqrt F\). Per sapere come cambia \(v\) basta il rapporto: \(\dfrac{v_2}{v_1}=\sqrt{\dfrac{F_2}{F_1}}\).</p>
+<ul><li>tensione \(\times4\): velocità \(\times\sqrt4=\times2\);</li>
+<li>tensione \(\times9\): velocità \(\times3\);</li>
+<li>densità lineare \(\times4\) (con la stessa tensione): velocità divisa per 2.</li></ul>
+<p>Per ricavare la tensione eleva al quadrato tutti e due i membri: \(v^2=\dfrac{F}{\mu}\), quindi \(F=\mu\,v^2\).</p>
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Su una chitarra le corde gravi sono più spesse e pesanti, quelle acute sottili. Quando giri una chiavetta per “tirare” una corda, il suono sale: la tensione aumenta, l’onda corre più veloce e la corda vibra più in fretta.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>La massa va in kg: 3,2 g \(=3{,}2\cdot10^{-3}\) kg.</li>
+<li>Sotto la radice c’è la massa <b>per metro</b>, non la massa totale. Se la corda non è lunga 1 m, dividi per \(L\).</li></ul>
+</div></div>
+
+<h2 id="esercizi"><span class="num">6</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: velocità del suono nell’aria 340 m/s, velocità della luce \(3{,}00\cdot10^8\) m/s.</p>
+
+<div class="ex" id="e2-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Il grafico mostra una corda in un certo istante, mentre è attraversata da un’onda di frequenza 5,0 Hz.</p>
+<div class="fig w-lg"><img src="../assets/fig/f22.svg" alt="Grafico dello spostamento y in centimetri in funzione di x in metri, da 0 a 2 m: sinusoide che oscilla tra meno 3 e 3 cm, con ventri a 0,2 e 1,0 m e creste a 0,6 e 1,4 m"></div>
+<ul class="req"><li>Quanto valgono l’ampiezza e la lunghezza d’onda?</li><li>Calcola il periodo e la velocità dell’onda.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(A=3{,}0\) cm, \(\lambda=0{,}80\) m; \(T=0{,}20\) s, \(v=4{,}0\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Lo spostamento massimo è 3,0 cm: \(A=3{,}0\) cm.</li>
+<li>Due creste vicine sono a 0,6 m e a 1,4 m: \(\lambda=1{,}4-0{,}6=0{,}80\) m. Lo stesso tra i ventri a 0,2 m e 1,0 m.</li>
+<li>\(T=\dfrac{1}{f}=\dfrac{1}{5{,}0}=0{,}20\) s.</li>
+<li>\(v=\lambda f=0{,}80\cdot5{,}0=4{,}0\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Il grafico mostra lo spostamento di un punto di una corda nel tempo. L’onda ha lunghezza d’onda 1,2 m.</p>
+<div class="fig w-lg"><img src="../assets/fig/f23.svg" alt="Grafico dello spostamento y in centimetri in funzione del tempo in secondi, da 0 a 0,8 s: sinusoide tra meno 2 e 2 cm che parte da zero salendo e ripassa da zero salendo a 0,25 e 0,5 s"></div>
+<ul class="req"><li>Quanto valgono l’ampiezza e il periodo?</li><li>Calcola la frequenza e la velocità dell’onda.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(A=2{,}0\) cm, \(T=0{,}25\) s; \(f=4{,}0\) Hz, \(v=4{,}8\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Lo spostamento massimo è 2,0 cm.</li>
+<li>Il punto parte da zero salendo e ci torna, sempre salendo, a 0,25 s: \(T=0{,}25\) s. Lo stesso tra 0,25 s e 0,50 s.</li>
+<li>\(f=\dfrac{1}{T}=\dfrac{1}{0{,}25}=4{,}0\) Hz.</li>
+<li>\(v=\lambda f=1{,}2\cdot4{,}0=4{,}8\) m/s.</li></ol>
+<p>Il periodo non è la distanza tra due passaggi per lo zero (quella è mezzo periodo): il punto deve tornare nello stesso stato, cioè a \(y=0\) e muovendosi nello stesso verso.</p>
+</details></div>
+
+<div class="ex" id="e2-3"><div class="head"><span class="n">3</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Il diapason usato per accordare gli strumenti emette la nota La a 440 Hz.</p>
+<ul class="req"><li>Quanto dura una vibrazione?</li><li>Quanto è lunga l’onda sonora nell’aria?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(T=2{,}27\) ms; \(\lambda=0{,}773\) m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(T=\dfrac{1}{440}=2{,}27\cdot10^{-3}\) s \(=2{,}27\) ms.</li>
+<li>\(\lambda=\dfrac{v}{f}=\dfrac{340}{440}=0{,}773\) m, circa 77 cm.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-4"><div class="head"><span class="n">4</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Le onde radio sono onde elettromagnetiche e viaggiano alla velocità della luce. Una stazione FM trasmette a 100 MHz, una stazione AM a 1,0 MHz.</p>
+<ul class="req"><li>Calcola le due lunghezze d’onda.</li></ul>
+<details class="ris"><summary>Risultato</summary>FM: 3,00 m; AM: 300 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(100\) MHz \(=1{,}00\cdot10^8\) Hz: \(\lambda=\dfrac{c}{f}=\dfrac{3{,}00\cdot10^8}{1{,}00\cdot10^8}=3{,}00\) m.</li>
+<li>\(1{,}0\) MHz \(=1{,}0\cdot10^6\) Hz: \(\lambda=\dfrac{3{,}00\cdot10^8}{1{,}0\cdot10^6}=300\) m.</li></ol>
+<p>Frequenza 100 volte più grande, lunghezza d’onda 100 volte più piccola: con la stessa velocità \(\lambda\) e \(f\) sono inversamente proporzionali.</p>
+</details></div>
+
+<div class="ex" id="e2-5"><div class="head"><span class="n">5</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Vicino alla riva, le creste delle onde distano 12 m l’una dall’altra e ne arriva una ogni 4,0 s.</p>
+<ul class="req"><li>Calcola la frequenza e la velocità delle onde.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(f=0{,}25\) Hz; \(v=3{,}0\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Il tempo tra due creste è il periodo: \(T=4{,}0\) s, quindi \(f=\dfrac{1}{4{,}0}=0{,}25\) Hz.</li>
+<li>\(v=\dfrac{\lambda}{T}=\dfrac{12}{4{,}0}=3{,}0\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un galleggiante da pesca, mentre passano le onde di un lago, sale e scende 30 volte in un minuto. Le creste distano 6,0 m.</p>
+<ul class="req"><li>Calcola frequenza e periodo delle onde.</li><li>Con che velocità avanzano?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(f=0{,}50\) Hz, \(T=2{,}0\) s; \(v=3{,}0\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f=\dfrac{n}{t}=\dfrac{30}{60\ \text{s}}=0{,}50\) Hz.</li>
+<li>\(T=\dfrac{1}{f}=\dfrac{1}{0{,}50}=2{,}0\) s.</li>
+<li>\(v=\lambda f=6{,}0\cdot0{,}50=3{,}0\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-7"><div class="head"><span class="n">7</span><span class="tag sesucc">Che cosa succede se</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Scuoti l’estremo di una corda tesa e produci un’onda con lunghezza d’onda 60 cm. Poi, senza cambiare la corda né la tensione, muovi la mano tre volte più in fretta.</p>
+<ul class="req"><li>Come cambiano la velocità dell’onda e la lunghezza d’onda?</li></ul>
+<details class="ris"><summary>Risultato</summary>La velocità resta la stessa; la lunghezza d’onda diventa 20 cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>La velocità dipende solo dalla corda e dalla tensione, che non cambiano: \(v\) resta uguale.</li>
+<li>La frequenza triplica. Da \(\lambda=\dfrac{v}{f}\), con \(v\) fisso, \(\lambda\) diventa un terzo: \(\dfrac{60}{3}=20\) cm.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-8"><div class="head"><span class="n">8</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Vuoi che le onde su una corda con densità lineare \(1{,}2\cdot10^{-3}\) kg/m viaggino a 250 m/s.</p>
+<ul class="req"><li>Con quale tensione devi tendere la corda?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(F=75\) N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Eleva al quadrato \(v=\sqrt{\dfrac{F}{\mu}}\): \(v^2=\dfrac{F}{\mu}\), quindi \(F=\mu\,v^2\).</li>
+<li>\(F=1{,}2\cdot10^{-3}\cdot250^2=1{,}2\cdot10^{-3}\cdot6{,}25\cdot10^4=75\) N.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-9"><div class="head"><span class="n">9</span><span class="tag sesucc">Che cosa succede se</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una corda le onde viaggiano a 150 m/s.</p>
+<ul class="req"><li>Di quanto devi moltiplicare la tensione per farle viaggiare a 300 m/s?</li><li>E se invece la tensione diventa 9 volte più grande, quanto vale la nuova velocità?</li></ul>
+<details class="ris"><summary>Risultato</summary>La tensione va moltiplicata per 4; con tensione 9 volte più grande, \(v=450\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(v\) è proporzionale a \(\sqrt F\): \(\dfrac{v_2}{v_1}=\sqrt{\dfrac{F_2}{F_1}}\).</li>
+<li>Per raddoppiare \(v\) serve \(\sqrt{\dfrac{F_2}{F_1}}=2\), quindi \(\dfrac{F_2}{F_1}=4\).</li>
+<li>Con \(\dfrac{F_2}{F_1}=9\): \(\dfrac{v_2}{v_1}=3\), \(v_2=3\cdot150=450\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una corda tesa con una forza di 50 N un impulso percorre 2,0 m in 0,016 s.</p>
+<ul class="req"><li>Con che velocità si propaga?</li><li>Quanto vale la densità lineare della corda?</li><li>Qual è la massa, in grammi, di un pezzo di corda lungo 2,0 m?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(v=125\) m/s; \(\mu=3{,}2\cdot10^{-3}\) kg/m; 6,4 g.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(v=\dfrac{d}{t}=\dfrac{2{,}0}{0{,}016}=125\) m/s.</li>
+<li>Da \(v^2=\dfrac{F}{\mu}\): \(\mu=\dfrac{F}{v^2}=\dfrac{50}{125^2}=\dfrac{50}{1{,}5625\cdot10^4}=3{,}2\cdot10^{-3}\) kg/m.</li>
+<li>\(m=3{,}2\cdot10^{-3}\cdot2{,}0=6{,}4\cdot10^{-3}\) kg \(=6{,}4\) g.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-11"><div class="head"><span class="n">11</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una corda passa un’onda con ampiezza 5,0 cm, frequenza 2,0 Hz e lunghezza d’onda 1,5 m.</p>
+<ul class="req"><li>In 1,0 s, che strada percorre un punto della corda, su e giù?</li><li>Di quanto avanza l’onda nello stesso tempo?</li></ul>
+<details class="ris"><summary>Risultato</summary>Il punto percorre 40 cm, sempre attorno alla sua posizione; l’onda avanza di 3,0 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>In un’oscillazione completa il punto va dall’equilibrio alla cresta, torna giù fino al ventre e risale: percorre \(4A=20\) cm.</li>
+<li>In 1,0 s fa \(f\cdot t=2{,}0\) oscillazioni: \(2\cdot20=40\) cm, ma alla fine è di nuovo dove era partito.</li>
+<li>L’onda avanza di \(v\,t=\lambda f\,t=1{,}5\cdot2{,}0\cdot1{,}0=3{,}0\) m.</li></ol>
+<p>Il punto in tutto ha fatto 40 cm restando sempre nello stesso tratto di corda, mentre l’onda si è spostata di 3 m.</p>
+</details></div>
+
+<div class="ex" id="e2-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un pipistrello si orienta emettendo ultrasuoni a 50 kHz e ascoltando l’eco.</p>
+<ul class="req"><li>Quanto è lunga l’onda nell’aria?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\lambda=6{,}8\) mm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(50\) kHz \(=5{,}0\cdot10^4\) Hz.</li>
+<li>\(\lambda=\dfrac{v}{f}=\dfrac{340}{5{,}0\cdot10^4}=6{,}8\cdot10^{-3}\) m \(=6{,}8\) mm.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-13"><div class="head"><span class="n">13</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una corda ha densità lineare \(5{,}0\cdot10^{-3}\) kg/m ed è tesa con una forza di 45 N. Ne fai vibrare un estremo con frequenza 60 Hz.</p>
+<ul class="req"><li>Con che velocità si propaga l’onda?</li><li>Quanto vale la lunghezza d’onda?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(v=94{,}9\) m/s; \(\lambda=1{,}58\) m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(v=\sqrt{\dfrac{45}{5{,}0\cdot10^{-3}}}=\sqrt{9{,}0\cdot10^3}=94{,}9\) m/s.</li>
+<li>\(\lambda=\dfrac{v}{f}=\dfrac{94{,}9}{60}=1{,}58\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-14"><div class="head"><span class="n">14</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Due corde dello stesso materiale e della stessa lunghezza sono tese con la stessa forza, 72 N. La prima ha densità lineare \(2{,}0\cdot10^{-3}\) kg/m; la seconda ha diametro doppio.</p>
+<ul class="req"><li>Calcola la velocità delle onde nella prima corda.</li><li>Quanto vale la densità lineare della seconda corda, e con che velocità vi si propagano le onde?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(v_1=190\) m/s; \(\mu=8{,}0\cdot10^{-3}\) kg/m e \(v_2=94{,}9\) m/s, la metà.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(v_1=\sqrt{\dfrac{72}{2{,}0\cdot10^{-3}}}=\sqrt{3{,}6\cdot10^4}=190\) m/s.</li>
+<li>La corda è un cilindro: con diametro doppio la sezione \(\pi r^2\) diventa \(2^2=4\) volte più grande, e così il volume e la massa di ogni metro. \(\mu=4\cdot2{,}0\cdot10^{-3}=8{,}0\cdot10^{-3}\) kg/m.</li>
+<li>Densità quattro volte più grande, stessa tensione: la velocità si divide per \(\sqrt4=2\). \(v_2=\sqrt{\dfrac{72}{8{,}0\cdot10^{-3}}}=\sqrt{9{,}0\cdot10^3}=94{,}9\) m/s.</li></ol>
+</details></div>
+
+<div class="pager"><a href="1-tipi-di-onde.html">Indietro: lezione 1, che cos’è un’onda</a><a href="3-equazione-suono.html">Avanti: lezione 3, equazione d’onda e suono</a></div>
+</main>
+<footer>Fisica per le superiori, unità sulle onde e il suono</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

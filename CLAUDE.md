@@ -13,3 +13,10 @@ Default vocabulary: `needs-triage`, `needs-info`, `ready-for-agent`, `ready-for-
 ### Domain docs
 
 Single-context: one `GLOSSARY.md` and `docs/adr/` at the repo root. See `docs/agents/domain.md`.
+
+## Come lavoriamo (cima-scrittura)
+
+Guida: autonoma. Quando si scrive codice si usano le skill di Matt
+Pocock (`mattpocock-skills`): le sceglie e le avvia Claude quando servono,
+senza spiegarle ogni volta. Per cambiare guida (semplificata, autonoma,
+nessuna) basta dirlo in conversazione.

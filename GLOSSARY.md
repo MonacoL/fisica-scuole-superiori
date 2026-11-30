@@ -1,0 +1,34 @@
+# Fisica per le superiori
+
+Sito di teoria ed esercizi per uno studente di quarta superiore che fa ripetizioni; tutto il testo è rivolto allo studente.
+
+## Struttura del corso
+
+**Unità**:
+Un argomento del programma (per esempio la gravitazione, le onde), con una cartella sua: lezioni, verifica e formulario.
+_Avoid_: capitolo, modulo
+
+**Lezione**:
+Una pagina dell'unità con obiettivi, teoria in riquadri ed esercizi alla fine; corrisponde a circa due ore di ripetizione.
+_Avoid_: pagina, scheda
+
+**Esercizio**:
+Un problema originale con livello da 1 a 3, un risultato e una soluzione svolta, apribili separatamente.
+_Avoid_: problema (salvo nella verifica, dove "problema" distingue la parte B dalle domande di teoria)
+
+**Verifica**:
+La pagina di ripasso dell'unità con domande di teoria, problemi e compiti di prova a tempo.
+_Avoid_: test, compito (un compito di prova è un percorso dentro la verifica)
+
+**Formulario**:
+La pagina dell'unità con tutte le formule, i dati e gli errori tipici.
+
+**Riquadro**:
+Un blocco colorato della teoria con un ruolo fisso: formula, esempio svolto, richiamo di matematica, in parole semplici, attenzione, quesito lampo, approfondimento.
+_Avoid_: box (nel testo per lo studente)
+
+## Sorgenti
+
+**Materiale dello studente**:
+Le pagine del libro di testo e le verifiche che lo studente porta, fotografate o in PDF; servono a capire il programma e restano fuori dal sito.
+_Avoid_: materiale preliminare, fonti

@@ -1,0 +1,242 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Equazione d’onda e suono</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Onde e suono</a> / Lezione 3</div>
+<h1>Lezione 3: l’equazione di un’onda e la natura del suono</h1>
+<p class="sub">La funzione che dice dove si trova ogni punto in ogni istante, i fronti d’onda e il suono come onda longitudinale nell’aria.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#equazione">Equazione</a><a href="#fase">Fase</a><a href="#fronti">Fronti d’onda</a><a href="#suono">Suono</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>leggere nell’equazione di un’onda armonica ampiezza, frequenza, lunghezza d’onda e verso di propagazione;</li>
+<li>calcolare lo spostamento di un punto in un certo istante e capire quando due punti oscillano insieme;</li>
+<li>descrivere i fronti d’onda sferici e piani;</li>
+<li>spiegare come nasce e come viaggia un suono, con compressioni e rarefazioni.</li></ul></div>
+
+<h2 id="equazione"><span class="num">1</span>L’equazione di un’onda armonica</h2>
+<p>I due grafici della <a href="2-onde-periodiche.html">lezione 2</a> erano due “sezioni” della stessa onda: uno a tempo fissato, l’altro a posizione fissata. Una sola funzione può contenerli tutti e due. Considera un’onda armonica di ampiezza \(A\), frequenza \(f\) e lunghezza d’onda \(\lambda\), che si propaga lungo l’asse \(x\) e tale che \(y=0\) per \(x=0\) e \(t=0\).</p>
+<div class="box formula"><div class="bt">Equazione di un’onda armonica</div><div class="bb">
+\[ \text{verso }+x:\quad y=A\sin\left(2\pi f t-\frac{2\pi x}{\lambda}\right) \]
+\[ \text{verso }-x:\quad y=A\sin\left(2\pi f t+\frac{2\pi x}{\lambda}\right) \]
+<p>\(y\) è lo spostamento del punto che si trova in posizione \(x\), all’istante \(t\). L’argomento del seno, \(2\pi ft\mp\dfrac{2\pi x}{\lambda}\), si chiama <b>fase</b> e si misura in radianti.</p>
+</div></div>
+<div class="box richiamo"><div class="bt">Richiamo di matematica: seno e radianti</div><div class="bb">
+<p>Un giro completo è \(360^\circ=2\pi\) rad. Quindi \(\pi\) rad \(=180^\circ\), \(\dfrac{\pi}{2}\) rad \(=90^\circ\).</p>
+<div class="tw"><table class="mini"><tr><th>angolo</th><th>\(0\)</th><th>\(\dfrac{\pi}{2}\)</th><th>\(\pi\)</th><th>\(\dfrac{3\pi}{2}\)</th><th>\(2\pi\)</th></tr>
+<tr><td>\(\sin\)</td><td>0</td><td>1</td><td>0</td><td>\(-1\)</td><td>0</td></tr></table></div>
+<p>Il seno si ripete ogni \(2\pi\): \(\sin(\alpha+2\pi)=\sin\alpha\). E \(\sin(-\alpha)=-\sin\alpha\). Sulla calcolatrice, prima di calcolare il seno di una fase, metti la modalità <b>RAD</b>.</p>
+</div></div>
+<p><b>Che cosa dice l’equazione.</b> Prendi il verso \(+x\).</p>
+<ul>
+<li>Nell’origine, \(x=0\): \(y=A\sin(2\pi ft)\). Il punto oscilla di moto armonico, con ampiezza \(A\) e frequenza \(f\).</li>
+<li>In un punto a distanza \(x\), usando \(\lambda f=v\), la fase si riscrive così:
+\[ 2\pi ft-\frac{2\pi x}{\lambda}=2\pi f\left(t-\frac{x}{\lambda f}\right) \]
+\[ =2\pi f\left(t-\frac{x}{v}\right) \]
+Il punto fa lo stesso moto dell’origine, ma in ritardo di \(\Delta t=\dfrac{x}{v}\): proprio il tempo che l’onda impiega ad arrivare da \(0\) a \(x\).</li>
+</ul>
+<p>Se calcoli la forma della corda in cinque istanti a un quarto di periodo l’uno dall’altro, ottieni le “fotografie” della figura. La cresta segnata in arancione si sposta verso destra, di \(\dfrac{\lambda}{4}\) ogni \(\dfrac{T}{4}\); il punto rosso nell’origine intanto sale, torna a zero, scende e risale.</p>
+<div class="fig w-md"><img src="../assets/fig/f19.svg" alt="Cinque istantanee della stessa onda a t uguale 0, un quarto, metà, tre quarti di periodo e un periodo: la cresta segnata avanza verso destra di un quarto di lunghezza d'onda ogni volta, mentre il punto nell'origine sale e scende"><div class="cap">Onda verso \(+x\) in cinque istanti. Dopo un periodo la forma è di nuovo uguale, spostata di una lunghezza d’onda.</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: leggere un’equazione</div><div class="bb">
+<p>Un’onda su una corda è descritta da \(y=0{,}020\sin\left(2\pi\cdot5{,}0\,t-\dfrac{2\pi x}{0{,}60}\right)\), con \(x\) e \(y\) in metri e \(t\) in secondi.</p>
+<ol><li>Confrontando con la formula: \(A=0{,}020\) m \(=2{,}0\) cm, \(f=5{,}0\) Hz, \(\lambda=0{,}60\) m. Il segno meno dice che va verso \(+x\).</li>
+<li>\(T=\dfrac{1}{f}=0{,}20\) s e \(v=\lambda f=0{,}60\cdot5{,}0=3{,}0\) m/s.</li>
+<li>Spostamento del punto \(x=0{,}15\) m all’istante \(t=0{,}10\) s. Fase: \(2\pi\cdot5{,}0\cdot0{,}10-\dfrac{2\pi\cdot0{,}15}{0{,}60}=\pi-\dfrac{\pi}{2}=\dfrac{\pi}{2}\).</li>
+<li>\(y=0{,}020\sin\dfrac{\pi}{2}=0{,}020\) m: in quell’istante il punto è su una cresta.</li></ol>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Il verso si legge dal segno davanti a \(\dfrac{2\pi x}{\lambda}\): meno verso \(+x\), più verso \(-x\).</li>
+<li>Nella fase \(2\pi\) è un numero (6,28); il coefficiente di \(t\) è \(2\pi f\), non \(f\). Se trovi \(\sin(10\pi t-\ldots)\), allora \(2\pi f=10\pi\) e \(f=5\) Hz.</li>
+<li>Calcolatrice in RAD, non in DEG.</li></ul>
+</div></div>
+
+<h2 id="fase"><span class="num">2</span>Punti in fase e in opposizione</h2>
+<p>Nello stesso istante, due punti a distanza \(\Delta x\) hanno fasi che differiscono di</p>
+<div class="box formula"><div class="bt">Differenza di fase tra due punti</div><div class="bb">
+\[ \Delta\varphi=\frac{2\pi\,\Delta x}{\lambda} \]
+<ul><li>\(\Delta x=\lambda,\ 2\lambda,\ 3\lambda,\ldots\): \(\Delta\varphi\) è un multiplo di \(2\pi\) e i due punti sono <b>in fase</b>, fanno esattamente lo stesso movimento;</li>
+<li>\(\Delta x=\dfrac{\lambda}{2},\ \dfrac{3\lambda}{2},\ldots\): \(\Delta\varphi=\pi,\ 3\pi,\ldots\) e i punti sono <b>in opposizione di fase</b>: quando uno è su una cresta l’altro è su un ventre.</li></ul>
+</div></div>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Per l’onda \(y=A\sin\left(2\pi ft-\dfrac{2\pi x}{\lambda}\right)\), dove si trova il punto \(x=0\) all’istante \(t=\dfrac{T}{4}\)?</p>
+<details><summary>Risposta</summary>Su una cresta: la fase è \(2\pi f\dfrac{T}{4}=\dfrac{\pi}{2}\), perché \(fT=1\), e \(y=A\sin\dfrac{\pi}{2}=A\). Si vede anche nella seconda “fotografia” della figura.</details>
+</div></div>
+
+<h2 id="fronti"><span class="num">3</span>Fronti d’onda</h2>
+<p>Finora l’onda correva lungo una linea, la corda. Le onde sull’acqua si allargano su una superficie, il suono di un petardo si allarga nello spazio. Per disegnarle si usano i fronti d’onda.</p>
+<div class="box formula"><div class="bt">Fronte d’onda</div><div class="bb">
+<p>Un <b>fronte d’onda</b> è un insieme di punti vicini dell’onda che hanno la stessa fase. In tutti i punti di un fronte, in ogni istante, lo spostamento è lo stesso.</p>
+</div></div>
+<ul>
+<li>Una goccia che cade in una pozzanghera produce fronti d’onda <b>circolari</b>; lo scoppio di un fuoco d’artificio produce fronti <b>sferici</b>. Sono <b>onde sferiche</b> e partono da una sorgente piccola.</li>
+<li>Lontano dalla sorgente, in una regione piccola, un pezzo di sfera molto grande sembra piatto: i fronti diventano quasi <b>piani</b> e paralleli. Si parla di <b>onde piane</b>.</li>
+</ul>
+<div class="fig w-md"><img src="../assets/fig/f20.svg" alt="A sinistra circonferenze concentriche attorno a una sorgente, a destra linee parallele; le frecce di propagazione sono perpendicolari ai fronti"><div class="cap">La sorgente è al centro dei cerchi. Due fronti vicini (per esempio due creste) distano una lunghezza d’onda; l’onda si propaga perpendicolarmente ai fronti.</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>La Terra è una sfera, ma il cortile della tua scuola ti sembra piatto: ne vedi un pezzetto troppo piccolo per accorgerti della curvatura. Lo stesso succede a un fronte d’onda sferico arrivato molto lontano dalla sorgente.</p>
+</div></div>
+
+<h2 id="suono"><span class="num">4</span>La natura del suono</h2>
+<p>Il suono è un’<b>onda longitudinale</b>. Lo produce un oggetto che vibra, la <b>sorgente sonora</b>: una corda di chitarra, le corde vocali, la membrana di un altoparlante. Per propagarsi ha bisogno di un mezzo materiale, gas, liquido o solido. <b>Nel vuoto il suono non si propaga.</b></p>
+<h3>Come nasce un suono</h3>
+<ul>
+<li>Quando la membrana dell’altoparlante va in avanti, spinge e comprime lo strato d’aria davanti a sé: lì la pressione diventa un po’ più alta del normale. Questa zona, la <b>compressione</b>, si stacca dall’altoparlante e viaggia con la velocità del suono, come la zona di spire fitte nella molla.</li>
+<li>Quando la membrana torna indietro lascia dietro di sé una zona in cui l’aria è meno fitta e la pressione è un po’ più bassa del normale: la <b>rarefazione</b>, che segue la compressione alla stessa velocità.</li>
+<li>Continuando a vibrare, la membrana manda una fila di compressioni e rarefazioni alternate: è l’<b>onda sonora</b>.</li>
+</ul>
+<div class="fig w-lg"><img src="../assets/fig/f21.svg" alt="Un altoparlante davanti a un tubo d'aria: le molecole formano zone fitte, le compressioni, e zone rade; sotto, il grafico della pressione ha i massimi in corrispondenza delle compressioni"><div class="cap">Ogni puntino è un gruppo di molecole. Nelle compressioni la pressione supera quella normale; tra una compressione e l’altra c’è una rarefazione.</div></div>
+<p>Le molecole d’aria, come le spire della molla, oscillano avanti e indietro nella stessa direzione in cui viaggia il suono, e non vengono trasportate: fino al tuo orecchio arriva l’onda, mentre l’aria vicino all’altoparlante resta lì. La <b>lunghezza d’onda</b> di un suono è la distanza tra i centri di due compressioni vicine, o di due rarefazioni vicine.</p>
+<p>Nell’aria a temperatura ambiente il suono viaggia a circa <b>340 m/s</b>. Per il suono valgono le stesse relazioni di tutte le onde: \(f=\dfrac{1}{T}\) e \(v=\lambda f\).</p>
+<div class="box esempio"><div class="bt">Esempio svolto: quanto è lontano il temporale?</div><div class="bb">
+<p>Vedi un lampo e senti il tuono 6,0 s dopo. La luce arriva in un tempo brevissimo: in pratica il ritardo è tutto del suono.</p>
+\[ d=v\,t=340\cdot6{,}0=2{,}0\cdot10^3\ \text{m}=2{,}0\ \text{km} \]
+<p>Regola veloce: il suono percorre circa 1 km ogni 3 secondi. Conta i secondi e dividi per 3.</p>
+</div></div>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>In un film di fantascienza un’astronave esplode nello spazio con un gran boato. Che cosa c’è di sbagliato?</p>
+<details><summary>Risposta</summary>Nello spazio non c’è aria, né altro mezzo che porti il suono. Si vedrebbe il lampo, perché la luce viaggia anche nel vuoto, ma non si sentirebbe nulla.</details>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Il suono è un’onda longitudinale: le molecole oscillano avanti e indietro lungo la direzione di propagazione.</li>
+<li>Tra una compressione e la rarefazione successiva c’è mezza lunghezza d’onda, non una intera.</li>
+<li>Negli esercizi con l’eco il suono va e torna: la distanza percorsa è il doppio della distanza dall’ostacolo.</li></ul>
+</div></div>
+
+<h2 id="esercizi"><span class="num">5</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: velocità del suono nell’aria 340 m/s. Nelle equazioni \(x\) e \(y\) sono in metri e \(t\) in secondi.</p>
+
+<div class="ex" id="e3-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un’onda è descritta dall’equazione \(y=0{,}020\sin\left(8{,}0\pi t-4{,}0\pi x\right)\).</p>
+<ul class="req"><li>Quanto valgono ampiezza, frequenza, periodo e lunghezza d’onda?</li><li>In che verso si propaga e con che velocità?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(A=2{,}0\) cm, \(f=4{,}0\) Hz, \(T=0{,}25\) s, \(\lambda=0{,}50\) m; verso \(+x\) a 2,0 m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(A=0{,}020\) m \(=2{,}0\) cm.</li>
+<li>Coefficiente di \(t\): \(2\pi f=8{,}0\pi\Rightarrow f=4{,}0\) Hz, e \(T=\dfrac{1}{4{,}0}=0{,}25\) s.</li>
+<li>Coefficiente di \(x\): \(\dfrac{2\pi}{\lambda}=4{,}0\pi\Rightarrow\lambda=\dfrac{2}{4{,}0}=0{,}50\) m.</li>
+<li>Il segno meno dice verso \(+x\); \(v=\lambda f=0{,}50\cdot4{,}0=2{,}0\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una corda viaggia verso le \(x\) negative un’onda armonica di ampiezza 3,0 cm e frequenza 2,0 Hz. La velocità dell’onda è 1,2 m/s, e nell’origine \(y=0\) per \(t=0\).</p>
+<ul class="req"><li>Calcola la lunghezza d’onda.</li><li>Scrivi l’equazione dell’onda.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\lambda=0{,}60\) m; \(y=0{,}030\sin\left(4{,}0\pi t+\dfrac{2\pi x}{0{,}60}\right)\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\lambda=\dfrac{v}{f}=\dfrac{1{,}2}{2{,}0}=0{,}60\) m.</li>
+<li>\(2\pi f=2\pi\cdot2{,}0=4{,}0\pi\).</li>
+<li>Verso \(-x\), quindi segno più: \(y=0{,}030\sin\left(4{,}0\pi t+\dfrac{2\pi x}{0{,}60}\right)\), con \(A\) in metri.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-3"><div class="head"><span class="n">3</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Per l’onda dell’esercizio 1, \(y=0{,}020\sin\left(8{,}0\pi t-4{,}0\pi x\right)\):</p>
+<ul class="req"><li>quanto vale lo spostamento del punto \(x=0{,}25\) m all’istante \(t=0{,}0625\) s?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(y=-2{,}0\) cm: il punto è su un ventre.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Fase: \(8{,}0\pi\cdot0{,}0625-4{,}0\pi\cdot0{,}25=0{,}5\pi-1{,}0\pi=-\dfrac{\pi}{2}\).</li>
+<li>\(y=0{,}020\sin\left(-\dfrac{\pi}{2}\right)=-0{,}020\) m \(=-2{,}0\) cm.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-4"><div class="head"><span class="n">4</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 2"></span></div>
+<p>L’estremo di una corda oscilla con periodo 0,20 s e l’onda avanza a 3,0 m/s. Un punto della corda si trova a 4,5 m dall’estremo.</p>
+<ul class="req"><li>Con quanto ritardo il punto ripete il moto dell’estremo? A quanti periodi corrisponde?</li><li>Quando l’estremo è su una cresta, dove si trova il punto?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\Delta t=1{,}5\) s, cioè 7,5 periodi; il punto è su un ventre.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\Delta t=\dfrac{x}{v}=\dfrac{4{,}5}{3{,}0}=1{,}5\) s.</li>
+<li>\(\dfrac{\Delta t}{T}=\dfrac{1{,}5}{0{,}20}=7{,}5\) periodi.</li>
+<li>Sette periodi interi non contano, perché il moto si ripete; resta mezzo periodo. Il punto fa quello che l’estremo faceva mezzo periodo prima: se ora l’estremo è su una cresta, il punto è su un ventre.</li></ol>
+<p>Allo stesso risultato arrivi con le distanze: \(\lambda=vT=0{,}60\) m e \(\dfrac{4{,}5}{0{,}60}=7{,}5\) lunghezze d’onda. I due punti sono in opposizione di fase.</p>
+</details></div>
+
+<div class="ex" id="e3-5"><div class="head"><span class="n">5</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un’onda ha lunghezza d’onda 0,80 m. Considera tre coppie di punti a distanza 0,20 m, 0,40 m e 1,60 m.</p>
+<ul class="req"><li>Calcola la differenza di fase per ciascuna coppia.</li><li>Quali coppie sono in fase e quali in opposizione di fase?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\dfrac{\pi}{2}\), \(\pi\), \(4\pi\). La coppia a 0,40 m è in opposizione, quella a 1,60 m in fase.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\Delta\varphi=\dfrac{2\pi\,\Delta x}{\lambda}\).</li>
+<li>0,20 m: \(\dfrac{2\pi\cdot0{,}20}{0{,}80}=\dfrac{\pi}{2}\): né in fase né in opposizione.</li>
+<li>0,40 m \(=\dfrac{\lambda}{2}\): \(\Delta\varphi=\pi\), opposizione di fase.</li>
+<li>1,60 m \(=2\lambda\): \(\Delta\varphi=4\pi\), multiplo di \(2\pi\), in fase.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due onde sono descritte da \(y_1=0{,}050\sin\left(6{,}0\pi t-2{,}0\pi x\right)\) e \(y_2=0{,}050\sin\left(6{,}0\pi t+2{,}0\pi x\right)\).</p>
+<ul class="req"><li>In che verso si propaga ciascuna?</li><li>Hanno la stessa velocità?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(y_1\) verso \(+x\), \(y_2\) verso \(-x\); stessa velocità, 3,0 m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Segno meno davanti al termine in \(x\): verso \(+x\). Segno più: verso \(-x\).</li>
+<li>Per entrambe \(2\pi f=6{,}0\pi\Rightarrow f=3{,}0\) Hz e \(\dfrac{2\pi}{\lambda}=2{,}0\pi\Rightarrow\lambda=1{,}0\) m, quindi \(v=\lambda f=3{,}0\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una goccia cade ripetutamente nello stesso punto di uno stagno e produce 4 fronti d’onda circolari al secondo. Due fronti vicini distano 10 cm.</p>
+<ul class="req"><li>Con che velocità si allargano i cerchi?</li><li>Quanto è grande il raggio di un fronte 2,5 s dopo che è partito?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(v=0{,}40\) m/s; raggio 1,0 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f=4\) Hz e la distanza tra due fronti vicini è \(\lambda=0{,}10\) m: \(v=\lambda f=0{,}10\cdot4=0{,}40\) m/s.</li>
+<li>\(r=v\,t=0{,}40\cdot2{,}5=1{,}0\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-8"><div class="head"><span class="n">8</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Durante uno spettacolo di fuochi d’artificio vedi l’esplosione e senti il botto 2,4 s dopo.</p>
+<ul class="req"><li>A che distanza esplode il fuoco d’artificio?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(d=816\) m, circa 820 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>La luce arriva quasi subito, quindi i 2,4 s sono il tempo del suono.</li>
+<li>\(d=v\,t=340\cdot2{,}4=816\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-9"><div class="head"><span class="n">9</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una sveglia che suona viene messa sotto una campana di vetro, e con una pompa si toglie piano piano l’aria.</p>
+<ul class="req"><li>Che cosa senti mentre la pompa lavora?</li><li>E che cosa vedi?</li></ul>
+<details class="ris"><summary>Risultato</summary>Il suono diventa sempre più debole, fino a quasi sparire; la sveglia si continua a vedere.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Il suono è un’onda meccanica: per arrivare al vetro e poi al tuo orecchio ha bisogno dell’aria. Togliendo l’aria le compressioni e rarefazioni diventano sempre più deboli, e il suono si spegne. La luce invece viaggia anche nel vuoto: la sveglia e il martelletto che vibra si vedono benissimo.</p>
+</details></div>
+
+<div class="ex" id="e3-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un altoparlante emette un suono a 170 Hz.</p>
+<ul class="req"><li>Quanto vale la lunghezza d’onda nell’aria?</li><li>Quanto distano il centro di una compressione e il centro della rarefazione che la segue?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\lambda=2{,}0\) m; 1,0 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\lambda=\dfrac{v}{f}=\dfrac{340}{170}=2{,}0\) m.</li>
+<li>Tra due compressioni c’è una lunghezza d’onda, e la rarefazione sta a metà: \(\dfrac{\lambda}{2}=1{,}0\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-11"><div class="head"><span class="n">11</span><span class="lvl" data-l="livello 2"></span></div>
+<p>In montagna gridi verso una parete di roccia e senti l’eco 1,2 s dopo.</p>
+<ul class="req"><li>Quanto dista la parete?</li></ul>
+<details class="ris"><summary>Risultato</summary>204 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>In 1,2 s il suono va fino alla parete e torna: \(2d=v\,t=340\cdot1{,}2=408\) m.</li>
+<li>\(d=204\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e3-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Un’onda sull’acqua è descritta da \(y=0{,}040\sin\left(\pi t-\dfrac{2\pi x}{6{,}0}\right)\).</p>
+<ul class="req"><li>Calcola periodo, lunghezza d’onda e velocità.</li><li>Per il punto \(x=1{,}5\) m calcola \(y\) agli istanti 0; 0,5; 1,0; 1,5; 2,0 s e descrivi il grafico temporale del punto.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(T=2{,}0\) s, \(\lambda=6{,}0\) m, \(v=3{,}0\) m/s. \(y\) vale \(-4{,}0\); 0; \(4{,}0\); 0; \(-4{,}0\) cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(2\pi f=\pi\Rightarrow f=0{,}50\) Hz e \(T=2{,}0\) s. \(\lambda=6{,}0\) m. \(v=\lambda f=3{,}0\) m/s.</li>
+<li>Per \(x=1{,}5\) m il termine in \(x\) vale \(\dfrac{2\pi\cdot1{,}5}{6{,}0}=\dfrac{\pi}{2}\), quindi \(y=0{,}040\sin\left(\pi t-\dfrac{\pi}{2}\right)\).</li>
+<li>\(t=0\): \(\sin\left(-\dfrac{\pi}{2}\right)=-1\), \(y=-4{,}0\) cm. \(t=0{,}5\): \(\sin0=0\). \(t=1{,}0\): \(\sin\dfrac{\pi}{2}=1\), \(y=4{,}0\) cm. \(t=1{,}5\): \(\sin\pi=0\). \(t=2{,}0\): \(\sin\dfrac{3\pi}{2}=-1\), \(y=-4{,}0\) cm.</li>
+<li>Il grafico è una sinusoide che parte da un ventre, sale a zero, arriva alla cresta a 1,0 s e torna al ventre dopo un periodo, a 2,0 s.</li></ol>
+<p>Il punto è a un quarto di lunghezza d’onda dall’origine, quindi è in ritardo di un quarto di periodo, 0,5 s, rispetto all’origine.</p>
+</details></div>
+
+<div class="pager"><a href="2-onde-periodiche.html">Indietro: lezione 2, onde periodiche</a><a href="verifica.html">Avanti: verifica finale</a></div>
+</main>
+<footer>Fisica per le superiori, unità sulle onde e il suono</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

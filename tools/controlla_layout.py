@@ -12,7 +12,9 @@ from playwright.sync_api import sync_playwright
 ROOT = Path(__file__).resolve().parent.parent
 PAGINE = ["index.html", "gravitazione/index.html", "gravitazione/1-keplero-newton.html",
           "gravitazione/2-satelliti-campo.html", "gravitazione/3-energia-fuga.html",
-          "gravitazione/verifica.html", "gravitazione/formulario.html"]
+          "gravitazione/verifica.html", "gravitazione/formulario.html",
+          "onde/index.html", "onde/1-tipi-di-onde.html", "onde/2-onde-periodiche.html",
+          "onde/3-equazione-suono.html", "onde/verifica.html", "onde/formulario.html"]
 LARGHEZZE = {"telefono": 360, "tablet": 768}
 JS = """() => {
   document.querySelectorAll('details').forEach(d => d.open = true);
