@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onde stazionarie</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Onde e suono</a> / Lezione 7</div>
+<h1>Lezione 7: le onde stazionarie</h1>
+<p class="sub">Onde che restano ferme in una regione: come nascono, perché una corda o un tubo suonano solo certe note e come funzionano gli strumenti musicali.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#riflessione">Riflessione</a><a href="#stazionarie">Nodi e ventri</a><a href="#corda">Corde</a><a href="#tubi">Tubi</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>spiegare come si forma un’onda stazionaria e riconoscere nodi e ventri;</li>
+<li>calcolare le frequenze della serie armonica di una corda con gli estremi fissi;</li>
+<li>calcolare le frequenze di un tubo aperto ai due estremi e di un tubo chiuso a un estremo;</li>
+<li>collegare lunghezza, tensione e densità di una corda alla nota che produce.</li></ul></div>
+
+<h2 id="riflessione"><span class="num">1</span>Un impulso che torna indietro</h2>
+<p>Lega una corda a un gancio fissato al muro, tendila e dai un colpo verso l’alto all’altro estremo. L’impulso corre verso il muro, “rimbalza” e torna indietro <b>capovolto</b>: se andava verso l’alto, torna verso il basso. All’estremo fisso la corda non può muoversi, e il gancio la tira nel verso opposto.</p>
+<p>Se invece muovi l’estremo con continuità, sulla corda ci sono contemporaneamente l’onda che va verso il muro e quella riflessa che torna. Sono due onde uguali, con la stessa frequenza e la stessa ampiezza, che viaggiano in versi opposti e si sovrappongono (<a href="6-interferenza-battimenti.html#sovrapposizione">lezione 6</a>).</p>
+
+<h2 id="stazionarie"><span class="num">2</span>Nodi e ventri</h2>
+<p>Con la frequenza giusta, la sovrapposizione delle due onde produce una figura che non avanza: la corda oscilla tutta insieme, con alcuni punti sempre fermi e altri che si muovono moltissimo.</p>
+<div class="box formula"><div class="bt">Onda stazionaria</div><div class="bb">
+<p>Un’<b>onda stazionaria</b> è un’onda che non si propaga ma resta confinata in una regione. Nasce dalla sovrapposizione di due onde uguali che viaggiano in versi opposti.</p>
+<ul><li>I <b>nodi</b> sono i punti che restano sempre fermi.</li>
+<li>I <b>ventri</b> sono i punti che oscillano con l’ampiezza massima.</li></ul>
+<p>Due nodi vicini distano \(\dfrac{\lambda}{2}\); un nodo e il ventre più vicino distano \(\dfrac{\lambda}{4}\), dove \(\lambda\) è la lunghezza d’onda delle due onde che si sovrappongono.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione: “ventre” cambia significato</div><div class="bb">
+<p>Nelle <a href="2-onde-periodiche.html">lezioni 2 e 3</a>, per un’onda che si propaga (e nella lezione 6 si diceva “punto più basso”), il ventre era il punto più basso dell’onda, l’opposto della cresta. Nelle onde stazionarie, invece, il <b>ventre</b> è il punto che oscilla di più, l’opposto del <b>nodo</b>, e va su e giù tra due posizioni estreme. Negli esercizi capisci dal contesto quale dei due significati si usa: se si parla di nodi, è il secondo.</p>
+</div></div>
+<p>Nei nodi le due onde arrivano sempre in opposizione di fase e si annullano; nei ventri arrivano sempre in fase. A differenza di un’onda che si propaga, l’onda stazionaria non trasporta energia lungo la corda: l’energia resta intrappolata tra un nodo e l’altro, e i nodi non si muovono mai.</p>
+
+<h2 id="corda"><span class="num">3</span>Una corda con gli estremi fissi</h2>
+<p>Una corda di chitarra è fissata a due estremi, che sono per forza due nodi. Un’onda stazionaria si forma solo se tra i due estremi c’è un numero intero di “fusi”, ognuno lungo \(\dfrac{\lambda}{2}\). Le figure possibili si chiamano <b>modi normali</b> o <b>armoniche</b>.</p>
+<div class="fig w-md"><img src="../assets/fig/f32.svg" alt="Tre corde fissate ai due estremi che oscillano con uno, due e tre fusi; i nodi sono segnati con punti rossi, i ventri con la lettera V"><div class="cap">Le prime tre armoniche di una corda lunga \(L\): con 1, 2 e 3 fusi. Le curve chiare sono la corda in istanti diversi.</div></div>
+<p>Se ci sono \(n\) fusi, \(L=n\,\dfrac{\lambda_n}{2}\), cioè \(\lambda_n=\dfrac{2L}{n}\). Con \(f=\dfrac{v}{\lambda}\) si trovano le frequenze possibili.</p>
+<div class="box formula"><div class="bt">Corda con estremi fissi</div><div class="bb">
+\[ f_n=n\,\frac{v}{2L}\qquad n=1,2,3,\ldots\qquad\text{con}\quad v=\sqrt{\frac{F}{\mu}} \]
+<ul><li>La frequenza più bassa, \(f_1=\dfrac{v}{2L}\), è la <b>frequenza fondamentale</b> o prima armonica.</li>
+<li>Le altre sono i suoi multipli interi: \(f_2=2f_1\), \(f_3=3f_1\), … L’insieme delle frequenze è la <b>serie armonica</b>.</li>
+<li>\(v\) è la velocità delle onde sulla corda (<a href="2-onde-periodiche.html">lezione 2</a>), con \(F\) la tensione e \(\mu\) la densità lineare.</li></ul>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Nella formula della corda \(v\) è la velocità delle onde <b>sulla corda</b>, \(\sqrt{\dfrac{F}{\mu}}\), non la velocità del suono nell’aria.</li>
+<li>La frequenza è la stessa sulla corda e nel suono che la corda produce nell’aria; cambia la lunghezza d’onda, perché cambia la velocità.</li>
+<li>Per la fondamentale la corda è lunga mezza lunghezza d’onda, non una intera: \(\lambda_1=2L\).</li></ul>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: la corda di una chitarra</div><div class="bb">
+<p>Una corda di chitarra lunga 0,65 m ha densità lineare \(1{,}0\cdot10^{-3}\) kg/m ed è tesa con una forza di 70 N. Calcola la frequenza fondamentale. Di quanto bisogna aumentare la tensione per alzare la frequenza del 10%?</p>
+<ol><li>\(v=\sqrt{\dfrac{70}{1{,}0\cdot10^{-3}}}=265\) m/s.</li>
+<li>\(f_1=\dfrac{v}{2L}=\dfrac{265}{1{,}30}=204\) Hz.</li>
+<li>\(f_1\) è proporzionale a \(v\), che è proporzionale a \(\sqrt F\). Per moltiplicare \(f_1\) per 1,10 bisogna moltiplicare \(F\) per \(1{,}10^2=1{,}21\): la tensione deve aumentare del 21%, fino a 85 N.</li></ol>
+</div></div>
+<p>L’esempio mostra i tre modi per cambiare la nota di una corda, che si usano tutti negli strumenti:</p>
+<ul><li><b>lunghezza</b>: premendo la corda su un tasto si accorcia la parte che vibra, e la nota sale. Dimezzando la lunghezza la frequenza raddoppia: è la stessa nota un’ottava sopra;</li>
+<li><b>tensione</b>: girando le chiavette si accorda lo strumento; più tensione, nota più acuta;</li>
+<li><b>densità lineare</b>: le corde dei bassi sono più spesse e pesanti, le onde vanno più piano e la nota è più grave.</li></ul>
+<p>Quando pizzichi una corda, non vibra solo con la fondamentale: si formano insieme diverse armoniche, con ampiezze diverse. La nota che senti è quella della fondamentale; il miscuglio di armoniche dà il <b>timbro</b>, che fa distinguere una chitarra da un pianoforte che suonano la stessa nota.</p>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Una corda vibra nella terza armonica. Quanti nodi ha, contando gli estremi? E quanti ventri?</p>
+<details><summary>Risposta</summary>Tre fusi: 4 nodi (i due estremi più due interni) e 3 ventri, uno al centro di ogni fuso. In generale l’armonica \(n\) ha \(n+1\) nodi e \(n\) ventri.</details>
+</div></div>
+
+<h2 id="tubi"><span class="num">4</span>Onde stazionarie nei tubi</h2>
+<p>Anche il suono, che è un’onda longitudinale, può formare onde stazionarie: nell’aria dentro un tubo l’onda si riflette alle estremità e torna indietro. Flauti, clarinetti, trombe e canne d’organo suonano così. Nei nodi l’aria resta ferma; nei ventri le molecole oscillano avanti e indietro con l’ampiezza massima.</p>
+<ul><li>A un’estremità <b>aperta</b> l’aria è libera di muoversi: c’è un <b>ventre</b>.</li>
+<li>A un’estremità <b>chiusa</b> l’aria è bloccata dal fondo: c’è un <b>nodo</b>.</li></ul>
+<div class="fig w-md"><img src="../assets/fig/f33.svg" alt="Due tubi aperti ai due estremi con le prime due armoniche e due tubi chiusi a destra con la fondamentale e la terza armonica; una curva arancione indica l'ampiezza di oscillazione dell'aria, larga alle estremità aperte e nulla all'estremità chiusa"><div class="cap">Nel tubo aperto ci sono ventri a entrambe le estremità; nel tubo chiuso c’è un nodo sul fondo chiuso e un ventre all’apertura.</div></div>
+<h3>Tubo aperto ai due estremi</h3>
+<p>Con un ventre a ciascuna estremità, la situazione è come quella della corda con i nodi e i ventri scambiati: tra due ventri ci sono sempre \(n\) mezze lunghezze d’onda. Le frequenze sono le stesse della corda, con \(v\) velocità del suono nell’aria.</p>
+<div class="box formula"><div class="bt">Tubo aperto ai due estremi</div><div class="bb">
+\[ f_n=n\,\frac{v}{2L}\qquad n=1,2,3,\ldots \]
+<p>Ci sono tutte le armoniche: \(f_1\), \(2f_1\), \(3f_1\), …</p>
+</div></div>
+<h3>Tubo chiuso a un estremo</h3>
+<p>Qui c’è un nodo da una parte e un ventre dall’altra. Tra un nodo e un ventre la distanza minima è \(\dfrac{\lambda}{4}\); poi si può aggiungere mezza lunghezza d’onda alla volta: \(L=\dfrac{\lambda}{4},\ \dfrac{3\lambda}{4},\ \dfrac{5\lambda}{4},\ldots\) Il tubo contiene sempre un numero <b>dispari</b> di quarti di lunghezza d’onda.</p>
+<div class="box formula"><div class="bt">Tubo chiuso a un estremo</div><div class="bb">
+\[ f_m=m\,\frac{v}{4L}\qquad m=1,3,5,\ldots \]
+<ul><li>La fondamentale \(f_1=\dfrac{v}{4L}\) è la metà di quella di un tubo aperto della stessa lunghezza.</li>
+<li>Ci sono solo le armoniche <b>dispari</b>: \(f_1\), \(3f_1\), \(5f_1\), … Mancano \(2f_1\), \(4f_1\), …</li>
+<li>Spesso la stessa formula si scrive \(f_n=(2n-1)\,\dfrac{v}{4L}\) con \(n=1,2,3,\ldots\): per \(n=1,2,3\) dà di nuovo \(f_1\), \(3f_1\), \(5f_1\).</li></ul>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: una canna d’organo</div><div class="bb">
+<p>Una canna d’organo è lunga 1,70 m. Calcola la frequenza fondamentale se la canna è aperta ai due estremi e se è chiusa in cima. Per la canna chiusa trova anche le due frequenze successive. (\(v=340\) m/s)</p>
+<ol><li>Aperta: \(f_1=\dfrac{340}{2\cdot1{,}70}=100\) Hz; le armoniche sono 200 Hz, 300 Hz, …</li>
+<li>Chiusa: \(f_1=\dfrac{340}{4\cdot1{,}70}=50\) Hz, un’ottava sotto.</li>
+<li>Le successive della canna chiusa sono \(3f_1=150\) Hz e \(5f_1=250\) Hz.</li></ol>
+<p>Chiudendo la canna si ottiene una nota più grave senza allungarla: gli organi usano canne chiuse per le note più basse.</p>
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Soffia sul collo di una bottiglia vuota: senti una nota. La bottiglia è un tubo chiuso sul fondo, e la nota dipende dall’altezza della colonna d’aria. Se aggiungi un po’ d’acqua, la colonna d’aria si accorcia e la nota diventa più acuta.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Prima di usare una formula, guarda le estremità: aperto e aperto, \(\dfrac{v}{2L}\); aperto e chiuso, \(\dfrac{v}{4L}\).</li>
+<li>Nel tubo chiuso le frequenze sono \(f_1\), \(3f_1\), \(5f_1\): la seconda frequenza possibile è \(3f_1\), non \(2f_1\).</li>
+<li>Nei tubi \(v\) è la velocità del suono nel gas dentro il tubo: 340 m/s se è aria a temperatura ambiente.</li></ul>
+</div></div>
+
+<h2 id="esercizi"><span class="num">5</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: velocità del suono nell’aria 340 m/s.</p>
+
+<div class="ex" id="e7-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Su una corda lunga 0,80 m con gli estremi fissi le onde viaggiano a 240 m/s.</p>
+<ul class="req"><li>Calcola le prime tre frequenze della serie armonica.</li></ul>
+<details class="ris"><summary>Risultato</summary>150 Hz, 300 Hz, 450 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f_1=\dfrac{v}{2L}=\dfrac{240}{1{,}60}=150\) Hz.</li>
+<li>\(f_2=2f_1=300\) Hz, \(f_3=3f_1=450\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Su una corda si forma un’onda stazionaria a 600 Hz. Due nodi vicini distano 25 cm.</p>
+<ul class="req"><li>Quanto vale la lunghezza d’onda? Con che velocità viaggiano le onde sulla corda?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\lambda=0{,}50\) m; \(v=300\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Tra due nodi vicini c’è mezza lunghezza d’onda: \(\lambda=2\cdot0{,}25=0{,}50\) m.</li>
+<li>\(v=\lambda f=0{,}50\cdot600=300\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-3"><div class="head"><span class="n">3</span><span class="lvl" data-l="livello 2"></span></div>
+<p>La corda più sottile di una chitarra è lunga 0,65 m e ha densità lineare \(1{,}2\cdot10^{-3}\) kg/m. Deve suonare con frequenza fondamentale 330 Hz.</p>
+<ul class="req"><li>Con che velocità devono propagarsi le onde sulla corda?</li><li>Con che forza va tesa?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(v=429\) m/s; \(F=221\) N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Da \(f_1=\dfrac{v}{2L}\): \(v=2Lf_1=2\cdot0{,}65\cdot330=429\) m/s.</li>
+<li>Da \(v=\sqrt{\dfrac{F}{\mu}}\): \(F=\mu v^2=1{,}2\cdot10^{-3}\cdot429^2=221\) N.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-4"><div class="head"><span class="n">4</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una corda ha frequenza fondamentale 220 Hz.</p>
+<ul class="req"><li>Che frequenza ha se la tensione viene quadruplicata, a parità di lunghezza?</li><li>E se, con la tensione iniziale, si fa vibrare solo metà della corda?</li></ul>
+<details class="ris"><summary>Risultato</summary>440 Hz in entrambi i casi.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(v\) è proporzionale a \(\sqrt F\): con \(F\) quadruplicata \(v\) raddoppia, e con lei \(f_1=\dfrac{v}{2L}\). \(f_1=440\) Hz.</li>
+<li>Con \(L\) dimezzata, \(f_1=\dfrac{v}{2L}\) raddoppia: 440 Hz. In tutti e due i casi la nota sale di un’ottava.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-5"><div class="head"><span class="n">5</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>In un violoncello le corde sono tutte lunghe uguali e tese con forze simili, ma suonano note diverse.</p>
+<ul class="req"><li>Come sono fatte le corde delle note più gravi? Perché?</li></ul>
+<details class="ris"><summary>Risultato</summary>Più spesse e pesanti, cioè con densità lineare maggiore.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Con \(L\) e \(F\) circa uguali, la frequenza \(f_1=\dfrac{1}{2L}\sqrt{\dfrac{F}{\mu}}\) dipende da \(\mu\): più grande è \(\mu\), più lente le onde e più bassa la frequenza. Per questo le corde gravi sono più grosse, spesso rivestite da un filo metallico avvolto a spirale, che aumenta la massa senza renderle troppo rigide.</p>
+</details></div>
+
+<div class="ex" id="e7-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un tubo di plastica lungo 0,50 m è aperto ai due estremi.</p>
+<ul class="req"><li>Calcola la frequenza fondamentale e la seconda armonica.</li></ul>
+<details class="ris"><summary>Risultato</summary>340 Hz e 680 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f_1=\dfrac{v}{2L}=\dfrac{340}{1{,}0}=340\) Hz.</li>
+<li>\(f_2=2f_1=680\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un tubo lungo 0,85 m è chiuso a un estremo.</p>
+<ul class="req"><li>Calcola le prime tre frequenze con cui può risuonare.</li></ul>
+<details class="ris"><summary>Risultato</summary>100 Hz, 300 Hz, 500 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f_1=\dfrac{v}{4L}=\dfrac{340}{3{,}4}=100\) Hz.</li>
+<li>Solo armoniche dispari: \(3f_1=300\) Hz e \(5f_1=500\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-8"><div class="head"><span class="n">8</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un piccolo flauto si può considerare un tubo aperto ai due estremi. Con tutti i fori chiusi suona un la a 440 Hz.</p>
+<ul class="req"><li>Quanto è lunga la colonna d’aria che vibra?</li></ul>
+<details class="ris"><summary>Risultato</summary>Circa 39 cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Da \(f_1=\dfrac{v}{2L}\): \(L=\dfrac{v}{2f_1}=\dfrac{340}{880}=0{,}386\) m.</p>
+</details></div>
+
+<div class="ex" id="e7-9"><div class="head"><span class="n">9</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Soffi sul collo di una bottiglia: la colonna d’aria sopra il fondo è alta 20 cm. Poi versi acqua finché la colonna d’aria è alta 15 cm.</p>
+<ul class="req"><li>Calcola la frequenza fondamentale prima e dopo.</li></ul>
+<details class="ris"><summary>Risultato</summary>425 Hz; 567 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>La bottiglia è un tubo chiuso sul fondo: \(f_1=\dfrac{v}{4L}\).</li>
+<li>Prima: \(f_1=\dfrac{340}{0{,}80}=425\) Hz. Dopo: \(f_1=\dfrac{340}{0{,}60}=567\) Hz.</li></ol>
+<p>È un modello semplificato: la forma della bottiglia, con il collo stretto, cambia un po’ i valori reali, ma la tendenza è giusta.</p>
+</details></div>
+
+<div class="ex" id="e7-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Un tubo risuona a 510 Hz e a 850 Hz, e tra queste due non ci sono altre frequenze di risonanza.</p>
+<ul class="req"><li>Il tubo è aperto ai due estremi o chiuso a uno? Quanto vale la sua lunghezza?</li></ul>
+<details class="ris"><summary>Risultato</summary>Chiuso a un estremo; \(L=0{,}50\) m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>In un tubo aperto due frequenze successive differiscono di \(f_1\); in un tubo chiuso di \(2f_1\), perché si salta da \(m f_1\) a \((m+2)f_1\).</li>
+<li>Se fosse aperto: \(f_1=850-510=340\) Hz, ma 510 non è un multiplo intero di 340. Impossibile.</li>
+<li>Se è chiuso: \(2f_1=340\) Hz, \(f_1=170\) Hz. Controllo: \(510=3\cdot170\) e \(850=5\cdot170\), due armoniche dispari successive.</li>
+<li>\(L=\dfrac{v}{4f_1}=\dfrac{340}{680}=0{,}50\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-11"><div class="head"><span class="n">11</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Il tubo di cartone di un rotolo di carta da cucina, lungo 34 cm, è aperto ai due estremi. Se ci soffi di traverso su un’estremità senti una nota; poi chiudi l’altra estremità con il palmo della mano.</p>
+<ul class="req"><li>Calcola la frequenza fondamentale nei due casi. Come cambia la nota?</li></ul>
+<details class="ris"><summary>Risultato</summary>500 Hz aperto, 250 Hz chiuso: la nota scende di un’ottava.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Aperto: \(f_1=\dfrac{340}{2\cdot0{,}34}=500\) Hz.</li>
+<li>Chiuso: \(f_1=\dfrac{340}{4\cdot0{,}34}=250\) Hz, la metà.</li></ol>
+</details></div>
+
+<div class="ex" id="e7-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 3"></span></div>
+<p>La corda del la di un violino, tesa con una forza di 50 N, suonata insieme a un diapason da 440 Hz dà 2 battimenti al secondo. Aumentando leggermente la tensione i battimenti rallentano.</p>
+<ul class="req"><li>Qual è la frequenza della corda?</li><li>Che tensione serve per accordarla a 440 Hz?</li></ul>
+<details class="ris"><summary>Risultato</summary>438 Hz; circa 50,5 N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f=440\pm2\) Hz. Aumentando la tensione la frequenza sale; se i battimenti rallentano, la corda si avvicina a 440 dal basso: \(f=438\) Hz.</li>
+<li>\(f_1\) è proporzionale a \(\sqrt F\), quindi \(\dfrac{F'}{F}=\left(\dfrac{440}{438}\right)^2\).</li>
+<li>\(F'=50\cdot\left(\dfrac{440}{438}\right)^2=50{,}46\) N: basta aumentarla di meno di mezzo newton.</li></ol>
+</details></div>
+
+<div class="pager"><a href="6-interferenza-battimenti.html">Indietro: lezione 6, interferenza e battimenti</a><a href="verifica.html">Avanti: verifica finale</a></div>
+</main>
+<footer>Fisica per le superiori, unità sulle onde e il suono</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

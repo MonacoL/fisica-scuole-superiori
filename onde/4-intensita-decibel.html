@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Intensità del suono e decibel</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Onde e suono</a> / Lezione 4</div>
+<h1>Lezione 4: l’intensità del suono e i decibel</h1>
+<p class="sub">Quanta energia porta un suono, perché si indebolisce allontanandosi dalla sorgente e come si misura il “volume” con la scala dei decibel.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#intensita">Intensità</a><a href="#distanza">Distanza</a><a href="#decibel">Decibel</a><a href="#regole">Regole veloci</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>definire l’intensità di un’onda e calcolarla da potenza e area;</li>
+<li>calcolare come diminuisce l’intensità allontanandosi da una sorgente che emette in tutte le direzioni;</li>
+<li>passare dall’intensità al livello di intensità sonora in decibel, e viceversa;</li>
+<li>usare le regole veloci: dieci volte l’intensità sono 10 dB in più, il doppio sono 3 dB in più.</li></ul></div>
+
+<h2 id="intensita"><span class="num">1</span>L’intensità di un’onda</h2>
+<p>Un’onda trasporta energia, come hai visto nella <a href="1-tipi-di-onde.html">lezione 1</a>. Un suono forte e uno debole della stessa nota hanno la stessa frequenza: quello che cambia è l’energia che ogni secondo arriva al tuo orecchio. Per misurarla si usa l’intensità.</p>
+<div class="box formula"><div class="bt">Intensità</div><div class="bb">
+\[ I=\frac{P}{A} \]
+<p>L’<b>intensità</b> \(I\) è la potenza \(P\) che l’onda trasporta attraverso una superficie perpendicolare alla direzione di propagazione, divisa per l’area \(A\) della superficie. Si misura in W/m² (watt al metro quadro).</p>
+</div></div>
+<p>Ricorda che la potenza è l’energia al secondo: \(P=\dfrac{E}{t}\). Quindi l’intensità dice quanta energia attraversa ogni secondo un metro quadro.</p>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Pensa alla pioggia. La potenza è quanta acqua cade in tutto al secondo; l’intensità è quanta ne cade al secondo su ogni metro quadro. Un secchio stretto o largo raccoglie quantità diverse, ma “quanto piove forte” è lo stesso: è l’intensità.</p>
+</div></div>
+<p>L’orecchio umano è uno strumento molto sensibile. Il suono più debole che una persona giovane riesce a sentire, a frequenze intorno a 1000 Hz, ha intensità</p>
+<div class="box formula"><div class="bt">Soglia di udibilità</div><div class="bb">
+\[ I_0=1{,}0\cdot10^{-12}\ \text{W/m}^2 \]
+<p>Verso \(1\) W/m² il suono comincia a fare male alle orecchie: è la <b>soglia del dolore</b>. Tra le due soglie c’è un fattore mille miliardi, \(10^{12}\).</p>
+</div></div>
+
+<h2 id="distanza"><span class="num">2</span>Allontanandosi dalla sorgente</h2>
+<p>Una sorgente piccola che emette allo stesso modo in tutte le direzioni manda fuori onde sferiche (<a href="3-equazione-suono.html#fronti">lezione 3</a>). Se l’aria non assorbe energia, tutta la potenza \(P\) della sorgente attraversa ogni sfera centrata sulla sorgente. A distanza \(r\) la sfera ha area \(4\pi r^2\), quindi:</p>
+<div class="box formula"><div class="bt">Intensità di una sorgente che emette in tutte le direzioni</div><div class="bb">
+\[ I=\frac{P}{4\pi r^2} \]
+<p>L’intensità è inversamente proporzionale al quadrato della distanza: a distanza doppia diventa \(\dfrac14\), a distanza tripla \(\dfrac19\).</p>
+</div></div>
+<div class="fig w-md"><img src="../assets/fig/f24.svg" alt="Una sorgente puntiforme e due archi di sfera a distanza r e 2r: lo stesso cono di raggi attraversa un'area A sulla prima sfera e un'area 4A sulla seconda"><div class="cap">A distanza doppia la stessa energia attraversa un’area quattro volte più grande: su ogni metro quadro ne arriva un quarto.</div></div>
+<p>È la stessa legge dell’inverso del quadrato della distanza che hai incontrato nella <a href="../gravitazione/index.html">gravitazione</a>, e per lo stesso motivo geometrico: qualcosa che si distribuisce su sfere sempre più grandi.</p>
+<div class="box esempio"><div class="bt">Esempio svolto: un altoparlante in giardino</div><div class="bb">
+<p>Un piccolo altoparlante emette in tutte le direzioni una potenza sonora di 0,50 W. Quanto vale l’intensità a 4,0 m? E a 8,0 m?</p>
+<ol><li>\(I=\dfrac{P}{4\pi r^2}=\dfrac{0{,}50}{4\pi\cdot4{,}0^2}=2{,}5\cdot10^{-3}\) W/m².</li>
+<li>A 8,0 m la distanza è doppia, quindi l’intensità è un quarto: \(\dfrac{2{,}5\cdot10^{-3}}{4}=6{,}2\cdot10^{-4}\) W/m².</li></ol>
+<p>Nota la potenza: mezzo watt di suono è già molto. Gran parte dell’energia elettrica di un altoparlante diventa calore, e solo una piccola parte diventa suono.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Nella formula c’è \(r^2\): a distanza doppia l’intensità si riduce a un quarto, non alla metà.</li>
+<li>\(4\pi r^2\) è l’area della superficie della sfera, non il volume.</li>
+<li>La potenza della sorgente non cambia con la distanza; cambia l’intensità.</li></ul>
+</div></div>
+
+<h2 id="decibel"><span class="num">3</span>Il livello di intensità sonora in decibel</h2>
+<p>Le intensità che l’orecchio sente vanno da \(10^{-12}\) a circa \(1\) W/m²: numeri scomodi da confrontare. In più l’orecchio non funziona “in proporzione”: per sentire un suono due volte più forte serve un’intensità circa dieci volte maggiore. Per questo si usa una scala che conta le potenze di 10, la scala dei decibel.</p>
+<div class="box formula"><div class="bt">Livello di intensità sonora</div><div class="bb">
+\[ \beta=10\log\frac{I}{I_0} \]
+<p>\(\beta\) (si legge “beta”) è il <b>livello di intensità sonora</b>, in <b>decibel</b> (dB); \(\log\) è il logaritmo in base 10 e \(I_0=1{,}0\cdot10^{-12}\) W/m² è la soglia di udibilità.</p>
+<p>Per tornare all’intensità: \(I=I_0\cdot10^{\beta/10}\).</p>
+</div></div>
+<div class="box richiamo"><div class="bt">Richiamo di matematica: il logaritmo in base 10</div><div class="bb">
+<p>Il logaritmo in base 10 di un numero positivo \(x\) è l’esponente da dare a 10 per ottenere \(x\): \(\log x=c\) vuol dire \(10^c=x\). Per esempio \(\log1000=3\), \(\log1=0\), \(\log0{,}01=-2\).</p>
+<ul><li>\(\log(a\cdot b)=\log a+\log b\)</li>
+<li>\(\log\dfrac{a}{b}=\log a-\log b\)</li>
+<li>\(\log a^n=n\log a\)</li></ul>
+<p>Sulla calcolatrice è il tasto <b>log</b>; l’operazione inversa, \(10^x\), di solito si ottiene con <b>SHIFT log</b>.</p>
+</div></div>
+<p>Alla soglia di udibilità \(I=I_0\) e \(\beta=10\log1=0\) dB. Alla soglia del dolore \(\dfrac{I}{I_0}=10^{12}\) e \(\beta=10\cdot12=120\) dB. Qualche valore indicativo:</p>
+<div class="tw"><table class="mini">
+<tr><th>Suono</th><th>\(I\) (W/m²)</th><th>\(\beta\) (dB)</th></tr>
+<tr><td>soglia di udibilità</td><td>\(10^{-12}\)</td><td>0</td></tr>
+<tr><td>respiro tranquillo, foglie mosse dal vento</td><td>\(10^{-11}\)</td><td>10</td></tr>
+<tr><td>biblioteca silenziosa</td><td>\(10^{-8}\)</td><td>40</td></tr>
+<tr><td>conversazione normale</td><td>\(10^{-6}\)</td><td>60</td></tr>
+<tr><td>strada molto trafficata</td><td>\(10^{-4}\)</td><td>80</td></tr>
+<tr><td>discoteca, cuffie al massimo</td><td>\(10^{-1}\)</td><td>110</td></tr>
+<tr><td>soglia del dolore</td><td>\(1\)</td><td>120</td></tr>
+</table></div>
+<div class="box esempio"><div class="bt">Esempio svolto: dall’intensità ai decibel e ritorno</div><div class="bb">
+<p><b>a)</b> In un’aula rumorosa l’intensità è \(3{,}2\cdot10^{-5}\) W/m². Quanto vale il livello sonoro?</p>
+\[ \beta=10\log\frac{3{,}2\cdot10^{-5}}{1{,}0\cdot10^{-12}}=10\log\left(3{,}2\cdot10^{7}\right)=10\cdot7{,}5=75\ \text{dB} \]
+<p><b>b)</b> Un fonometro in officina segna 85 dB. Quanto vale l’intensità?</p>
+<ol><li>\(\dfrac{\beta}{10}=8{,}5\), quindi \(\dfrac{I}{I_0}=10^{8{,}5}=3{,}2\cdot10^{8}\).</li>
+<li>\(I=1{,}0\cdot10^{-12}\cdot3{,}2\cdot10^{8}=3{,}2\cdot10^{-4}\) W/m².</li></ol>
+</div></div>
+
+<h2 id="regole"><span class="num">4</span>Le regole veloci dei decibel</h2>
+<p>Usando le proprietà dei logaritmi si ottengono tre regole che fanno risparmiare molti calcoli.</p>
+<div class="box formula"><div class="bt">Regole veloci</div><div class="bb">
+<ul><li>Intensità <b>moltiplicata per 10</b>: il livello aumenta di <b>10 dB</b>. Per 100: 20 dB in più. Per 1000: 30 dB in più.</li>
+<li>Intensità <b>raddoppiata</b>: il livello aumenta di circa <b>3 dB</b>, perché \(10\log2=3{,}0\).</li>
+<li><b>Distanza raddoppiata</b> da una sorgente che emette in tutte le direzioni: l’intensità diventa un quarto e il livello <b>diminuisce di 6 dB</b>, perché \(10\log4=6{,}0\).</li></ul>
+<p>In generale, se l’intensità passa da \(I_1\) a \(I_2\): \(\beta_2-\beta_1=10\log\dfrac{I_2}{I_1}\).</p>
+</div></div>
+<p>Per esempio, l’altoparlante dell’esempio in giardino a 4,0 m dà \(\beta=10\log\dfrac{2{,}5\cdot10^{-3}}{10^{-12}}=94\) dB; a 8,0 m il livello è \(94-6=88\) dB.</p>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Un violino suona a 60 dB. Quanti dB fanno due violini uguali che suonano insieme? E dieci?</p>
+<details><summary>Risposta</summary>Due violini: 63 dB, perché l’intensità raddoppia. Dieci violini: 70 dB, perché l’intensità è dieci volte maggiore. I decibel non si sommano: due violini non fanno 120 dB.</details>
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>La scala dei decibel funziona come i piani di un palazzo in cui ogni piano è dieci volte più “rumoroso” di quello sotto. Salire di un piano (10 dB) vuol dire moltiplicare l’intensità per 10, e all’orecchio il suono sembra circa due volte più forte. Dai 60 dB di una conversazione ai 120 dB della soglia del dolore ci sono sei piani: l’intensità è un milione di volte maggiore.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>I decibel non si sommano: per mettere insieme due suoni si sommano le <i>intensità</i> e poi si calcola il livello.</li>
+<li>80 dB non è il doppio di 40 dB: la differenza di 40 dB corrisponde a un’intensità \(10^4\) volte maggiore.</li>
+<li>Un livello di 0 dB non vuol dire “nessun suono”: vuol dire \(I=I_0\), il suono più debole che si sente.</li>
+<li>Nel calcolo di \(\beta\) il rapporto \(\dfrac{I}{I_0}\) va fatto prima del logaritmo, con \(I\) in W/m².</li></ul>
+</div></div>
+
+<h2 id="esercizi"><span class="num">5</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: soglia di udibilità \(I_0=1{,}0\cdot10^{-12}\) W/m². Le sorgenti emettono in tutte le direzioni e l’aria non assorbe energia, se non è detto diversamente.</p>
+
+<div class="ex" id="e4-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Il suono che arriva dalla strada attraversa una finestra aperta di area 1,5 m², con intensità \(4{,}0\cdot10^{-6}\) W/m².</p>
+<ul class="req"><li>Quanta potenza sonora entra dalla finestra?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(P=6{,}0\cdot10^{-6}\) W.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Da \(I=\dfrac{P}{A}\) ricavi \(P=I\,A\).</li>
+<li>\(P=4{,}0\cdot10^{-6}\cdot1{,}5=6{,}0\cdot10^{-6}\) W: sei milionesimi di watt.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due suoni hanno intensità \(1{,}0\cdot10^{-7}\) W/m² e \(1{,}0\cdot10^{-3}\) W/m².</p>
+<ul class="req"><li>Calcola il livello di intensità sonora di ciascuno.</li></ul>
+<details class="ris"><summary>Risultato</summary>50 dB e 90 dB.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\beta_1=10\log\dfrac{10^{-7}}{10^{-12}}=10\log10^{5}=10\cdot5=50\) dB.</li>
+<li>\(\beta_2=10\log\dfrac{10^{-3}}{10^{-12}}=10\log10^{9}=90\) dB.</li></ol>
+<p>Controllo con la regola veloce: il secondo è \(10^4\) volte più intenso, quindi ha \(4\cdot10=40\) dB in più.</p>
+</details></div>
+
+<div class="ex" id="e4-3"><div class="head"><span class="n">3</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Il rumore in una mensa piena raggiunge 75 dB.</p>
+<ul class="req"><li>Quanto vale l’intensità sonora?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(I=3{,}2\cdot10^{-5}\) W/m².</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(I=I_0\cdot10^{\beta/10}=1{,}0\cdot10^{-12}\cdot10^{7{,}5}\).</li>
+<li>\(10^{7{,}5}=3{,}2\cdot10^{7}\), quindi \(I=3{,}2\cdot10^{-5}\) W/m².</li></ol>
+</details></div>
+
+<div class="ex" id="e4-4"><div class="head"><span class="n">4</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Marta dice: “Il motorino fa 80 dB e il frigorifero 40 dB, quindi il motorino ha un’intensità doppia”.</p>
+<ul class="req"><li>Ha ragione? Di quanto è maggiore l’intensità del motorino?</li></ul>
+<details class="ris"><summary>Risultato</summary>No: l’intensità del motorino è \(10^4=10\,000\) volte quella del frigorifero.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>La scala dei decibel non è proporzionale all’intensità. Ogni 10 dB in più l’intensità si moltiplica per 10: da 40 a 80 dB ci sono quattro salti da 10 dB, quindi \(10\cdot10\cdot10\cdot10=10^4\). In formula: \(\beta_2-\beta_1=10\log\dfrac{I_2}{I_1}\), cioè \(40=10\log\dfrac{I_2}{I_1}\) e \(\dfrac{I_2}{I_1}=10^4\).</p>
+</details></div>
+
+<div class="ex" id="e4-5"><div class="head"><span class="n">5</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una sirena di allarme emette una potenza sonora di 1,2 W.</p>
+<ul class="req"><li>Calcola intensità e livello sonoro a 5,0 m e a 10 m.</li></ul>
+<details class="ris"><summary>Risultato</summary>A 5,0 m: \(3{,}8\cdot10^{-3}\) W/m², 96 dB. A 10 m: \(9{,}5\cdot10^{-4}\) W/m², 90 dB.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(I_5=\dfrac{1{,}2}{4\pi\cdot5{,}0^2}=3{,}8\cdot10^{-3}\) W/m²; \(\beta=10\log\left(3{,}8\cdot10^{9}\right)=96\) dB.</li>
+<li>A 10 m la distanza è doppia e l’intensità un quarto: \(I_{10}=\dfrac{1{,}2}{4\pi\cdot10^2}=9{,}5\cdot10^{-4}\) W/m².</li>
+<li>\(\beta=96-6=90\) dB (con la formula: \(10\log\left(9{,}5\cdot10^{8}\right)=90\) dB).</li></ol>
+</details></div>
+
+<div class="ex" id="e4-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un motorino acceso, fermo davanti a te, fa 70 dB. Ne arriva un secondo uguale, alla stessa distanza.</p>
+<ul class="req"><li>Quanto vale il livello sonoro dei due motorini insieme?</li></ul>
+<details class="ris"><summary>Risultato</summary>73 dB.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Si sommano le intensità: con due motorini l’intensità è doppia.</li>
+<li>\(\Delta\beta=10\log2=3{,}0\) dB, quindi \(\beta=70+3=73\) dB.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>A 3,0 m da un tosaerba l’intensità sonora è \(2{,}0\cdot10^{-4}\) W/m². Considera il tosaerba come una sorgente che emette in tutte le direzioni.</p>
+<ul class="req"><li>Quanta potenza sonora emette?</li><li>A che distanza il livello scende a 60 dB?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(P=2{,}3\cdot10^{-2}\) W; circa 42 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(P=I\cdot4\pi r^2=2{,}0\cdot10^{-4}\cdot4\pi\cdot3{,}0^2=2{,}3\cdot10^{-2}\) W.</li>
+<li>60 dB corrispondono a \(I=10^{-12}\cdot10^{6}=1{,}0\cdot10^{-6}\) W/m².</li>
+<li>Da \(I=\dfrac{P}{4\pi r^2}\): \(r=\sqrt{\dfrac{P}{4\pi I}}=\sqrt{\dfrac{2{,}26\cdot10^{-2}}{4\pi\cdot1{,}0\cdot10^{-6}}}=42\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-8"><div class="head"><span class="n">8</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un paio di tappi per le orecchie riduce il livello sonoro di 20 dB.</p>
+<ul class="req"><li>Di che fattore riduce l’intensità che arriva al timpano?</li></ul>
+<details class="ris"><summary>Risultato</summary>Di un fattore 100.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(-20=10\log\dfrac{I_2}{I_1}\Rightarrow\dfrac{I_2}{I_1}=10^{-2}=\dfrac{1}{100}\). Con la regola veloce: due salti da 10 dB, cioè \(10\cdot10=100\).</p>
+</details></div>
+
+<div class="ex" id="e4-9"><div class="head"><span class="n">9</span><span class="lvl" data-l="livello 3"></span></div>
+<p>In un’aula ogni studente che parla, sentito dal centro dell’aula, produce un livello di 60 dB. Durante l’intervallo parlano tutti i 25 studenti, ognuno con lo stesso livello.</p>
+<ul class="req"><li>Quanto vale il livello sonoro al centro dell’aula?</li></ul>
+<details class="ris"><summary>Risultato</summary>Circa 74 dB.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Le intensità si sommano: l’intensità totale è 25 volte quella di una voce.</li>
+<li>\(\Delta\beta=10\log25=14\) dB, quindi \(\beta=60+14=74\) dB.</li></ol>
+<p>Venticinque persone fanno solo 14 dB in più di una: per questo, quando il rumore cresce, ognuno alza un po’ la voce e il livello sale ancora.</p>
+</details></div>
+
+<div class="ex" id="e4-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 3"></span></div>
+<p>A 10 m da una sirena antincendio il livello sonoro è 100 dB.</p>
+<ul class="req"><li>A che distanza il livello scende a 70 dB?</li></ul>
+<details class="ris"><summary>Risultato</summary>Circa 320 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Da 100 a 70 dB ci sono 30 dB in meno: l’intensità diventa \(\dfrac{1}{1000}\).</li>
+<li>\(I\) è proporzionale a \(\dfrac{1}{r^2}\), quindi \(\left(\dfrac{r_2}{r_1}\right)^2=1000\) e \(\dfrac{r_2}{r_1}=\sqrt{1000}=31{,}6\).</li>
+<li>\(r_2=10\cdot31{,}6=316\) m, circa 320 m.</li></ol>
+<p>Nella realtà l’aria assorbe un po’ di energia e gli edifici fanno da schermo: il livello scende anche più in fretta.</p>
+</details></div>
+
+<div class="ex" id="e4-11"><div class="head"><span class="n">11</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Come nell’esempio del giardino, un altoparlante emette in tutte le direzioni una potenza sonora di 0,10 W.</p>
+<ul class="req"><li>Quanto vale il livello sonoro a 2,0 m?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(I=2{,}0\cdot10^{-3}\) W/m², 93 dB.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(I=\dfrac{0{,}10}{4\pi\cdot2{,}0^2}=2{,}0\cdot10^{-3}\) W/m².</li>
+<li>\(\beta=10\log\dfrac{2{,}0\cdot10^{-3}}{10^{-12}}=10\log\left(2{,}0\cdot10^{9}\right)=10\cdot9{,}3=93\) dB.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Il timpano ha un’area di circa \(6{,}0\cdot10^{-5}\) m². Ascolti musica in cuffia a 90 dB per un’ora.</p>
+<ul class="req"><li>Quanta potenza sonora arriva al timpano?</li><li>Quanta energia riceve in un’ora?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(P=6{,}0\cdot10^{-8}\) W; \(E=2{,}2\cdot10^{-4}\) J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>90 dB: \(I=10^{-12}\cdot10^{9}=1{,}0\cdot10^{-3}\) W/m².</li>
+<li>\(P=I\,A=1{,}0\cdot10^{-3}\cdot6{,}0\cdot10^{-5}=6{,}0\cdot10^{-8}\) W.</li>
+<li>\(E=P\,t=6{,}0\cdot10^{-8}\cdot3600=2{,}2\cdot10^{-4}\) J.</li></ol>
+<p>È un’energia piccolissima, eppure ascoltare a lungo a 90 dB può danneggiare l’udito: l’orecchio è costruito per suoni molto più deboli.</p>
+</details></div>
+
+<div class="pager"><a href="3-equazione-suono.html">Indietro: lezione 3, equazione d’onda e suono</a><a href="5-effetto-doppler.html">Avanti: lezione 5, effetto Doppler</a></div>
+</main>
+<footer>Fisica per le superiori, unità sulle onde e il suono</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

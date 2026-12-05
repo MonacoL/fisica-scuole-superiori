@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Effetto Doppler</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Onde e suono</a> / Lezione 5</div>
+<h1>Lezione 5: l’effetto Doppler</h1>
+<p class="sub">Perché la sirena di un’ambulanza sembra più acuta quando arriva e più grave quando se ne va, e come si calcola la frequenza che senti.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#fenomeno">Il fenomeno</a><a href="#sorgente">Sorgente in moto</a><a href="#osservatore">Osservatore in moto</a><a href="#generale">Caso generale</a><a href="#asimmetria">Muro del suono</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>spiegare con i fronti d’onda perché una sorgente che si avvicina sembra più acuta;</li>
+<li>calcolare la frequenza percepita quando si muove la sorgente, l’osservatore o tutti e due;</li>
+<li>scegliere i segni della formula ragionando su avvicinamento e allontanamento;</li>
+<li>descrivere a parole che cosa succede quando un aereo raggiunge la velocità del suono.</li></ul></div>
+
+<h2 id="fenomeno"><span class="num">1</span>Il fenomeno</h2>
+<p>Sei sul marciapiede e passa un’ambulanza con la sirena accesa. Mentre si avvicina il suono è più acuto di quello che sentiresti se fosse ferma; appena ti supera diventa di colpo più grave. Chi sta sull’ambulanza, invece, sente sempre la stessa nota. Qualcosa di simile succede se sei tu a correre verso una sorgente ferma, o ad allontanartene.</p>
+<div class="box formula"><div class="bt">Effetto Doppler</div><div class="bb">
+<p>L’<b>effetto Doppler</b> è la variazione della frequenza percepita da un osservatore quando la sorgente sonora e l’osservatore si muovono l’uno rispetto all’altro, e rispetto all’aria in cui viaggia il suono. Prende il nome dal fisico austriaco Christian Doppler, che lo spiegò nel 1842.</p>
+<ul><li>Sorgente e osservatore si <b>avvicinano</b>: la frequenza percepita è <b>maggiore</b> di quella emessa, il suono è più acuto.</li>
+<li>Si <b>allontanano</b>: la frequenza percepita è <b>minore</b>, il suono è più grave.</li></ul>
+</div></div>
+<p>In questa lezione chiami \(f\) la frequenza emessa dalla sorgente, \(f'\) quella percepita dall’osservatore e \(v\) la velocità del suono nell’aria, che supponi ferma. Le velocità della sorgente e dell’osservatore rispetto all’aria sono \(v_{\text{sorg}}\) e \(v_{\text{oss}}\), sempre più piccole di \(v\).</p>
+
+<h2 id="sorgente"><span class="num">2</span>Sorgente in moto, osservatore fermo</h2>
+<p>Una sorgente ferma emette una compressione ogni periodo \(T\). Le compressioni si allontanano in tutte le direzioni alla velocità \(v\) e formano fronti d’onda circolari con lo stesso centro, a distanza \(\lambda=vT\) l’uno dall’altro.</p>
+<p>Se la sorgente si muove verso destra, tra una compressione e la successiva avanza di \(v_{\text{sorg}}T\). Ogni nuovo fronte parte un po’ più a destra del precedente:</p>
+<div class="fig w-lg"><img src="../assets/fig/f25.svg" alt="A sinistra cerchi concentrici attorno a una sorgente ferma; a destra cerchi con il centro che si sposta verso destra, fitti davanti alla sorgente in moto e radi dietro"><div class="cap">Ogni cerchio è una compressione, partita quando la sorgente era al suo centro. Davanti alla sorgente in moto i fronti sono più vicini, dietro più lontani.</div></div>
+<p>Davanti alla sorgente la distanza tra due compressioni si accorcia:</p>
+\[ \lambda'=\lambda-v_{\text{sorg}}T=(v-v_{\text{sorg}})\,T \]
+<p>Le compressioni viaggiano sempre a velocità \(v\), perché la velocità del suono dipende solo dall’aria. All’osservatore fermo arrivano quindi con frequenza</p>
+\[ f'=\frac{v}{\lambda'}=\frac{v}{(v-v_{\text{sorg}})\,T}=f\,\frac{v}{v-v_{\text{sorg}}} \]
+<p>Dietro la sorgente, al contrario, \(\lambda'=(v+v_{\text{sorg}})\,T\) e la frequenza diminuisce.</p>
+<div class="box formula"><div class="bt">Sorgente in moto, osservatore fermo</div><div class="bb">
+\[ \text{si avvicina:}\quad f'=f\,\frac{v}{v-v_{\text{sorg}}}\qquad\qquad \text{si allontana:}\quad f'=f\,\frac{v}{v+v_{\text{sorg}}} \]
+<p>Davanti alla sorgente la lunghezza d’onda è \(\lambda'=\dfrac{v-v_{\text{sorg}}}{f}\), dietro \(\lambda'=\dfrac{v+v_{\text{sorg}}}{f}\).</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: il clacson di un motorino</div><div class="bb">
+<p>Un motorino viaggia a 15 m/s e suona il clacson, che emette a 600 Hz. Che frequenza senti quando si avvicina e quando si allontana? Quanto vale la lunghezza d’onda davanti al motorino? (\(v=340\) m/s)</p>
+<ol><li>Si avvicina: \(f'=600\cdot\dfrac{340}{340-15}=600\cdot\dfrac{340}{325}=628\) Hz.</li>
+<li>Si allontana: \(f'=600\cdot\dfrac{340}{340+15}=600\cdot\dfrac{340}{355}=575\) Hz.</li>
+<li>Davanti: \(\lambda'=\dfrac{340-15}{600}=0{,}542\) m, contro i \(\dfrac{340}{600}=0{,}567\) m del motorino fermo.</li></ol>
+<p>Quando il motorino ti passa davanti la frequenza scende di più di 50 Hz in un attimo: è il classico “iiii-ooooo”.</p>
+</div></div>
+
+<h2 id="osservatore"><span class="num">3</span>Osservatore in moto, sorgente ferma</h2>
+<p>Ora la sorgente è ferma e i fronti d’onda sono cerchi concentrici a distanza \(\lambda\). Se cammini verso la sorgente con velocità \(v_{\text{oss}}\), le compressioni ti vengono incontro con velocità relativa \(v+v_{\text{oss}}\). La lunghezza d’onda non cambia, ma in un secondo ne incontri di più:</p>
+\[ f'=\frac{v+v_{\text{oss}}}{\lambda}=f\,\frac{v+v_{\text{oss}}}{v} \]
+<p>Se ti allontani, le compressioni ti raggiungono con velocità relativa \(v-v_{\text{oss}}\) e ne incontri di meno.</p>
+<div class="box formula"><div class="bt">Osservatore in moto, sorgente ferma</div><div class="bb">
+\[ \text{si avvicina:}\quad f'=f\,\frac{v+v_{\text{oss}}}{v}\qquad\qquad \text{si allontana:}\quad f'=f\,\frac{v-v_{\text{oss}}}{v} \]
+<p>Qui la lunghezza d’onda resta \(\lambda=\dfrac{v}{f}\): cambia solo il ritmo con cui l’osservatore incontra le compressioni.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: in bicicletta verso un allarme</div><div class="bb">
+<p>L’allarme di un negozio suona a 800 Hz. Vai in bicicletta verso il negozio a 8,0 m/s. Che frequenza senti?</p>
+\[ f'=800\cdot\frac{340+8{,}0}{340}=800\cdot1{,}024=819\ \text{Hz} \]
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Immagina le onde del mare che arrivano a riva, una ogni 5 secondi. Se stai fermo sulla spiaggia ne conti 12 al minuto. Se entri in acqua camminando verso il largo, le creste ti vengono incontro e ne conti di più al minuto; se torni verso riva, ti inseguono e ne conti di meno. Le onde sono sempre le stesse: cambia il ritmo con cui le incontri.</p>
+</div></div>
+
+<h2 id="generale"><span class="num">4</span>Il caso generale</h2>
+<p>Se si muovono tutti e due, gli effetti si combinano: la sorgente cambia la lunghezza d’onda, l’osservatore cambia il ritmo con cui incontra i fronti.</p>
+<div class="box formula"><div class="bt">Effetto Doppler, caso generale</div><div class="bb">
+\[ f'=f\,\frac{v\pm v_{\text{oss}}}{v\mp v_{\text{sorg}}} \]
+<ul><li>Al numeratore: <b>più</b> se l’osservatore si muove <b>verso</b> la sorgente, <b>meno</b> se se ne allontana.</li>
+<li>Al denominatore: <b>meno</b> se la sorgente si muove <b>verso</b> l’osservatore, <b>più</b> se se ne allontana.</li></ul>
+<p>Le velocità vanno inserite in valore assoluto: i segni contengono già il verso del moto. Se uno dei due è fermo, la sua velocità è zero e ritrovi le formule precedenti.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Per non sbagliare i segni, ragiona così: ogni moto che <b>avvicina</b> sorgente e osservatore deve <b>far salire</b> \(f'\). Il segno giusto al numeratore lo rende più grande, quello giusto al denominatore lo rende più piccolo.</li>
+<li>Conta il verso di ciascun moto rispetto all’altro: “destra” e “sinistra” non bastano. Un’auto della polizia che insegue un’altra auto si muove verso di essa; l’auto inseguita si allontana dalla polizia.</li>
+<li>La frequenza percepita non dipende dalla distanza: un’ambulanza che si avvicina a velocità costante ha sempre la stessa nota, più forte man mano che arriva. La nota cambia di colpo quando ti passa accanto.</li></ul>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: il sonar di un pipistrello</div><div class="bb">
+<p>Un pipistrello vola a 6,0 m/s verso una parete ed emette ultrasuoni a 40 kHz. Che frequenza ha l’eco che sente tornare dalla parete?</p>
+<ol><li><b>Andata.</b> La parete è un osservatore fermo e il pipistrello una sorgente che si avvicina: \(f_1=40\,000\cdot\dfrac{340}{340-6{,}0}=40\,720\) Hz.</li>
+<li><b>Ritorno.</b> La parete riflette il suono con la frequenza \(f_1\) e fa da sorgente ferma; il pipistrello è un osservatore che le va incontro: \(f_2=40\,720\cdot\dfrac{340+6{,}0}{340}=41\,440\) Hz.</li>
+<li>In una sola formula: \(f_2=f\,\dfrac{v+v_{\text{pip}}}{v-v_{\text{pip}}}=40\,000\cdot\dfrac{346}{334}=41\,440\) Hz.</li></ol>
+<p>Dalla differenza tra l’eco e il suono emesso, circa 1,4 kHz, il pipistrello “sente” quanto velocemente si sta avvicinando all’ostacolo. Gli ecografi Doppler degli ospedali usano lo stesso principio per misurare la velocità del sangue nelle vene.</p>
+</div></div>
+
+<h2 id="asimmetria"><span class="num">5</span>Sorgente o osservatore? Il muro del suono</h2>
+<p>Muoversi verso una sorgente ferma oppure far muovere la sorgente con la stessa velocità non dà lo stesso risultato. Il grafico confronta i due casi per una sorgente da 500 Hz, al variare della velocità di avvicinamento \(V\).</p>
+<div class="fig w-md"><img src="../assets/fig/f26.svg" alt="Frequenza percepita in funzione della velocità di avvicinamento: se si muove l'osservatore la crescita è una retta da 500 a 1000 Hz; se si muove la sorgente la curva cresce sempre più rapidamente e sale verso l'infinito avvicinandosi a 340 metri al secondo"><div class="cap">Con l’osservatore in moto la frequenza cresce in linea retta. Con la sorgente in moto cresce sempre più in fretta e, vicino alla velocità del suono, non ha limite.</div></div>
+<ul><li>A bassa velocità le due curve quasi coincidono: per un motorino o una bicicletta la differenza è piccola.</li>
+<li>A parità di velocità, la frequenza è sempre più alta quando è la sorgente a muoversi.</li>
+<li>Quando la velocità della sorgente si avvicina a quella del suono, il denominatore \(v-v_{\text{sorg}}\) tende a zero e \(f'\) cresce senza limite.</li></ul>
+<div class="box approf"><div class="bt">Approfondimento: il bang supersonico</div><div class="bb">
+<p>Pensa a un aereo che vola sempre più veloce. Davanti a lui i fronti d’onda del rumore dei motori si stringono sempre di più, perché l’aereo quasi li raggiunge. Quando arriva alla velocità del suono i fronti non riescono più a staccarsi dal muso: si ammucchiano tutti nello stesso posto e formano una specie di parete d’aria compressa, il “muro del suono”.</p>
+<p>Se l’aereo va ancora più veloce, supera i fronti che ha emesso e se li lascia dietro, raccolti in un cono che si allarga alle sue spalle. Quando il bordo del cono passa sopra di te, senti un colpo secco, come uno scoppio: è il bang supersonico, un unico rumore fortissimo senza una frequenza precisa. Lo stesso succede in piccolo con lo schiocco di una frusta, la cui punta supera la velocità del suono.</p>
+</div></div>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Tu e un amico pedalate uno dietro l’altro alla stessa velocità, e lui suona un campanello. Senti la stessa frequenza che sentiresti se foste fermi tutti e due?</p>
+<details><summary>Risposta</summary>Sì. Lui è una sorgente che si avvicina a te, tu un osservatore che si allontana da lui con la stessa velocità: \(f'=f\,\dfrac{v-u}{v-u}=f\). Non vi muovete l’uno rispetto all’altro, e l’aria ferma non cambia il risultato.</details>
+</div></div>
+
+<h2 id="esercizi"><span class="num">6</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: velocità del suono nell’aria 340 m/s; l’aria è ferma.</p>
+
+<div class="ex" id="e5-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un’ambulanza viaggia a 25 m/s con la sirena che emette a 700 Hz. Sei fermo sul marciapiede.</p>
+<ul class="req"><li>Che frequenza senti mentre si avvicina?</li><li>E dopo che ti ha superato?</li></ul>
+<details class="ris"><summary>Risultato</summary>756 Hz; 652 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Sorgente che si avvicina: \(f'=700\cdot\dfrac{340}{340-25}=700\cdot\dfrac{340}{315}=756\) Hz.</li>
+<li>Sorgente che si allontana: \(f'=700\cdot\dfrac{340}{340+25}=700\cdot\dfrac{340}{365}=652\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un altoparlante fermo emette una nota a 1000 Hz. Corri a 5,0 m/s.</p>
+<ul class="req"><li>Che frequenza senti se corri verso l’altoparlante?</li><li>E se corri allontanandoti?</li></ul>
+<details class="ris"><summary>Risultato</summary>1015 Hz; 985 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Osservatore che si avvicina: \(f'=1000\cdot\dfrac{340+5{,}0}{340}=1015\) Hz.</li>
+<li>Osservatore che si allontana: \(f'=1000\cdot\dfrac{340-5{,}0}{340}=985\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-3"><div class="head"><span class="n">3</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Sei fermo vicino a un passaggio a livello. Il fischio di un treno ti arriva a 520 Hz mentre il treno si avvicina e a 460 Hz quando si allontana.</p>
+<ul class="req"><li>Quanto vale la velocità del treno?</li><li>Che frequenza emette il fischio?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(v_{\text{sorg}}=20{,}8\) m/s, circa 75 km/h; \(f=488\) Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Scrivi le due frequenze: \(520=f\,\dfrac{v}{v-v_{\text{sorg}}}\) e \(460=f\,\dfrac{v}{v+v_{\text{sorg}}}\).</li>
+<li>Dividi la prima per la seconda: \(f\) e \(v\) al numeratore si semplificano e resta \(\dfrac{520}{460}=\dfrac{v+v_{\text{sorg}}}{v-v_{\text{sorg}}}\).</li>
+<li>\(520\,(v-v_{\text{sorg}})=460\,(v+v_{\text{sorg}})\Rightarrow v_{\text{sorg}}=v\,\dfrac{520-460}{520+460}=340\cdot\dfrac{60}{980}=20{,}8\) m/s.</li>
+<li>Dalla prima: \(f=520\cdot\dfrac{v-v_{\text{sorg}}}{v}=520\cdot\dfrac{319{,}2}{340}=488\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-4"><div class="head"><span class="n">4</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una sorgente emette a 500 Hz. Confronta due situazioni: la sorgente si avvicina a te a 30 m/s mentre sei fermo; oppure la sorgente è ferma e sei tu ad avvicinarti a 30 m/s.</p>
+<ul class="req"><li>Calcola la frequenza percepita nei due casi.</li><li>In quale caso è maggiore? Perché?</li></ul>
+<details class="ris"><summary>Risultato</summary>Sorgente in moto: 548 Hz. Osservatore in moto: 544 Hz. È maggiore quando si muove la sorgente.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Sorgente: \(f'=500\cdot\dfrac{340}{310}=548\) Hz.</li>
+<li>Osservatore: \(f'=500\cdot\dfrac{370}{340}=544\) Hz.</li></ol>
+<p>I due casi non sono simmetrici perché il suono viaggia nell’aria. Se si muove la sorgente cambia la lunghezza d’onda nell’aria; se si muove l’osservatore la lunghezza d’onda resta uguale e cambia solo la velocità con cui la incontri. Lo mostra anche il grafico del paragrafo 5.</p>
+</details></div>
+
+<div class="ex" id="e5-5"><div class="head"><span class="n">5</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una strada di campagna un’auto viaggia a 20 m/s e suona il clacson a 400 Hz. Le stai andando incontro in bicicletta a 6,0 m/s.</p>
+<ul class="req"><li>Che frequenza senti?</li></ul>
+<details class="ris"><summary>Risultato</summary>433 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Vi avvicinate tutti e due: più al numeratore e meno al denominatore.</li>
+<li>\(f'=400\cdot\dfrac{340+6{,}0}{340-20}=400\cdot\dfrac{346}{320}=433\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Un’auto della polizia a 30 m/s insegue un’auto che fugge a 25 m/s sulla stessa strada. La sirena emette a 900 Hz.</p>
+<ul class="req"><li>Che frequenza sente il conducente dell’auto in fuga?</li></ul>
+<details class="ris"><summary>Risultato</summary>915 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>La sorgente (polizia) si muove verso l’osservatore: meno al denominatore.</li>
+<li>L’osservatore (auto in fuga) si muove allontanandosi dalla sorgente: meno al numeratore.</li>
+<li>\(f'=900\cdot\dfrac{340-25}{340-30}=900\cdot\dfrac{315}{310}=915\) Hz.</li></ol>
+<p>Il suono è appena più acuto: la polizia guadagna terreno lentamente, 5 m/s.</p>
+</details></div>
+
+<div class="ex" id="e5-7"><div class="head"><span class="n">7</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Riprendi il motorino dell’esempio: 15 m/s, clacson a 600 Hz.</p>
+<ul class="req"><li>Quanto vale la lunghezza d’onda dietro al motorino?</li><li>Di quanto differisce da quella davanti?</li></ul>
+<details class="ris"><summary>Risultato</summary>0,592 m; 5,0 cm in più di quella davanti (0,542 m).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Dietro: \(\lambda'=\dfrac{v+v_{\text{sorg}}}{f}=\dfrac{355}{600}=0{,}592\) m.</li>
+<li>Davanti era \(\dfrac{325}{600}=0{,}542\) m. La differenza è \(\dfrac{2\cdot15}{600}=0{,}050\) m \(=5{,}0\) cm.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-8"><div class="head"><span class="n">8</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Un pipistrello vola verso una parete ed emette ultrasuoni a 50,0 kHz. L’eco che torna indietro ha frequenza 51,5 kHz.</p>
+<ul class="req"><li>Con che velocità vola il pipistrello?</li></ul>
+<details class="ris"><summary>Risultato</summary>Circa 5,0 m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Come nell’esempio svolto, andata e ritorno insieme danno \(f_2=f\,\dfrac{v+u}{v-u}\), dove \(u\) è la velocità del pipistrello.</li>
+<li>\(f_2\,(v-u)=f\,(v+u)\Rightarrow u=v\,\dfrac{f_2-f}{f_2+f}\).</li>
+<li>\(u=340\cdot\dfrac{1{,}5}{101{,}5}=5{,}0\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-9"><div class="head"><span class="n">9</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una moto da corsa sfreccia verso di te a 40 m/s, con il motore che emette un suono a 300 Hz.</p>
+<ul class="req"><li>Che frequenza senti?</li></ul>
+<details class="ris"><summary>Risultato</summary>340 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(f'=300\cdot\dfrac{340}{340-40}=300\cdot\dfrac{340}{300}=340\) Hz.</p>
+</details></div>
+
+<div class="ex" id="e5-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Vuoi che la frequenza percepita sia il 10% più alta di quella emessa.</p>
+<ul class="req"><li>A che velocità deve avvicinarsi la sorgente, se tu sei fermo?</li><li>A che velocità devi avvicinarti tu, se la sorgente è ferma?</li></ul>
+<details class="ris"><summary>Risultato</summary>Sorgente: 30,9 m/s. Osservatore: 34 m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Sorgente: \(\dfrac{v}{v-v_{\text{sorg}}}=1{,}10\Rightarrow v-v_{\text{sorg}}=\dfrac{v}{1{,}10}\Rightarrow v_{\text{sorg}}=340\left(1-\dfrac{1}{1{,}10}\right)=30{,}9\) m/s.</li>
+<li>Osservatore: \(\dfrac{v+v_{\text{oss}}}{v}=1{,}10\Rightarrow v_{\text{oss}}=0{,}10\cdot340=34\) m/s.</li></ol>
+<p>Di nuovo, la sorgente ottiene lo stesso effetto con una velocità un po’ minore.</p>
+</details></div>
+
+<div class="ex" id="e5-11"><div class="head"><span class="n">11</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Sei seduto in un pullman che viaggia a 20 m/s. Sul sedile davanti, un passeggero ascolta musica da una cassa che emette un la a 440 Hz.</p>
+<ul class="req"><li>Senti la nota a 440 Hz? Perché?</li></ul>
+<details class="ris"><summary>Risultato</summary>Sì, la senti a 440 Hz: rispetto all’aria del pullman, sorgente e osservatore sono fermi.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Dentro il pullman l’aria viaggia con voi: il suono si propaga in quell’aria, rispetto alla quale tu e la cassa siete fermi. Non c’è effetto Doppler: è come se foste tutti e due fermi.</p>
+</details></div>
+
+<div class="pager"><a href="4-intensita-decibel.html">Indietro: lezione 4, intensità e decibel</a><a href="6-interferenza-battimenti.html">Avanti: lezione 6, interferenza e battimenti</a></div>
+</main>
+<footer>Fisica per le superiori, unità sulle onde e il suono</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

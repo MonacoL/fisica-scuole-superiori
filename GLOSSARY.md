@@ -32,3 +32,13 @@ _Avoid_: box (nel testo per lo studente)
 **Materiale dello studente**:
 Le pagine del libro di testo e le verifiche che lo studente porta, fotografate o in PDF; servono a capire il programma e restano fuori dal sito.
 _Avoid_: materiale preliminare, fonti
+
+## Termini e simboli di fisica
+
+**Ventre**:
+Due significati nel testo per lo studente: in un'onda che si propaga è il punto più basso, opposto alla cresta; in un'onda stazionaria è il punto in cui l'oscillazione è massima, opposto al nodo. La lezione sulle onde stazionarie avvisa del cambio di significato.
+_Avoid_: antinodo, gola
+
+**Velocità della sorgente e dell'osservatore**:
+Nell'effetto Doppler si scrivono \(v_{\text{sorg}}\) e \(v_{\text{oss}}\), e chi riceve il suono si chiama osservatore. \(v_S\) e \(v_P\) restano le velocità delle onde sismiche S e P.
+_Avoid_: \(v_s\), \(v_r\), ricevitore

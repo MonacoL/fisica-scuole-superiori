@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Interferenza e battimenti</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Onde e suono</a> / Lezione 6</div>
+<h1>Lezione 6: interferenza, diffrazione e battimenti</h1>
+<p class="sub">Che cosa succede quando due onde si incontrano, perché il suono gira attorno agli angoli e perché due note quasi uguali “pulsano”.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#sovrapposizione">Sovrapposizione</a><a href="#interferenza">Interferenza</a><a href="#sorgenti">Due sorgenti</a><a href="#diffrazione">Diffrazione</a><a href="#battimenti">Battimenti</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>enunciare il principio di sovrapposizione e usarlo per sommare due impulsi o due onde;</li>
+<li>stabilire se in un punto due sorgenti in fase danno interferenza costruttiva o distruttiva, dalla differenza di cammino;</li>
+<li>spiegare la diffrazione e calcolare l’angolo di diffrazione di una fenditura o di un foro;</li>
+<li>calcolare la frequenza dei battimenti tra due suoni.</li></ul></div>
+
+<h2 id="sovrapposizione"><span class="num">1</span>Il principio di sovrapposizione</h2>
+<p>Su una corda tesa manda un impulso da un estremo, mentre un amico ne manda un altro dall’estremo opposto. I due impulsi si vengono incontro, per un istante si sovrappongono e poi proseguono ognuno per la sua strada, con la stessa forma di prima, come se non si fossero mai incontrati.</p>
+<div class="box formula"><div class="bt">Principio di sovrapposizione</div><div class="bb">
+<p>Quando due o più onde passano nello stesso punto nello stesso istante, lo spostamento del punto è la <b>somma</b> degli spostamenti che produrrebbe ciascuna onda da sola:</p>
+\[ y=y_1+y_2 \]
+<p>Dopo essersi sovrapposte, le onde continuano a propagarsi senza essere cambiate.</p>
+</div></div>
+<div class="fig w-lg"><img src="../assets/fig/f27.svg" alt="A sinistra due impulsi verso l'alto che si incontrano formano un impulso alto il doppio; a destra un impulso verso l'alto e uno verso il basso che si incontrano lasciano la corda piatta"><div class="cap">Gli spostamenti si sommano con il loro segno: due gobbe verso l’alto fanno una gobba alta il doppio, una gobba e una “buca” uguali si annullano per un istante.</div></div>
+<p>Nel caso a destra, nell’istante in cui la corda è piatta l’energia non è sparita: i punti della corda si stanno muovendo, e un attimo dopo i due impulsi riappaiono.</p>
+
+<h2 id="interferenza"><span class="num">2</span>Interferenza costruttiva e distruttiva</h2>
+<p>Se a sovrapporsi sono due onde armoniche con la stessa frequenza e la stessa ampiezza \(A\), il risultato dipende da come sono “sfasate” tra loro. Il fenomeno si chiama <b>interferenza</b>.</p>
+<div class="fig w-lg"><img src="../assets/fig/f28.svg" alt="A sinistra due sinusoidi uguali e allineate si sommano in una sinusoide di ampiezza doppia; a destra due sinusoidi sfasate di mezzo periodo si sommano dando una linea piatta"><div class="cap">A sinistra le creste coincidono con le creste; a destra ogni cresta coincide con un punto più basso dell’altra onda.</div></div>
+<div class="box formula"><div class="bt">Interferenza</div><div class="bb">
+<ul><li><b>Interferenza costruttiva</b>: le onde sono <b>in fase</b>, una cresta si sovrappone a una cresta e un punto più basso a un punto più basso. L’onda risultante ha ampiezza \(2A\).</li>
+<li><b>Interferenza distruttiva</b>: le onde sono <b>in opposizione di fase</b>, una cresta si sovrappone a un punto più basso dell’altra onda. Le onde si annullano e l’ampiezza è zero.</li></ul>
+<p>Per il suono, in fase vuol dire compressione su compressione e rarefazione su rarefazione: il suono è più forte. In opposizione di fase una compressione cade su una rarefazione: la pressione resta costante e non si sente nulla.</p>
+</div></div>
+<p>Se le ampiezze sono diverse, \(A_1\) e \(A_2\), l’ampiezza risultante vale \(A_1+A_2\) nell’interferenza costruttiva e \(\left|A_1-A_2\right|\) in quella distruttiva.</p>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Le cuffie con la cancellazione del rumore usano l’interferenza distruttiva. Un microfono sulla cuffia ascolta il rumore che arriva da fuori; un circuito elettronico produce un suono uguale ma in opposizione di fase, cioè con una rarefazione dove il rumore ha una compressione, e lo manda nell’altoparlante della cuffia. Vicino all’orecchio i due suoni si sommano e il rumore si attenua molto.</p>
+</div></div>
+
+<h2 id="sorgenti"><span class="num">3</span>Due sorgenti coerenti</h2>
+<p>Per vedere effetti di interferenza stabili servono due sorgenti che vibrano con la stessa frequenza e mantengono sempre lo stesso “passo” l’una rispetto all’altra.</p>
+<div class="box formula"><div class="bt">Sorgenti coerenti</div><div class="bb">
+<p>Due sorgenti sono <b>coerenti</b> se emettono onde della stessa frequenza con una differenza di fase che resta costante nel tempo. Sono <b>in fase</b> se vibrano esattamente insieme, come due altoparlanti collegati allo stesso amplificatore.</p>
+</div></div>
+<p>Considera due altoparlanti in fase e un ascoltatore che dista \(d_1\) dal primo e \(d_2\) dal secondo. Le due onde partono insieme, ma una percorre più strada dell’altra. Conta solo la <b>differenza di cammino</b> \(\Delta d=\left|d_2-d_1\right|\):</p>
+<ul><li>se \(\Delta d\) è un numero intero di lunghezze d’onda, le due onde arrivano in fase, come due punti di un’onda a distanza \(\lambda\) (<a href="3-equazione-suono.html#fase">lezione 3</a>);</li>
+<li>se \(\Delta d\) è mezza lunghezza d’onda, o mezza più un numero intero, arrivano in opposizione di fase.</li></ul>
+<div class="box formula"><div class="bt">Condizioni di interferenza per due sorgenti in fase</div><div class="bb">
+\[ \text{costruttiva:}\quad \Delta d=k\lambda\qquad k=0,1,2,\ldots \]
+\[ \text{distruttiva:}\quad \Delta d=\left(k+\frac12\right)\lambda\qquad k=0,1,2,\ldots \]
+<p>Nei punti intermedi il suono ha un’intensità compresa tra le due situazioni.</p>
+</div></div>
+<div class="fig w-md"><img src="../assets/fig/f29.svg" alt="Due sorgenti con i fronti d'onda circolari: dal punto medio partono linee verdi dove l'interferenza è costruttiva, alternate a linee rosse tratteggiate dove è distruttiva"><div class="cap">Davanti a due sorgenti in fase le zone di suono forte (linee verdi) si alternano a zone di silenzio (linee rosse). Sulla linea centrale \(\Delta d=0\) e l’interferenza è sempre costruttiva.</div></div>
+<p>Camminando davanti ai due altoparlanti, parallelamente alla linea che li unisce, senti il suono diventare forte, debole, di nuovo forte. L’energia non si crea e non si distrugge: viene ridistribuita, meno nelle zone di interferenza distruttiva e di più in quelle di interferenza costruttiva.</p>
+<div class="box esempio"><div class="bt">Esempio svolto: suono forte o silenzio?</div><div class="bb">
+<p>Due altoparlanti \(A\) e \(B\), a 1,2 m l’uno dall’altro, emettono in fase lo stesso suono. Un ascoltatore sta 1,6 m davanti a \(B\), sulla perpendicolare alla linea \(AB\). Che cosa sente se la frequenza è 425 Hz? E se è 850 Hz? (\(v=340\) m/s)</p>
+<ol><li>Distanze: \(d_B=1{,}6\) m e, con il teorema di Pitagora, \(d_A=\sqrt{1{,}2^2+1{,}6^2}=2{,}0\) m.</li>
+<li>Differenza di cammino: \(\Delta d=2{,}0-1{,}6=0{,}40\) m.</li>
+<li>A 425 Hz: \(\lambda=\dfrac{340}{425}=0{,}80\) m, quindi \(\Delta d=\dfrac{\lambda}{2}\): interferenza distruttiva, l’ascoltatore non sente quasi nulla.</li>
+<li>A 850 Hz: \(\lambda=\dfrac{340}{850}=0{,}40\) m, quindi \(\Delta d=\lambda\): interferenza costruttiva, suono forte.</li></ol>
+<p>Nella realtà il silenzio non è mai perfetto: l’onda che percorre più strada arriva un po’ più debole, e le pareti riflettono il suono.</p>
+</div></div>
+<div class="box approf"><div class="bt">Approfondimento: da dove vengono le condizioni</div><div class="bb">
+<p>Le stesse condizioni si ottengono anche con l’equazione d’onda della lezione 3. Si scrive lo spostamento prodotto in un punto da ciascuna sorgente, con le distanze \(d_1\) e \(d_2\) al posto di \(x\), e si sommano le due funzioni seno con una formula di trigonometria che si studia più avanti. Il risultato è un’onda della stessa frequenza, con un’ampiezza costante nel tempo che dipende soltanto dalla differenza \(d_2-d_1\): vale \(2A\) quando la differenza è un multiplo di \(\lambda\) e zero quando è un multiplo dispari di \(\dfrac{\lambda}{2}\).</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Conta la differenza tra le distanze, non le distanze stesse.</li>
+<li>Prima di confrontare \(\Delta d\) con \(\lambda\), calcola \(\lambda=\dfrac{v}{f}\) con la velocità del suono nel mezzo in cui viaggia.</li>
+<li>Le condizioni scritte qui valgono per sorgenti <b>in fase</b>. Se le sorgenti sono in opposizione di fase, le due condizioni si scambiano.</li></ul>
+</div></div>
+
+<h2 id="diffrazione"><span class="num">4</span>La diffrazione</h2>
+<p>Da una finestra aperta senti la musica che suona in un’auto in strada, anche se dalla tua posizione l’auto non la vedi. Il suono gira attorno agli spigoli della finestra e si allarga nella stanza.</p>
+<div class="box formula"><div class="bt">Diffrazione</div><div class="bb">
+<p>La <b>diffrazione</b> è la capacità di un’onda di aggirare un ostacolo o di allargarsi dopo aver attraversato un’apertura, raggiungendo zone che non sono in linea retta con la sorgente.</p>
+</div></div>
+<p>Quando l’onda arriva all’apertura, ogni punto dell’aria nell’apertura si mette a vibrare e diventa a sua volta una piccola sorgente. Le onde prodotte da tutti questi punti si sovrappongono e formano un’onda che si allarga oltre l’apertura. Quanto si allarga dipende dal rapporto tra la lunghezza d’onda \(\lambda\) e la larghezza \(D\) dell’apertura.</p>
+<div class="fig w-lg"><img src="../assets/fig/f30.svg" alt="Onde piane che attraversano una fenditura: a sinistra la fenditura è molto più larga della lunghezza d'onda e l'onda prosegue dritta; a destra la fenditura è stretta come la lunghezza d'onda e l'onda esce a semicerchi"><div class="cap">Se l’apertura è molto più larga della lunghezza d’onda, l’onda prosegue quasi dritta. Se è larga circa quanto la lunghezza d’onda, si allarga in tutte le direzioni.</div></div>
+<div class="box formula"><div class="bt">Angolo di diffrazione</div><div class="bb">
+<p>Lontano da un’apertura, la maggior parte dell’energia dell’onda diffratta resta entro un angolo \(\theta\) dalla direzione di arrivo, l’<b>angolo di diffrazione</b>:</p>
+\[ \text{fenditura di larghezza }D:\quad \sin\theta=\frac{\lambda}{D}\qquad\qquad \text{foro circolare di diametro }D:\quad \sin\theta=1{,}22\,\frac{\lambda}{D} \]
+<p>Più \(\lambda\) è grande rispetto a \(D\), più l’onda si allarga. Se \(\dfrac{\lambda}{D}\) è uguale o maggiore di 1 (di 0,82 per un foro) la formula non dà un angolo: l’onda si sparpaglia praticamente in tutte le direzioni.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: dalla porta della palestra</div><div class="bb">
+<p>La porta della palestra, larga 0,90 m, è aperta. Dentro si sentono un suono grave a 200 Hz e un fischio a 2000 Hz. Come si diffondono nel corridoio? (\(v=340\) m/s)</p>
+<ol><li>200 Hz: \(\lambda=\dfrac{340}{200}=1{,}7\) m, maggiore della porta. \(\dfrac{\lambda}{D}=1{,}9\): il suono grave si allarga in tutto il corridoio.</li>
+<li>2000 Hz: \(\lambda=0{,}17\) m e \(\sin\theta=\dfrac{0{,}17}{0{,}90}=0{,}19\), quindi \(\theta=11^\circ\). Il fischio esce dalla porta in un fascio abbastanza stretto.</li></ol>
+<p>Per questo, da lontano o da dietro un angolo, di una festa si sentono soprattutto i bassi.</p>
+</div></div>
+<p>Lo stesso succede all’uscita di un altoparlante, che è un foro circolare. Un altoparlante grande, di 20 cm, per un suono a 1000 Hz ha \(1{,}22\,\dfrac{\lambda}{D}=1{,}22\cdot\dfrac{0{,}34}{0{,}20}=2{,}1\): il suono va in tutte le direzioni. A 5000 Hz invece \(\sin\theta=0{,}41\) e \(\theta=25^\circ\). Per diffondere bene anche gli acuti le casse acustiche hanno un altoparlante piccolo dedicato, il <b>tweeter</b>.</p>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Perché senti la voce di un compagno che parla dietro l’angolo del corridoio, ma non lo vedi?</p>
+<details><summary>Risposta</summary>Anche la luce è un’onda, ma la sua lunghezza d’onda è meno di un millesimo di millimetro, piccolissima rispetto allo spigolo e alla larghezza del corridoio: la luce prosegue in linea retta. La voce ha lunghezze d’onda da qualche decina di centimetri a qualche metro, simili alle dimensioni degli ostacoli: gira attorno all’angolo.</details>
+</div></div>
+
+<h2 id="battimenti"><span class="num">5</span>I battimenti</h2>
+<p>Fai suonare insieme due diapason che dovrebbero dare la stessa nota, ma uno è leggermente stonato. Invece di una nota fissa senti un suono che cresce e cala con regolarità: forte, debole, forte, debole. Queste pulsazioni si chiamano <b>battimenti</b>.</p>
+<p>Le due onde hanno frequenze un po’ diverse, quindi una “guadagna” lentamente sull’altra. In certi istanti arrivano all’orecchio in fase e c’è interferenza costruttiva, suono forte; un po’ dopo una delle due è avanzata di mezzo periodo e c’è interferenza distruttiva, suono debole; poi di nuovo in fase, e così via.</p>
+<div class="fig w-lg"><img src="../assets/fig/f31.svg" alt="Tre grafici in mezzo secondo: un'onda a 40 hertz, un'onda a 44 hertz e la loro somma, che ha un'ampiezza che cresce e cala due volte"><div class="cap">Somma di due onde a 40 Hz e 44 Hz in 0,50 s: l’ampiezza va da forte a debole e torna forte due volte, cioè 4 battimenti al secondo.</div></div>
+<div class="box formula"><div class="bt">Frequenza dei battimenti</div><div class="bb">
+\[ f_{\text{batt}}=\left|f_1-f_2\right| \]
+<p>Il numero di volte al secondo in cui il suono passa da forte a debole è uguale alla differenza tra le frequenze dei due suoni.</p>
+</div></div>
+<p>I musicisti usano i battimenti per accordare gli strumenti. Suonano insieme la corda e una nota di riferimento, per esempio un diapason a 440 Hz, e regolano la tensione della corda finché i battimenti rallentano e spariscono: a quel punto le due frequenze sono uguali.</p>
+<div class="box esempio"><div class="bt">Esempio svolto: accordare una chitarra</div><div class="bb">
+<p>Una corda di chitarra suonata insieme a un diapason da 440 Hz produce 3 battimenti al secondo. Che frequenza può avere la corda? Tendendola un po’, i battimenti diventano 5 al secondo. Qual era la frequenza?</p>
+<ol><li>\(\left|f-440\right|=3\), quindi \(f=443\) Hz oppure \(f=437\) Hz.</li>
+<li>Tendendo la corda la sua frequenza aumenta (la velocità delle onde cresce con la tensione, <a href="2-onde-periodiche.html">lezione 2</a>). Se fosse 437 Hz si avvicinerebbe a 440 e i battimenti rallenterebbero; invece accelerano, quindi la corda si allontana da 440 Hz.</li>
+<li>La frequenza era 443 Hz: per accordarla bisogna allentarla.</li></ol>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>La frequenza dei battimenti è la differenza delle frequenze, presa sempre positiva.</li>
+<li>Da \(f_{\text{batt}}\) e da una delle due frequenze ci sono due soluzioni per l’altra: una sopra e una sotto. Per scegliere serve un’informazione in più.</li>
+<li>I battimenti si percepiscono come pulsazioni solo se sono lenti. Se le due frequenze differiscono di più di una ventina di hertz, l’orecchio sente due note distinte.</li></ul>
+</div></div>
+
+<h2 id="esercizi"><span class="num">6</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: velocità del suono nell’aria 340 m/s. Le coppie di altoparlanti emettono in fase, se non è detto diversamente.</p>
+
+<div class="ex" id="e6-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due onde con la stessa frequenza e ampiezze 3,0 cm e 2,0 cm si sovrappongono su una corda.</p>
+<ul class="req"><li>Quanto vale l’ampiezza risultante se sono in fase? E se sono in opposizione di fase?</li></ul>
+<details class="ris"><summary>Risultato</summary>5,0 cm; 1,0 cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>In fase gli spostamenti massimi si sommano: \(3{,}0+2{,}0=5{,}0\) cm.</li>
+<li>In opposizione si sottraggono: \(3{,}0-2{,}0=1{,}0\) cm. L’annullamento è completo solo se le ampiezze sono uguali.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due altoparlanti emettono un suono a 340 Hz. Considera quattro punti in cui la differenza di cammino vale 0; 0,50 m; 1,5 m; 2,0 m.</p>
+<ul class="req"><li>In quali punti l’interferenza è costruttiva e in quali distruttiva?</li></ul>
+<details class="ris"><summary>Risultato</summary>Costruttiva a 0 e a 2,0 m; distruttiva a 0,50 m e a 1,5 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\lambda=\dfrac{340}{340}=1{,}0\) m.</li>
+<li>0 e 2,0 m sono multipli interi di \(\lambda\): costruttiva.</li>
+<li>0,50 m \(=\dfrac12\lambda\) e 1,5 m \(=\left(1+\dfrac12\right)\lambda\): distruttiva.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-3"><div class="head"><span class="n">3</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due altoparlanti \(A\) e \(B\) distano 1,8 m. Un ascoltatore si mette 2,4 m davanti ad \(A\), sulla perpendicolare alla linea \(AB\).</p>
+<ul class="req"><li>Quanto vale la differenza di cammino?</li><li>Qual è la frequenza più bassa per cui l’ascoltatore non sente nulla? E la più bassa per cui sente un suono forte (escludendo frequenza zero)?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\Delta d=0{,}60\) m; 283 Hz; 567 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(d_B=\sqrt{2{,}4^2+1{,}8^2}=3{,}0\) m, quindi \(\Delta d=3{,}0-2{,}4=0{,}60\) m.</li>
+<li>Silenzio con la frequenza più bassa vuol dire \(\lambda\) più grande: \(\Delta d=\dfrac{\lambda}{2}\Rightarrow\lambda=1{,}2\) m e \(f=\dfrac{340}{1{,}2}=283\) Hz.</li>
+<li>Suono forte: \(\Delta d=\lambda\Rightarrow\lambda=0{,}60\) m e \(f=\dfrac{340}{0{,}60}=567\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-4"><div class="head"><span class="n">4</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Riprendi i due altoparlanti dell’esempio svolto: \(\Delta d=0{,}40\) m per l’ascoltatore. Ora emettono a 1275 Hz.</p>
+<ul class="req"><li>L’ascoltatore sente un suono forte o debole?</li></ul>
+<details class="ris"><summary>Risultato</summary>Debole: \(\Delta d=1{,}5\,\lambda\), interferenza distruttiva.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\lambda=\dfrac{340}{1275}=0{,}267\) m.</li>
+<li>\(\dfrac{\Delta d}{\lambda}=\dfrac{0{,}40}{0{,}267}=1{,}5\): un numero intero più mezzo, quindi interferenza distruttiva.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-5"><div class="head"><span class="n">5</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due altoparlanti uno di fronte all’altro emettono in fase un suono con \(\lambda=1{,}0\) m. Sei esattamente a metà strada tra i due e ti sposti lungo la linea che li unisce.</p>
+<ul class="req"><li>A metà strada il suono è forte o debole?</li><li>Di quanto devi spostarti per trovare il primo punto di silenzio?</li></ul>
+<details class="ris"><summary>Risultato</summary>Forte; 0,25 m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>A metà strada \(\Delta d=0\): interferenza costruttiva.</li>
+<li>Se ti sposti di \(x\) verso un altoparlante, ti avvicini a quello di \(x\) e ti allontani dall’altro di \(x\): la differenza di cammino diventa \(2x\).</li>
+<li>Primo silenzio: \(2x=\dfrac{\lambda}{2}\Rightarrow x=\dfrac{\lambda}{4}=0{,}25\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un suono a 1000 Hz esce da una porta larga 0,85 m.</p>
+<ul class="req"><li>Quanto vale l’angolo di diffrazione?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\theta=24^\circ\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\lambda=\dfrac{340}{1000}=0{,}34\) m.</li>
+<li>\(\sin\theta=\dfrac{0{,}34}{0{,}85}=0{,}40\Rightarrow\theta=24^\circ\) (con il tasto \(\sin^{-1}\) della calcolatrice in gradi).</li></ol>
+</details></div>
+
+<div class="ex" id="e6-7"><div class="head"><span class="n">7</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una banda musicale sfila in una strada laterale e la senti dalla piazza, senza vederla. Man mano che la banda gira l’angolo ed entra nella piazza, ti sembra che i suoni acuti dei flauti “arrivino” dopo quelli gravi della grancassa.</p>
+<ul class="req"><li>Come lo spieghi?</li></ul>
+<details class="ris"><summary>Risultato</summary>I suoni gravi hanno lunghezze d’onda più grandi e si diffrangono di più attorno agli angoli degli edifici.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Finché la banda è nella via laterale, il suono arriva a te solo girando attorno agli spigoli delle case. La grancassa ha frequenze basse e lunghezze d’onda di qualche metro, simili alla larghezza della via: si diffrange molto e raggiunge la piazza. I flauti suonano note più acute, con lunghezze d’onda di qualche decina di centimetri, piccole rispetto alla via: si diffrangono poco e proseguono quasi in linea retta. Li senti bene solo quando la banda è in vista.</p>
+</details></div>
+
+<div class="ex" id="e6-8"><div class="head"><span class="n">8</span><span class="lvl" data-l="livello 2"></span></div>
+<p>L’altoparlante circolare di una cassa ha diametro 12 cm.</p>
+<ul class="req"><li>Calcola l’angolo di diffrazione per un suono a 4000 Hz e per uno a 8000 Hz.</li></ul>
+<details class="ris"><summary>Risultato</summary>60° a 4000 Hz; 26° a 8000 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>4000 Hz: \(\lambda=0{,}085\) m e \(\sin\theta=1{,}22\cdot\dfrac{0{,}085}{0{,}12}=0{,}86\Rightarrow\theta=60^\circ\).</li>
+<li>8000 Hz: \(\lambda=0{,}0425\) m e \(\sin\theta=0{,}43\Rightarrow\theta=26^\circ\).</li></ol>
+<p>Raddoppiando la frequenza il fascio si stringe: chi non sta davanti alla cassa sente meno gli acuti.</p>
+</details></div>
+
+<div class="ex" id="e6-9"><div class="head"><span class="n">9</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un diapason da 440 Hz e una corda di chitarra da 437 Hz suonano insieme.</p>
+<ul class="req"><li>Quanti battimenti al secondo senti? Ogni quanto tempo il suono torna forte?</li></ul>
+<details class="ris"><summary>Risultato</summary>3 battimenti al secondo; ogni 0,33 s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(f_{\text{batt}}=440-437=3\) Hz.</li>
+<li>Il tempo tra due massimi è \(\dfrac{1}{f_{\text{batt}}}=\dfrac13=0{,}33\) s.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-10"><div class="head"><span class="n">10</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Come nell’esempio della chitarra: una corda e un diapason da 440 Hz producono 4 battimenti al secondo. Allentando un po’ la corda, i battimenti diventano 2 al secondo.</p>
+<ul class="req"><li>Qual era la frequenza iniziale della corda? Qual è ora?</li></ul>
+<details class="ris"><summary>Risultato</summary>Era 444 Hz; ora 442 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>All’inizio \(f=444\) Hz oppure \(f=436\) Hz.</li>
+<li>Allentando, la frequenza diminuisce. Da 436 Hz scenderebbe e i battimenti aumenterebbero; invece diminuiscono, quindi si sta avvicinando a 440 dall’alto.</li>
+<li>Era 444 Hz, ora \(440+2=442\) Hz.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-11"><div class="head"><span class="n">11</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due altoparlanti sono collegati a due generatori che emettono a 512 Hz e 516 Hz.</p>
+<ul class="req"><li>Quante volte al minuto il suono diventa forte?</li></ul>
+<details class="ris"><summary>Risultato</summary>240 volte al minuto.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(f_{\text{batt}}=516-512=4\) Hz: 4 volte al secondo, cioè \(4\cdot60=240\) volte al minuto.</p>
+</details></div>
+
+<div class="ex" id="e6-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Due altoparlanti emettono in fase lo stesso suono, con frequenza regolabile. In un punto la differenza di cammino è 0,85 m.</p>
+<ul class="req"><li>Tra 150 Hz e 1100 Hz, per quali frequenze in quel punto l’interferenza è costruttiva? Per quali è distruttiva?</li></ul>
+<details class="ris"><summary>Risultato</summary>Costruttiva a 400 e 800 Hz; distruttiva a 200, 600 e 1000 Hz.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Costruttiva: \(\Delta d=k\lambda=k\,\dfrac{v}{f}\Rightarrow f=k\,\dfrac{v}{\Delta d}=k\cdot\dfrac{340}{0{,}85}=k\cdot400\) Hz. Nell’intervallo: 400 Hz \((k=1)\) e 800 Hz \((k=2)\).</li>
+<li>Distruttiva: \(f=\left(k+\dfrac12\right)\cdot400\) Hz: 200 Hz, 600 Hz, 1000 Hz.</li></ol>
+<p>Le frequenze “forti” e quelle “silenziose” si alternano a passi di 200 Hz: in quel punto un suono che contiene tante frequenze, come una voce, arriva un po’ deformato.</p>
+</details></div>
+
+<div class="pager"><a href="5-effetto-doppler.html">Indietro: lezione 5, effetto Doppler</a><a href="7-onde-stazionarie.html">Avanti: lezione 7, onde stazionarie</a></div>
+</main>
+<footer>Fisica per le superiori, unità sulle onde e il suono</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

@@ -264,4 +264,178 @@
 \begin{axis}[width=11cm,height=5.5cm,xlabel={$t$ (s)},ylabel={$y$ (cm)},xmin=0,xmax=0.8,ymin=-3,ymax=3,xtick={0,0.1,...,0.8},ytick={-3,-2,...,3},grid=both,minor tick num=1,minor grid style={gray!12},axis lines=left,xticklabel style={/pgf/number format/use comma,/pgf/number format/fixed}]
 \addplot[attenzione,very thick,domain=0:0.8,samples=200] {2*sin(deg(2*pi*x/0.25))};
 \end{axis}\end{tikzpicture}\end{preview}
+% ===== Onde e suono, seconda parte =====
+% 24 intensita': la stessa potenza su una sfera sempre piu' grande
+\begin{preview}\begin{tikzpicture}
+\fill[sole] (0,0) circle (0.14);
+\node[below=3pt,font=\small] at (0,-0.1) {sorgente};
+\draw[formula,thick] (25:2) arc (25:-25:2); \draw[formula,thick] (25:4) arc (25:-25:4);
+\draw[gray,dashed] (0,0)--(25:4.6); \draw[gray,dashed] (0,0)--(-25:4.6);
+\fill[esempio,opacity=.35] (8:2) arc (8:-8:2) -- (-8:2.12) arc (-8:8:2.12) -- cycle;
+\fill[esempio,opacity=.35] (8:4) arc (8:-8:4) -- (-8:4.12) arc (-8:8:4.12) -- cycle;
+\draw[esempio,thick] (0,0)--(8:4.3); \draw[esempio,thick] (0,0)--(-8:4.3);
+\node[font=\small,esempio] at (2.45,0.95) {area $A$};
+\node[font=\small,esempio] at (4.6,1.25) {area $4A$};
+\draw[<->] (0,-1.35)--(2,-1.35) node[midway,below,font=\small] {$r$};
+\draw[<->] (0,-2.05)--(4,-2.05) node[midway,below,font=\small] {$2r$};
+\node[font=\small,align=left,anchor=west] at (5,-0.6) {la stessa energia\\si distribuisce\\su un'area 4 volte\\più grande};
+\end{tikzpicture}\end{preview}
+% 25 effetto Doppler: fronti d'onda con sorgente ferma e in moto
+\begin{preview}\begin{tikzpicture}[scale=0.9]
+\begin{scope}
+\foreach \r in {0.6,1.2,...,3.0}{\draw[formula,thick] (0,0) circle (\r);}
+\fill[attenzione] (0,0) circle (0.1);
+\node[font=\small] at (0,-3.5) {sorgente ferma};
+\end{scope}
+\begin{scope}[shift={(9.2,0)}]
+\foreach \k in {1,...,5}{\pgfmathsetmacro{\r}{0.6*\k}\pgfmathsetmacro{\c}{-0.33*\k}\draw[formula,thick] (\c,0) circle (\r);}
+\fill[attenzione] (0,0) circle (0.1);
+\draw[freccia,attenzione] (0.15,0)--(1.1,0) node[above,font=\small] {$v_{\text{sorg}}$};
+\node[font=\small] at (0,-3.5) {sorgente in moto verso destra};
+\node[font=\small,anchor=west,align=left] at (0.6,-4.3) {davanti: fronti fitti,\\$\lambda$ minore, più acuto};
+\node[font=\small,anchor=east,align=right] at (-0.6,-4.3) {dietro: fronti radi,\\$\lambda$ maggiore, più grave};
+\end{scope}
+\end{tikzpicture}\end{preview}
+% 26 frequenza percepita: sorgente in avvicinamento contro osservatore in avvicinamento (f = 500 Hz, v = 340 m/s)
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=10cm,height=6.5cm,xlabel={velocità di avvicinamento $V$ (m/s)},ylabel={frequenza percepita (Hz)},xmin=0,xmax=360,ymin=0,ymax=2500,xtick={0,50,...,350},legend pos=north west,legend style={font=\small,draw=none,fill=none},yticklabel style={/pgf/number format/1000 sep={}}]
+\addplot[formula,very thick,domain=0:300,samples=120] {500*340/(340-x)};
+\addplot[attenzione,very thick,domain=0:340,samples=50] {500*(340+x)/340};
+\draw[gray,dashed] (axis cs:340,0)--(axis cs:340,2500);
+\node[font=\small,gray,anchor=east,align=right] at (axis cs:335,2250) {velocità\\del suono};
+\legend{si muove la sorgente,si muove l'osservatore}
+\end{axis}\end{tikzpicture}\end{preview}
+% 27 principio di sovrapposizione: due impulsi che si incontrano
+\begin{preview}\begin{tikzpicture}[yscale=0.9]
+\def\imp#1#2{0.6*exp(-((#1-#2)/0.4)^2)}
+\begin{scope}
+\node[font=\small\bfseries,anchor=west] at (0,1.2) {impulsi dalla stessa parte};
+\draw[gray] (0,0)--(5,0); \draw[thick,formula,domain=0:5,samples=150] plot (\x,{\imp{\x}{1.2}+\imp{\x}{3.8}});
+\draw[freccia,attenzione] (0.9,0.85)--(1.6,0.85); \draw[freccia,attenzione] (4.1,0.85)--(3.4,0.85);
+\node[font=\scriptsize] at (2.5,-0.35) {prima};
+\begin{scope}[shift={(0,-2.2)}]
+\draw[gray] (0,0)--(5,0); \draw[thick,formula,domain=0:5,samples=150] plot (\x,{2*\imp{\x}{2.5}});
+\node[font=\scriptsize] at (2.5,-0.35) {mentre si sovrappongono: altezza doppia};
+\end{scope}
+\end{scope}
+\begin{scope}[shift={(6.5,0)}]
+\node[font=\small\bfseries,anchor=west] at (0,1.2) {impulsi da parti opposte};
+\draw[gray] (0,0)--(5,0); \draw[thick,formula,domain=0:5,samples=150] plot (\x,{\imp{\x}{1.2}-\imp{\x}{3.8}});
+\draw[freccia,attenzione] (0.9,0.85)--(1.6,0.85); \draw[freccia,attenzione] (4.1,-0.85)--(3.4,-0.85);
+\node[font=\scriptsize] at (2.5,-1.0) {prima};
+\begin{scope}[shift={(0,-2.2)}]
+\draw[gray] (0,0)--(5,0); \draw[thick,formula] (0,0)--(5,0);
+\node[font=\scriptsize] at (2.5,-0.35) {mentre si sovrappongono: la corda è piatta};
+\end{scope}
+\end{scope}
+\end{tikzpicture}\end{preview}
+% 28 interferenza costruttiva e distruttiva tra due onde armoniche
+\begin{preview}\begin{tikzpicture}[xscale=0.9,yscale=0.8]
+\foreach \col/\ph/\tit/\res in {0/0/{in fase: interferenza costruttiva}/{ampiezza $2A$},7/180/{in opposizione di fase: interferenza distruttiva}/{ampiezza zero}}{
+\begin{scope}[shift={(\col,0)}]
+\node[font=\small\bfseries,anchor=west] at (0,1.2) {\tit};
+\draw[gray] (0,0)--(6,0); \draw[formula,thick,domain=0:6,samples=150] plot (\x,{0.5*sin(120*\x)});
+\node[font=\small] at (6.4,0) {$+$};
+\begin{scope}[shift={(0,-1.6)}]
+\draw[gray] (0,0)--(6,0); \draw[esempio,thick,domain=0:6,samples=150] plot (\x,{0.5*sin(120*\x+\ph)});
+\node[font=\small] at (6.4,0) {$=$};
+\end{scope}
+\begin{scope}[shift={(0,-3.6)}]
+\draw[gray] (0,0)--(6,0); \draw[attenzione,very thick,domain=0:6,samples=150] plot (\x,{0.5*sin(120*\x)+0.5*sin(120*\x+\ph)});
+\node[font=\small,anchor=north] at (3,-1.1) {\res};
+\end{scope}
+\end{scope}}
+\end{tikzpicture}\end{preview}
+% 29 due sorgenti coerenti: linee di interferenza costruttiva e distruttiva (lambda = 0.8, sorgenti a distanza 2)
+\begin{preview}\begin{tikzpicture}
+\begin{scope}\clip (-4.6,-0.6) rectangle (4.6,4.6);
+\foreach \r in {0.8,1.6,...,4.8}{\draw[gray!45] (-1,0) circle (\r); \draw[gray!45] (1,0) circle (\r);}
+\draw[medica,very thick] (0,0)--(0,4.5);
+\foreach \a in {0.4,0.8}{\pgfmathsetmacro{\b}{sqrt(1-\a*\a)}
+ \draw[medica,very thick,domain=0:1.9,samples=40] plot ({\a*cosh(\x)},{\b*sinh(\x)});
+ \draw[medica,very thick,domain=0:1.9,samples=40] plot ({-\a*cosh(\x)},{\b*sinh(\x)});}
+\foreach \a in {0.2,0.6}{\pgfmathsetmacro{\b}{sqrt(1-\a*\a)}
+ \draw[attenzione,very thick,dashed,domain=0:1.9,samples=40] plot ({\a*cosh(\x)},{\b*sinh(\x)});
+ \draw[attenzione,very thick,dashed,domain=0:1.9,samples=40] plot ({-\a*cosh(\x)},{\b*sinh(\x)});}
+\fill[formula] (-1,0) circle (0.12) node[below=4pt,font=\small] {$S_1$};
+\fill[formula] (1,0) circle (0.12) node[below=4pt,font=\small] {$S_2$};
+\end{scope}
+\begin{scope}[shift={(0,-1.6)}]\node[font=\small,text=medica] at (0,0.3) {linea continua: interferenza costruttiva, $\Delta d=0,\ \lambda,\ 2\lambda$};
+\node[font=\small,text=attenzione] at (0,-0.25) {tratteggio: interferenza distruttiva, $\Delta d=\tfrac12\lambda,\ \tfrac32\lambda$};\end{scope}
+\end{tikzpicture}\end{preview}
+% 30 diffrazione da una fenditura: lambda piccola o grande rispetto a D
+\begin{preview}\begin{tikzpicture}
+\foreach \col/\lab/\largo in {0/{$\lambda$ molto minore di $D$: poca diffrazione}/0,6.5/{$\lambda$ simile a $D$: l'onda si allarga}/1}{
+\begin{scope}[shift={(\col,0)}]
+\ifnum\largo=0
+ \fill[gray!60] (2,1.3) rectangle (2.25,2.6); \fill[gray!60] (2,-1.3) rectangle (2.25,-2.6);
+ \foreach \x in {0.2,0.5,...,1.8}{\draw[formula,thick] (\x,-2.3)--(\x,2.3);}
+ \foreach \x in {2.6,2.9,...,4.7}{\draw[formula,thick] (\x,-1.25)--(\x,1.25);}
+ \draw[<->] (2.45,-1.3)--(2.45,1.3); \node[font=\small,fill=white,inner sep=1pt] at (2.45,0) {$D$};
+\else
+ \fill[gray!60] (2,0.5) rectangle (2.25,2.6); \fill[gray!60] (2,-0.5) rectangle (2.25,-2.6);
+ \foreach \x in {0.1,0.7,1.3}{\draw[formula,thick] (\x,-2.3)--(\x,2.3);}
+ \foreach \r in {0.6,1.2,...,2.4}{\draw[formula,thick] (2.25,0)++(-75:\r) arc (-75:75:\r);}
+\fi
+\node[font=\small,align=center] at (2.3,-3.0) {\lab};
+\end{scope}}
+\end{tikzpicture}\end{preview}
+% 31 battimenti: 40 Hz + 44 Hz in mezzo secondo
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[name=a1,width=12cm,height=3cm,xmin=0,xmax=0.5,ymin=-1.3,ymax=1.3,axis lines=middle,grid=none,xtick=\empty,ytick=\empty,ylabel={40 Hz},ylabel style={anchor=east,at={(0,0.5)}}]
+\addplot[formula,thick,domain=0:0.5,samples=500] {sin(deg(2*pi*40*x))};
+\end{axis}
+\begin{axis}[name=a2,at={(a1.south west)},anchor=north west,yshift=-0.2cm,width=12cm,height=3cm,xmin=0,xmax=0.5,ymin=-1.3,ymax=1.3,axis lines=middle,grid=none,xtick=\empty,ytick=\empty,ylabel={44 Hz},ylabel style={anchor=east,at={(0,0.5)}}]
+\addplot[esempio,thick,domain=0:0.5,samples=500] {sin(deg(2*pi*44*x))};
+\end{axis}
+\begin{axis}[at={(a2.south west)},anchor=north west,yshift=-0.2cm,width=12cm,height=4.2cm,xmin=0,xmax=0.5,ymin=-2.4,ymax=2.9,axis lines=middle,grid=none,ytick=\empty,xtick=\empty,xlabel={$t$},xlabel style={anchor=west},ylabel={somma},ylabel style={anchor=east,at={(0,0.5)}}]
+\addplot[attenzione,thick,domain=0:0.5,samples=800] {sin(deg(2*pi*40*x))+sin(deg(2*pi*44*x))};
+\addplot[gray,dashed,domain=0:0.5,samples=100] {abs(2*cos(deg(2*pi*2*x)))};
+\node[font=\scriptsize,anchor=south] at (axis cs:0.25,2.05) {forte};
+\node[font=\scriptsize,anchor=south,fill=white,inner sep=1pt] at (axis cs:0.125,0.45) {debole};
+\draw[<->] (axis cs:0,-2.2)--(axis cs:0.5,-2.2) node[midway,fill=white,font=\scriptsize] {0,50 s};
+\end{axis}
+\end{tikzpicture}\end{preview}
+% 32 onde stazionarie su una corda con estremi fissi: prime tre armoniche
+\begin{preview}\begin{tikzpicture}
+\foreach \n [count=\k from 0] in {1,2,3}{
+\begin{scope}[shift={(0,-1.9*\k)}]
+\fill[gray!70] (-0.15,-0.7) rectangle (0,0.7); \fill[gray!70] (6,-0.7) rectangle (6.15,0.7);
+\foreach \t in {1,0.5,-0.5,-1}{\draw[formula!60,thin,domain=0:6,samples=100] plot (\x,{0.6*\t*sin(180*\n*\x/6)});}
+\draw[formula,very thick,domain=0:6,samples=100] plot (\x,{0.6*sin(180*\n*\x/6)});
+\draw[formula,very thick,domain=0:6,samples=100] plot (\x,{-0.6*sin(180*\n*\x/6)});
+\foreach \j in {0,...,\n}{\fill[attenzione] ({6*\j/\n},0) circle (0.08);}
+\foreach \j in {1,...,\n}{\node[font=\scriptsize,esempio] at ({6*(\j-0.5)/\n},0.85) {V};}
+\ifnum\n=1 \node[font=\small,anchor=west,align=left] at (6.6,0) {$n=1$: $L=\dfrac{\lambda}{2}$\\fondamentale $f_1$};
+\else \node[font=\small,anchor=west,align=left] at (6.6,0) {$n=\n$: $L=\n\,\dfrac{\lambda}{2}$\\$f_{\n}=\n f_1$}; \fi
+\end{scope}}
+\node[font=\small,anchor=west] at (0,-5.1) {\textcolor{attenzione}{punti rossi: nodi}, \textcolor{esempio}{V: ventri}};
+\end{tikzpicture}\end{preview}
+% 33 tubi aperti e chiusi: ampiezza di oscillazione dell'aria
+\begin{preview}\begin{tikzpicture}
+\def\tubo#1{\draw[thick] (0,0.75)--(4,0.75); \draw[thick] (0,-0.75)--(4,-0.75); \ifnum#1=1 \draw[line width=2.5pt] (4,-0.75)--(4,0.75); \fi}
+\node[font=\small\bfseries,anchor=west] at (0,1.4) {tubo aperto ai due estremi};
+\begin{scope}
+\tubo{0}
+\draw[esempio,thick,domain=0:4,samples=60] plot (\x,{0.6*cos(180*\x/4)}); \draw[esempio,thick,domain=0:4,samples=60] plot (\x,{-0.6*cos(180*\x/4)});
+\node[font=\small,anchor=west] at (4.3,0) {$L=\dfrac{\lambda}{2}$, $f_1=\dfrac{v}{2L}$};
+\end{scope}
+\begin{scope}[shift={(0,-2)}]
+\tubo{0}
+\draw[esempio,thick,domain=0:4,samples=60] plot (\x,{0.6*cos(360*\x/4)}); \draw[esempio,thick,domain=0:4,samples=60] plot (\x,{-0.6*cos(360*\x/4)});
+\node[font=\small,anchor=west] at (4.3,0) {$L=\lambda$, $f_2=2f_1$};
+\end{scope}
+\node[font=\small\bfseries,anchor=west] at (0,-3.6) {tubo chiuso a un estremo (a destra)};
+\begin{scope}[shift={(0,-5)}]
+\tubo{1}
+\draw[esempio,thick,domain=0:4,samples=60] plot (\x,{0.6*cos(90*\x/4)}); \draw[esempio,thick,domain=0:4,samples=60] plot (\x,{-0.6*cos(90*\x/4)});
+\node[font=\small,anchor=west] at (4.3,0) {$L=\dfrac{\lambda}{4}$, $f_1=\dfrac{v}{4L}$};
+\end{scope}
+\begin{scope}[shift={(0,-7)}]
+\tubo{1}
+\draw[esempio,thick,domain=0:4,samples=60] plot (\x,{0.6*cos(270*\x/4)}); \draw[esempio,thick,domain=0:4,samples=60] plot (\x,{-0.6*cos(270*\x/4)});
+\node[font=\small,anchor=west] at (4.3,0) {$L=\dfrac{3\lambda}{4}$, $f_3=3f_1$};
+\end{scope}
+\node[font=\small,anchor=west,align=left] at (0,-8.4) {la curva arancione indica quanto oscilla l'aria: ventre dove è larga, nodo dove è zero};
+\end{tikzpicture}\end{preview}
 \end{document}
