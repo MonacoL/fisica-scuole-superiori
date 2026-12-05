@@ -104,3 +104,125 @@ print("== realismo delle onde sull'acqua (acqua profonda: lambda = g T^2 / 2 pi)
 g = 9.81
 for nome, T, lam in (("L2 esempio al largo", 4.0, 24), ("L2 e6 lago", 2.0, 6.0), ("ver B1 piscina", 0.60, 0.54), ("ver B9 al largo", 4.0, 24), ("L3 e7 stagno", 0.25, 0.10)):
     p(f"{nome}: lambda / lambda profonda", lam / (g * T**2 / (2 * pi)))
+
+# ===================== seconda parte: lezioni 4-7 =====================
+from math import log10, asin, degrees
+
+I0 = 1.0e-12  # soglia di udibilità (W/m^2)
+
+
+def beta(I):
+    return 10 * log10(I / I0)
+
+
+def intens(b):
+    return I0 * 10 ** (b / 10)
+
+
+def sfera(P, r):
+    return P / (4 * pi * r**2)
+
+
+def doppler(f, v_oss=0.0, v_sorg=0.0):
+    """Velocità con segno: positive quando osservatore e sorgente si avvicinano."""
+    assert abs(v_sorg) < vs, "la sorgente deve essere più lenta del suono"
+    return f * (vs + v_oss) / (vs - v_sorg)
+
+
+def diffr(lam, D, k=1.0):
+    s = k * lam / D
+    return s, (degrees(asin(s)) if s < 1 else None)
+
+
+print("== lezione 4 ==")
+p("L4 esempio beta 3.2e-5", beta(3.2e-5)); p("L4 esempio I 85 dB", intens(85))
+I = sfera(0.50, 4.0); p("L4 esempio sfera I", I); p("L4 esempio sfera beta", beta(I))
+p("L4 esempio sfera 8 m I", sfera(0.50, 8.0)); p("L4 esempio sfera 8 m beta", beta(sfera(0.50, 8.0)))
+p("L4 regola x2 dB", 10 * log10(2)); p("L4 regola r doppia dB", 10 * log10(4))
+p("L4 e1 P", 4.0e-6 * 1.5)
+p("L4 e2 beta 1e-7", beta(1e-7)); p("L4 e2 beta 1e-3", beta(1e-3))
+p("L4 e3 I 75 dB", intens(75))
+p("L4 e4 rapporto 80/40", intens(80) / intens(40))
+for r in (5.0, 10.0):
+    p(f"L4 e5 I r={r}", sfera(1.2, r)); p(f"L4 e5 beta r={r}", beta(sfera(1.2, r)))
+p("L4 e6 due motorini", beta(2 * intens(70)))
+P = 2.0e-4 * 4 * pi * 3.0**2; p("L4 e7 P", P); p("L4 e7 r 60 dB", sqrt(P / (4 * pi * intens(60))))
+p("L4 e8 fattore 20 dB", 10 ** (20 / 10))
+p("L4 e9 25 voci", beta(25 * intens(60)))
+p("L4 e10 r 70 dB", 10 * sqrt(intens(100) / intens(70)))
+I = sfera(0.10, 2.0); p("L4 e11 I", I); p("L4 e11 beta", beta(I))
+P = intens(90) * 6.0e-5; p("L4 e12 P", P); p("L4 e12 E 1 h", P * 3600)
+
+print("== lezione 5 ==")
+p("L5 esempio motorino avvicina", doppler(600, v_sorg=15)); p("L5 esempio motorino allontana", doppler(600, v_sorg=-15))
+p("L5 esempio lam davanti", (vs - 15) / 600); p("L5 esempio lam ferma", vs / 600)
+p("L5 esempio bici rapporto", (vs + 8.0) / vs); p("L5 esempio bici", doppler(800, v_oss=8.0))
+f1 = doppler(40e3, v_sorg=6.0); p("L5 esempio pipistrello parete", f1); p("L5 esempio pipistrello eco", doppler(f1, v_oss=6.0))
+for V in (50, 100, 200, 300):
+    p(f"L5 figura sorg V={V}", doppler(500, v_sorg=V)); p(f"L5 figura oss V={V}", doppler(500, v_oss=V))
+p("L5 e1 avvicina", doppler(700, v_sorg=25)); p("L5 e1 allontana", doppler(700, v_sorg=-25))
+p("L5 e2 avvicina", doppler(1000, v_oss=5.0)); p("L5 e2 allontana", doppler(1000, v_oss=-5.0))
+u = vs * (520 - 460) / (520 + 460); f = 520 * (vs - u) / vs
+p("L5 e3 u", u); p("L5 e3 v-u", vs - u); p("L5 e3 f", f); assert isclose(doppler(f, v_sorg=-u), 460)
+p("L5 e4 sorg", doppler(500, v_sorg=30)); p("L5 e4 oss", doppler(500, v_oss=30))
+p("L5 e5 entrambi", doppler(400, v_oss=6.0, v_sorg=20))
+p("L5 e6 inseguimento", doppler(900, v_oss=-25, v_sorg=30))
+p("L5 e7 lam davanti", (vs - 15) / 600); p("L5 e7 lam dietro", (vs + 15) / 600); p("L5 e7 lam ferma", vs / 600)
+p("L5 e8 u pipistrello", vs * (51.5 - 50.0) / (51.5 + 50.0))
+p("L5 e9 moto", doppler(300, v_sorg=40))
+p("L5 e10 u sorg +10%", vs * (1 - 1 / 1.1)); p("L5 e10 u oss +10%", vs * 0.1)
+p("L5 e11 pullman", doppler(440, v_oss=-20, v_sorg=20))
+
+print("== lezione 6 ==")
+p("L6 esempio dA", sqrt(1.2**2 + 1.6**2)); p("L6 esempio dd", sqrt(1.2**2 + 1.6**2) - 1.6)
+p("L6 esempio lam 425", vs / 425); p("L6 esempio lam 850", vs / 850)
+p("L6 esempio porta 200 Hz sin", diffr(vs / 200, 0.90)[0]); p("L6 esempio porta 2000 Hz sin", diffr(vs / 2000, 0.90)[0]); p("L6 esempio porta 2000 Hz theta", diffr(vs / 2000, 0.90)[1])
+p("L6 esempio woofer 1000 sin", diffr(vs / 1000, 0.20, 1.22)[0]); p("L6 esempio woofer 5000 sin", diffr(vs / 5000, 0.20, 1.22)[0]); p("L6 esempio woofer 5000 theta", diffr(vs / 5000, 0.20, 1.22)[1])
+p("L6 soglia foro lam/D", 1 / 1.22)
+p("L6 esempio chitarra, prima", 440 + 3)
+p("L6 figura battimenti", 44 - 40)
+p("L6 e2 lam", vs / 340)
+dB = sqrt(2.4**2 + 1.8**2); p("L6 e3 dB", dB); p("L6 e3 dd", dB - 2.4)
+p("L6 e3 f distr min", vs / (2 * (dB - 2.4))); p("L6 e3 f costr min", vs / (dB - 2.4))
+lam = vs / 1275; p("L6 e4 lam", lam); p("L6 e4 dd/lam", 0.40 / lam)
+p("L6 e5 x", 1.0 / 4)
+p("L6 e6 lam", vs / 1000); p("L6 e6 theta", diffr(vs / 1000, 0.85)[1])
+for f in (4000, 8000):
+    p(f"L6 e8 lam f={f}", vs / f); s, th = diffr(vs / f, 0.12, 1.22); p(f"L6 e8 sin f={f}", s); p(f"L6 e8 theta f={f}", th)
+p("L6 e10 ora", 440 + 2); p("L6 e9 fb", 440 - 437); p("L6 e9 Tb", 1 / 3)
+p("L6 e11 al minuto", (516 - 512) * 60)
+for k in range(0, 4):
+    p(f"L6 e12 costr k={k}", k * vs / 0.85); p(f"L6 e12 distr k={k}", (k + 0.5) * vs / 0.85)
+
+print("== lezione 7 ==")
+v = sqrt(70 / 1.0e-3); p("L7 esempio corda v", v); p("L7 esempio corda f1", v / (2 * 0.65))
+p("L7 esempio accordare F x", 1.1**2); p("L7 esempio F accordata", 70 * 1.1**2)
+p("L7 esempio organo aperta f1", vs / (2 * 1.70)); p("L7 esempio organo chiusa f1", vs / (4 * 1.70))
+chiuse = [(2 * n - 1) * vs / (4 * 1.70) for n in (1, 2, 3)]; p("L7 esempio chiusa f2", chiuse[1]); p("L7 esempio chiusa f3", chiuse[2])
+assert all(isclose(fn / chiuse[0], m) for fn, m in zip(chiuse, (1, 3, 5))), "tubo chiuso: solo armoniche dispari"
+for n in (1, 2, 3):
+    p(f"L7 e1 f{n}", n * 240 / (2 * 0.80))
+p("L7 e2 lam", 2 * 0.25); p("L7 e2 v", 2 * 0.25 * 600)
+v = 330 * 2 * 0.65; p("L7 e3 v", v); p("L7 e3 F", 1.2e-3 * v**2)
+p("L7 e4 F x4", 220 * sqrt(4)); p("L7 e4 L/2", 220 * 2)
+p("L7 e6 f1", vs / (2 * 0.50)); p("L7 e6 f2", 2 * vs / (2 * 0.50))
+for n in (1, 2, 3):
+    p(f"L7 e7 f n={n}", (2 * n - 1) * vs / (4 * 0.85))
+p("L7 e8 L", vs / (2 * 440))
+p("L7 e9 f 20 cm", vs / (4 * 0.20)); p("L7 e9 f 15 cm", vs / (4 * 0.15))
+f1 = (850 - 510) / 2; p("L7 e10 f1", f1); p("L7 e10 510/f1", 510 / f1); p("L7 e10 850/f1", 850 / f1); p("L7 e10 L", vs / (4 * f1))
+p("L7 e11 aperto", vs / (2 * 0.34)); p("L7 e11 chiuso", vs / (4 * 0.34))
+p("L7 e12 F nuova", 50 * (440 / 438) ** 2); p("L7 e12 dF", 50 * (440 / 438) ** 2 - 50)
+print("== verifica, seconda parte ==")
+I = sfera(2.0, 6.0); p("ver B14 I", I); p("ver B14 beta", beta(I)); p("ver B14 r 80 dB", sqrt(2.0 / (4 * pi * intens(80))))
+p("ver B15 tre macchine", beta(3 * intens(85))); p("ver B15 quante per 95", intens(95) / intens(85))
+p("ver B16 avvicina", doppler(450, v_sorg=30)); p("ver B16 allontana", doppler(450, v_sorg=-30))
+p("ver B16 salto", doppler(450, v_sorg=30) - doppler(450, v_sorg=-30))
+p("ver B17", doppler(500, v_oss=20, v_sorg=25))
+d2 = sqrt(3.0**2 + 4.0**2); p("ver B18 d2", d2); p("ver B18 dd", d2 - 4.0); p("ver B18 lam 170", vs / 170); p("ver B18 lam 340", vs / 340)
+s, th = diffr(vs / 500, 1.2); p("ver B19 lam", vs / 500); p("ver B19 sin", s); p("ver B19 theta", th)
+s, th = diffr(vs / 200, 1.2); p("ver B19 sin 200 Hz", s)
+p("ver B20 fb", 266 - 262); p("ver B20 Tb", 1 / 4)
+mu = 4.5e-3 / 0.90; v = sqrt(180 / mu); p("ver B21 mu", mu); p("ver B21 v", v); p("ver B21 f1", v / (2 * 0.90)); p("ver B21 f3", 3 * v / (2 * 0.90))
+p("ver B21 lam suono f1", vs / (v / (2 * 0.90)))
+p("ver B22 L", vs / (4 * 170)); p("ver B22 aperto", vs / (2 * vs / (4 * 170))); p("ver B22 chiuso 2a", 3 * 170)
