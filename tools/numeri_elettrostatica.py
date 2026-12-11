@@ -19,6 +19,14 @@ ML = 7.35e22      # massa della Luna (kg)
 assert isclose(k0, 1 / (4 * pi * eps0), rel_tol=1e-3)
 
 
+EMAX_ARIA = 3.0e6  # N/C, campo oltre cui l'aria diventa conduttrice
+
+
+def sfere_collegate(Qt, R1, R2):
+    """Divide la carica Qt tra due sfere lontane collegate da un filo (stesso potenziale)."""
+    Q1 = Qt * R1 / (R1 + R2)
+    return Q1, Qt - Q1
+
 def p(k, v):
     print(f"{k:34s} {v:.4g}")
 
@@ -115,21 +123,23 @@ def U(q1, q2, r):
     """Energia potenziale di una coppia di cariche (zero a distanza infinita), con il segno."""
     return k0 * q1 * q2 / r
 p("L4 esempio coppia ++", U(2.0e-6, 5.0e-6, 0.30))
-p("L4 esempio coppia +-", U(3.0e-9, -3.0e-9, 0.010))
 a = 0.10
 p("L4 esempio triangolo", U(2e-9, 2e-9, a) + U(2e-9, -2e-9, a) + U(2e-9, -2e-9, a))
 p("L4 esempio uniforme dU", e * 4.0e3 * 5.0e-3)
 p("L4 e1 U", U(4.0e-9, -6.0e-9, 0.12))
+p("L4 e2 1/rA - 1/rB", 1 / 0.020 - 1 / 0.080)
 p("L4 e2 W", U(1e-6, 1e-6, 0.020) - U(1e-6, 1e-6, 0.080))
 p("L4 e4 dU elettrone", e * 1.2e4 * 0.030)
 p("L4 e5 U tre cariche", U(1e-6, 1e-6, 0.10) * 2 + U(1e-6, 1e-6, 0.20))
 l = 0.20
+p("L4 e6 diagonale", l * sqrt(2)); p("L4 e6 4/l + 2/diag", 4 / l + 2 / (l * sqrt(2)))
 p("L4 e6 U quadrato", 4 * U(2e-9, 2e-9, l) + 2 * U(2e-9, 2e-9, l * sqrt(2)))
 K = e * 2.5e3 * 0.040
 p("L4 e7 K", K); p("L4 e7 v", sqrt(2 * K / me))
 K = 0.5 * mp * (2.0e5) ** 2
 p("L4 e8 K", K); p("L4 e8 r minima", k0 * 5.0e-9 * e / K)
 p("L4 e9 r minima alfa-oro", k0 * (2 * e) * (79 * e) / 8.0e-13)
+p("L4 e9 raggio atomo / r minima", 1e-10 / (k0 * (2 * e) * (79 * e) / 8.0e-13))
 Uc = U(e, e, 1.0e-12)
 p("L4 e10 U", Uc); p("L4 e10 v ciascuno", sqrt(Uc / mp))
 
@@ -150,12 +160,13 @@ assert isclose(V(4e-9, x1) + V(-1e-9, 0.50 - x1), 0, abs_tol=1e-9)
 assert isclose(V(4e-9, x2) + V(-1e-9, x2 - 0.50), 0, abs_tol=1e-9)
 p("L5 e4 x dentro", x1); p("L5 e4 x fuori", x2)
 d = 0.10 / sqrt(2)
+p("L5 e5 distanza centro-vertice", d)
 p("L5 e5 V centro", V(2e-9, d) * 3 + V(-2e-9, d))
 p("L5 e6 E", 6.0 / 2.0e-3); p("L5 e6 F elettrone", e * 6.0 / 2.0e-3)
-p("L5 e7 v", sqrt(2 * e * 1.0e3 / me)); p("L5 e7 v/c", sqrt(2 * e * 1.0e3 / me) / 3.00e8)
+p("L5 e7 K", e * 1.0e3); p("L5 e7 v", sqrt(2 * e * 1.0e3 / me)); p("L5 e7 v/c", sqrt(2 * e * 1.0e3 / me) / 3.00e8)
 K = e * 500
 p("L5 e10 K", K); p("L5 e10 v", sqrt(2 * K / mp))
-p("L5 e11 lato lungo", 200 * 0.30)
+p("L5 e11 E per lato lungo (V)", 200 * 0.30)
 Q = 900 * 0.10 / k0
 p("L5 e12 Q", Q); p("L5 e12 E superficie", 900 / 0.10)
 
@@ -166,17 +177,17 @@ Q, R = 30e-9, 0.15
 s = sigma(Q, R)
 p("L6 esempio sigma", s); p("L6 esempio E=sigma/eps0", s / eps0); p("L6 esempio kQ/R^2", campo(Q, R)); p("L6 esempio V", V(Q, R))
 R1, R2, Qt = 0.10, 0.020, 12e-9
-Q1 = Qt * R1 / (R1 + R2); Q2 = Qt - Q1
+Q1, Q2 = sfere_collegate(Qt, R1, R2)
 assert isclose(V(Q1, R1), V(Q2, R2))
 p("L6 esempio Q1", Q1); p("L6 esempio Q2", Q2); p("L6 esempio V", V(Q1, R1))
 p("L6 esempio sigma1", sigma(Q1, R1)); p("L6 esempio sigma2", sigma(Q2, R2)); p("L6 esempio rapporto", sigma(Q2, R2) / sigma(Q1, R1))
 Q, R = -12e-9, 0.20
 p("L6 e1 sigma", sigma(Q, R)); p("L6 e1 E", campo(Q, R)); p("L6 e1 V", V(Q, R))
 p("L6 e3 sigma", eps0 * 2.0e4)
-Q = 3.0e6 * 0.050**2 / k0
-p("L6 e4 Q max", Q); p("L6 e4 V", 3.0e6 * 0.050)
+Q = EMAX_ARIA * 0.050**2 / k0
+p("L6 e4 Q max", Q); p("L6 e4 V", EMAX_ARIA * 0.050)
 R1, R2, Qt = 0.30, 0.10, 8.0e-9
-Q1 = Qt * R1 / (R1 + R2); Q2 = Qt - Q1
+Q1, Q2 = sfere_collegate(Qt, R1, R2)
 p("L6 e5 Q1", Q1); p("L6 e5 Q2", Q2); p("L6 e5 V", V(Q1, R1)); p("L6 e5 E1", campo(Q1, R1)); p("L6 e5 E2", campo(Q2, R2))
 p("L6 e6 E 20 cm", campo(5.0e-9, 0.20))
 Q = 2.0e5 * 0.15 / k0
@@ -200,6 +211,7 @@ p("ver B10 U", U(5e-6, -2e-6, 0.50))
 K = e * 1.5e4 * 0.020
 p("ver B11 K", K); p("ver B11 v", sqrt(2 * K / me))
 p("ver B12 V", V(-5.0e-9, 0.25))
+p("ver B13 K", e * 1500)
 p("ver B13 v", sqrt(2 * e * 1500 / me))
 p("ver B14 E", 24 / 4.0e-3)
 Vp = V(3e-9, 0.10) + V(-1e-9, 0.10)
@@ -207,6 +219,6 @@ p("ver B15 V", Vp); p("ver B15 W", 2e-9 * Vp)
 Q, R = 5.0e-9, 0.10
 p("ver B16 sigma", sigma(Q, R)); p("ver B16 E", campo(Q, R)); p("ver B16 V", V(Q, R))
 R1, R2, Qt = 0.12, 0.04, 16e-9
-Q1 = Qt * R1 / (R1 + R2); Q2 = Qt - Q1
+Q1, Q2 = sfere_collegate(Qt, R1, R2)
 p("ver B17 Q1", Q1); p("ver B17 Q2", Q2); p("ver B17 V", V(Q1, R1)); p("ver B17 E1", campo(Q1, R1)); p("ver B17 E2", campo(Q2, R2))
-p("ver B18 Q max", 3.0e6 * 0.020**2 / k0); p("ver B18 V", 3.0e6 * 0.020)
+p("ver B18 Q max", EMAX_ARIA * 0.020**2 / k0); p("ver B18 V", EMAX_ARIA * 0.020)
