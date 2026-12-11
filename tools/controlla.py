@@ -8,9 +8,10 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ESCLUSI = {"materiale_gravitazione", "materiale_nuovo", "figure", "tools", "docs", ".git"}
+ESCLUSI = {"materiale_gravitazione", "materiale_nuovo", "materiale_elettromagnetismo", "figure", "tools", "docs", ".git"}
 CDN_OK = ("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/",)
 # Tracce del piano di lezione per il docente che non devono finire nel sito per gli studenti.
+# Il testo dentro class="libro" (la riga del libro di riferimento) è escluso da questo controllo.
 VOCE_DOCENTE = re.compile(r"\b(ragazzo|fagli|chiedi|libro|scheda|venerd[iì]|sabato|marted[iì]|lavagna)\b|es\. \d", re.I)
 # Anti-pattern di scrittura (nucleo cima-scrittura): trattini lunghi e medi fuori dagli
 # intervalli numerici, punto medio come separatore, frecce e simboli decorativi.
@@ -24,7 +25,8 @@ class Pagina(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.ids, self.refs, self.stack, self.errori = set(), [], [], []
         self.ex_aperti = []  # [ris, sol] per ogni .ex aperto
-        self.testo = []
+        self.testo, self.testo_docente = [], []
+        self.libro = 0  # profondità dentro un elemento class="libro"
         self.in_script = False
 
     def handle_starttag(self, tag, attrs):
@@ -41,7 +43,8 @@ class Pagina(HTMLParser):
         if tag == "script": self.in_script = True
         if tag in VOID or tag.startswith("mjx"):
             return
-        self.stack.append((tag, "ex" in cls))
+        self.stack.append((tag, "ex" in cls, "libro" in cls))
+        if "libro" in cls: self.libro += 1
         if "ex" in cls:
             self.ex_aperti.append([False, False])
 
@@ -58,7 +61,8 @@ class Pagina(HTMLParser):
         if not self.stack or self.stack[-1][0] != tag:
             self.errori.append(f"tag </{tag}> non bilanciato (aperto: {self.stack[-1][0] if self.stack else '-'}) riga {self.getpos()[0]}")
             return
-        _, is_ex = self.stack.pop()
+        _, is_ex, is_libro = self.stack.pop()
+        if is_libro: self.libro -= 1
         if is_ex:
             ris, sol = self.ex_aperti.pop()
             if not (ris and sol):
@@ -67,6 +71,7 @@ class Pagina(HTMLParser):
     def handle_data(self, d):
         if not self.in_script:
             self.testo.append(d)
+            if not self.libro: self.testo_docente.append(d)
 
 
 def pagine():
@@ -85,7 +90,7 @@ def main():
         rel = p.relative_to(ROOT)
         e = lambda m: problemi.append(f"{rel}: {m}")
         for m in pg.errori: e(m)
-        if pg.stack: e(f"tag non chiusi: {[t for t, _ in pg.stack]}")
+        if pg.stack: e(f"tag non chiusi: {[t[0] for t in pg.stack]}")
         if 'name="viewport"' not in src: e("manca il meta viewport")
         if "<title>" not in src: e("manca <title>")
         if 'lang="it"' not in src: e('manca lang="it"')
@@ -100,8 +105,9 @@ def main():
                 e(f"frazione in linea con la barra, usa \\dfrac: {f.strip()[:60]}")
         for m in VIETATI.finditer(testo):
             e(f"carattere vietato {m.group()!r}: «{testo[max(0, m.start()-25):m.end()+25].strip()}»")
-        for m in VOCE_DOCENTE.finditer(testo):
-            e(f"testo da docente: «{testo[max(0, m.start()-30):m.end()+30].strip()}»")
+        testo_docente = " ".join(pg.testo_docente)
+        for m in VOCE_DOCENTE.finditer(testo_docente):
+            e(f"testo da docente: «{testo_docente[max(0, m.start()-30):m.end()+30].strip()}»")
     for p, pg in parsed.items():
         rel = p.relative_to(ROOT)
         for tag, ref in pg.refs:

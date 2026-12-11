@@ -1,6 +1,6 @@
 # Fisica per le superiori
 
-Sito di teoria ed esercizi per uno studente di quarta superiore che fa ripetizioni; tutto il testo è rivolto allo studente.
+Sito di teoria ed esercizi per gli studenti di quarta superiore che fanno ripetizioni; ogni unità può nascere dal materiale di uno studente diverso, ma il testo si rivolge sempre allo studente in seconda persona.
 
 ## Struttura del corso
 
@@ -29,9 +29,13 @@ _Avoid_: box (nel testo per lo studente)
 
 ## Sorgenti
 
-**Materiale dello studente**:
-Le pagine del libro di testo e le verifiche che lo studente porta, fotografate o in PDF; servono a capire il programma e restano fuori dal sito.
-_Avoid_: materiale preliminare, fonti
+**Materiale degli studenti**:
+Le pagine del libro di testo e le verifiche che uno studente porta, fotografate o in PDF; servono a capire il programma e restano fuori dal sito.
+_Avoid_: materiale preliminare, fonti, materiale dello studente
+
+**Libro di riferimento**:
+Il libro di testo dello studente su cui si basa un'unità; il sito ne cita autore, titolo e capitoli, perché lo studente sappia dove ritrovare gli argomenti, ma non ne riporta testo, figure o esercizi. Un'unità ha un solo libro di riferimento, anche quando altri studenti usano libri diversi.
+_Avoid_: fonte, testo adottato
 
 ## Termini e simboli di fisica
 

@@ -438,4 +438,136 @@
 \end{scope}
 \node[font=\small,anchor=west,align=left] at (0,-8.4) {la curva arancione indica quanto oscilla l'aria: ventre dove è larga, nodo dove è zero};
 \end{tikzpicture}\end{preview}
+% 34 forze tra due cariche: repulsione tra cariche dello stesso segno, attrazione tra cariche di segno opposto
+\begin{preview}\begin{tikzpicture}
+\tikzset{piu/.style={circle,fill=attenzione,text=white,inner sep=1.5pt,font=\small\bfseries},meno/.style={circle,fill=formula,text=white,inner sep=2.2pt,font=\small\bfseries}}
+\foreach \y/\t in {0/{stesso segno: si respingono},-1.5/{stesso segno: si respingono},-3/{segno opposto: si attraggono}}{
+\node[font=\small,anchor=west] at (-0.4,\y+0.55) {\t}; \draw[gray,dashed] (0,\y)--(5,\y);}
+\foreach \y in {0,-1.5}{
+\draw[freccia,esempio] (1,\y)--(0,\y) node[above,midway,font=\small] {$-\vec F$};
+\draw[freccia,esempio] (4,\y)--(5,\y) node[above,midway,font=\small] {$\vec F$};}
+\draw[freccia,esempio] (1,-3)--(2,-3) node[above,midway,font=\small] {$\vec F$};
+\draw[freccia,esempio] (4,-3)--(3,-3) node[above,midway,font=\small] {$-\vec F$};
+\node[piu] at (1,0) {$+$}; \node[piu] at (4,0) {$+$};
+\node[meno] at (1,-1.5) {$-$}; \node[meno] at (4,-1.5) {$-$};
+\node[piu] at (1,-3) {$+$}; \node[meno] at (4,-3) {$-$};
+\draw[|<->|] (1,-3.6)--(4,-3.6) node[midway,below,font=\small] {$r$};
+\end{tikzpicture}\end{preview}
+% 35 legge di Coulomb: la forza in funzione della distanza
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=8.5cm,height=5.6cm,xmin=0,xmax=3.4,ymin=0,xtick={1,2,3},xticklabels={$r_0$,$2r_0$,$3r_0$},ymax=1.15,ytick={0.25,1},yticklabels={$F_0/4$,$F_0$},xlabel={distanza $r$},ylabel={modulo della forza $F$}]
+\addplot[formula,very thick,domain=0.89:3.3,samples=100] {1/x^2};
+\addplot[only marks,mark=*,mark size=2.2pt,attenzione] coordinates {(1,1) (2,0.25) (3,0.1111)};
+\addplot[gray,dashed] coordinates {(0,1) (1,1) (1,0)};
+\addplot[gray,dashed] coordinates {(0,0.25) (2,0.25) (2,0)};
+\addplot[gray,dashed] coordinates {(3,0.1111) (3,0)};
+\node[font=\small,anchor=south] at (axis cs:3,0.13) {$F_0/9$};
+\end{axis}
+\end{tikzpicture}\end{preview}
+% 36 elettrizzazione per induzione: bacchetta negativa vicino a una sfera metallica scarica
+\begin{preview}\begin{tikzpicture}
+\fill[gray!40] (2.9,-2.6) rectangle (3.1,-1.2); \fill[gray!60] (2.3,-2.75) rectangle (3.7,-2.6);
+\shade[ball color=gray!20] (3,0) circle (1.2);
+\foreach \a in {140,160,180,200,220}{\node[circle,fill=attenzione,text=white,inner sep=0.6pt,font=\scriptsize\bfseries] at ({3+0.92*cos(\a)},{0.92*sin(\a)}) {$+$};}
+\foreach \a in {40,20,0,-20,-40}{\node[circle,fill=formula,text=white,inner sep=1.1pt,font=\scriptsize\bfseries] at ({3+0.92*cos(\a)},{0.92*sin(\a)}) {$-$};}
+\draw[thick,fill=esempio!25] (-3.4,-0.25) rectangle (0.9,0.25);
+\foreach \x in {-2.9,-2.2,-1.5,-0.8,-0.1,0.6}{\node[circle,fill=formula,text=white,inner sep=1.1pt,font=\scriptsize\bfseries] at (\x,0) {$-$};}
+\node[font=\small,anchor=north] at (-1.3,-0.45) {bacchetta carica negativamente};
+\node[font=\small,anchor=west,align=left] at (4.3,0.4) {sfera metallica\\scarica, isolata};
+\node[font=\small,align=center] at (3,1.65) {la carica totale della sfera resta zero};
+\end{tikzpicture}\end{preview}
+% 37 principio di sovrapposizione: due forze sulla stessa carica e la loro somma vettoriale
+\begin{preview}\begin{tikzpicture}[scale=1.1]
+\tikzset{piu/.style={circle,fill=attenzione,text=white,inner sep=1.5pt,font=\small\bfseries},meno/.style={circle,fill=formula,text=white,inner sep=2.2pt,font=\small\bfseries}}
+\draw[gray,dashed] (0,0)--(3,0); \draw[gray,dashed] (0,0)--(0,3);
+\draw[freccia,esempio] (0,0)--(-2,0) node[below,font=\small] {$\vec F_1$};
+\draw[freccia,esempio] (0,0)--(0,1.4) node[right,font=\small] {$\vec F_2$};
+\draw[gray,thin] (-2,0)--(-2,1.4)--(0,1.4);
+\draw[freccia,medica,line width=1.3pt] (0,0)--(-2,1.4) node[above left,font=\small] {$\vec F=\vec F_1+\vec F_2$};
+\node[piu] at (0,0) {$+$}; \node[font=\small,below right] at (0,0) {$q_0$};
+\node[piu] at (3,0) {$+$}; \node[font=\small,below] at (3,-0.2) {$q_1$};
+\node[meno] at (0,3) {$-$}; \node[font=\small,right] at (0.2,3) {$q_2$};
+\end{tikzpicture}\end{preview}
+% 38 linee di campo di una carica puntiforme positiva e di una negativa
+\begin{preview}\begin{tikzpicture}
+\foreach \cx/\s/\c/\lab in {0/1/attenzione/+,5.2/-1/formula/-}{
+\foreach \a in {0,30,...,330}{
+\ifnum\s=1 \draw[formula,thick,-{Stealth[length=2mm]}] ({\cx+0.3*cos(\a)},{0.3*sin(\a)}) -- ({\cx+1.25*cos(\a)},{1.25*sin(\a)});
+\draw[formula,thick] ({\cx+1.2*cos(\a)},{1.2*sin(\a)}) -- ({\cx+2*cos(\a)},{2*sin(\a)});
+\else \draw[formula,thick] ({\cx+2*cos(\a)},{2*sin(\a)}) -- ({\cx+1.15*cos(\a)},{1.15*sin(\a)});
+\draw[formula,thick,-{Stealth[length=2mm]}] ({\cx+1.2*cos(\a)},{1.2*sin(\a)}) -- ({\cx+0.3*cos(\a)},{0.3*sin(\a)}); \fi}
+\node[circle,fill=\c,text=white,inner sep=1.5pt,font=\small\bfseries] at (\cx,0) {$\lab$};}
+\node[font=\small] at (0,-2.4) {carica positiva: linee uscenti};
+\node[font=\small] at (5.2,-2.4) {carica negativa: linee entranti};
+\end{tikzpicture}\end{preview}
+% 39 linee di campo di due cariche opposte (dipolo) e di due cariche uguali positive (generate da tools/linee_di_campo.py)
+\begin{preview}\begin{tikzpicture}[scale=0.8]
+\begin{scope}
+\clip (-3.2,-2.4) rectangle (3.2,2.4);
+\input{src/linee_dipolo.tex}
+\end{scope}
+\node[circle,fill=attenzione,text=white,inner sep=1.5pt,font=\small\bfseries] at (-1,0) {$+$};
+\node[circle,fill=formula,text=white,inner sep=2.2pt,font=\small\bfseries] at (1,0) {$-$};
+\node[font=\small] at (0,-2.8) {cariche opposte};
+\begin{scope}[shift={(7,0)}]
+\begin{scope}
+\clip (-3.2,-2.4) rectangle (3.2,2.4);
+\input{src/linee_uguali.tex}
+\end{scope}
+\node[circle,fill=attenzione,text=white,inner sep=1.5pt,font=\small\bfseries] at (-1,0) {$+$};
+\node[circle,fill=attenzione,text=white,inner sep=1.5pt,font=\small\bfseries] at (1,0) {$+$};
+\node[font=\small] at (0,-2.8) {cariche uguali};
+\end{scope}
+\end{tikzpicture}\end{preview}
+% 40 campo uniforme tra due lastre piane parallele con cariche opposte
+\begin{preview}\begin{tikzpicture}
+\fill[attenzione!25] (-0.3,0) rectangle (0,3.2); \fill[formula!25] (5,0) rectangle (5.3,3.2);
+\foreach \y in {0.2,0.6,...,3.0}{\node[font=\small\bfseries,attenzione] at (-0.15,\y) {$+$}; \node[font=\small\bfseries,formula] at (5.15,\y) {$-$};}
+\foreach \y in {0.3,1.5,2.7}{\draw[formula,thick,-{Stealth[length=2mm]}] (0.15,\y) -- (4.85,\y);}
+\node[font=\small,formula] at (4.4,2.95) {$\vec E$};
+\node[font=\small] at (2.5,3.55) {il campo è uguale in ogni punto tra le lastre};
+\node[circle,fill=attenzione,text=white,inner sep=1pt,font=\scriptsize\bfseries] at (1.4,0.9) {$+$};
+\draw[freccia,esempio] (1.55,0.9)--(2.6,0.9) node[right,font=\small] {$q\vec E$};
+\node[circle,fill=formula,text=white,inner sep=1.5pt,font=\scriptsize\bfseries] at (3.7,2.1) {$-$};
+\draw[freccia,esempio] (3.55,2.1)--(2.5,2.1) node[left,font=\small] {$q\vec E$};
+\end{tikzpicture}\end{preview}
+% 41 flusso attraverso una superficie piana: superficie perpendicolare e inclinata rispetto al campo
+\begin{preview}\begin{tikzpicture}
+\foreach \y in {0.4,1.0,...,2.8}{\draw[formula,thick,-{Stealth[length=2mm]}] (0,\y) -- (3.6,\y);}
+\fill[esempio!35,draw=esempio,thick] (1.8,0.2) rectangle (2.05,3.0);
+\draw[freccia,attenzione] (2.05,1.6) -- (3.0,1.6) node[above,font=\small] {$\hat n$};
+\node[font=\small,formula] at (0.3,3.15) {$\vec E$};
+\node[font=\small,align=center] at (1.9,-0.4) {$\alpha=0$: \\ $\Phi=ES$};
+\begin{scope}[shift={(5,0)}]
+\foreach \y in {0.4,1.0,...,2.8}{\draw[formula,thick,-{Stealth[length=2mm]}] (0,\y) -- (3.6,\y);}
+\fill[esempio!35,draw=esempio,thick] (1.0,0.55) -- (2.6,2.85) -- (2.8,2.7) -- (1.2,0.4) -- cycle;
+\draw[freccia,attenzione] (1.9,1.62) -- ({1.9+0.95*cos(-35)},{1.62+0.95*sin(-35)}) node[below right,font=\small] {$\hat n$};
+\draw[gray,dashed] (1.9,1.62) -- (3.1,1.62);
+\draw[attenzione] (2.45,1.62) arc (0:-35:0.55); \node[font=\small,attenzione] at (2.75,1.38) {$\alpha$};
+\node[font=\small,align=center] at (1.9,-0.4) {superficie inclinata: \\ $\Phi=ES\cos\alpha$};
+\end{scope}
+\end{tikzpicture}\end{preview}
+% 42 teorema di Gauss: superficie chiusa che contiene una carica e superficie che non la contiene
+\begin{preview}\begin{tikzpicture}
+\foreach \a in {30,60,...,330}{\draw[formula,thick,-{Stealth[length=2mm]}] ({0.3*cos(\a)},{0.3*sin(\a)}) -- ({2.1*cos(\a)},{2.1*sin(\a)});}
+\draw[formula,thick,-{Stealth[length=2mm]}] (0.3,0) -- (4.1,0);
+\draw[esempio,very thick,dashed] plot[smooth cycle] coordinates {(1.2,0.1) (0.8,1.1) (-0.4,1.3) (-1.3,0.4) (-1.0,-0.9) (0.3,-1.2)};
+\node[circle,fill=attenzione,text=white,inner sep=1.5pt,font=\small\bfseries] at (0,0) {$+$};
+\node[font=\small,esempio] at (-1.5,1.4) {$\Omega_1$};
+\draw[esempio,very thick,dashed] (3.0,0) circle (0.55); \node[font=\small,esempio] at (3.75,0.6) {$\Omega_2$};
+\node[font=\small,align=left,anchor=west] at (-2.2,-2.55) {$\Omega_1$ contiene la carica: tutte le linee escono, $\Phi=\dfrac{Q}{\varepsilon_0}$};
+\node[font=\small,align=left,anchor=west] at (-2.2,-3.25) {$\Omega_2$ non la contiene: le linee che entrano poi escono, $\Phi=0$};
+\end{tikzpicture}\end{preview}
+% 43 campo di una sfera con carica distribuita sulla superficie, in funzione della distanza dal centro
+\begin{preview}\begin{tikzpicture}
+\begin{axis}[width=8.5cm,height=5.4cm,xmin=0,xmax=4.2,ymin=0,ymax=1.2,xtick={1,2,3,4},xticklabels={$R$,$2R$,$3R$,$4R$},ytick={0.25,1},yticklabels={$E_0/4$,$E_0$},xlabel={distanza $r$ dal centro},ylabel={campo $E$}]
+\addplot[formula,very thick] coordinates {(0,0) (1,0)};
+\addplot[formula,very thick,domain=1:4.1,samples=100] {1/x^2};
+\addplot[gray,dashed] coordinates {(1,0) (1,1) (0,1)};
+\addplot[gray,dashed] coordinates {(2,0) (2,0.25) (0,0.25)};
+\addplot[only marks,mark=*,mark size=2pt,attenzione] coordinates {(1,1)};
+\node[font=\small] at (axis cs:0.5,0.5) {dentro:}; \node[font=\small] at (axis cs:0.5,0.38) {$E=0$};
+\node[font=\small,anchor=west] at (axis cs:2.2,0.55) {fuori: $E=k_0\,\dfrac{Q}{r^2}$};
+\end{axis}
+\end{tikzpicture}\end{preview}
 \end{document}
