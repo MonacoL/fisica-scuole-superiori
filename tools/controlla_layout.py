@@ -16,7 +16,9 @@ PAGINE = ["index.html", "gravitazione/index.html", "gravitazione/1-keplero-newto
           "onde/index.html", "onde/1-tipi-di-onde.html", "onde/2-onde-periodiche.html",
           "onde/3-equazione-suono.html", "onde/4-intensita-decibel.html",
           "onde/5-effetto-doppler.html", "onde/6-interferenza-battimenti.html",
-          "onde/7-onde-stazionarie.html", "onde/verifica.html", "onde/formulario.html"]
+          "onde/7-onde-stazionarie.html", "onde/verifica.html", "onde/formulario.html",
+          "elettrostatica/index.html", "elettrostatica/1-carica-coulomb.html",
+          "elettrostatica/2-campo-elettrico.html", "elettrostatica/3-gauss.html"]
 LARGHEZZE = {"telefono": 360, "tablet": 768}
 JS = """() => {
   document.querySelectorAll('details').forEach(d => d.open = true);

@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il campo elettrico</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Elettrostatica</a> / Lezione 2</div>
+<h1>Lezione 2: il campo elettrico</h1>
+<p class="sub">Come una carica modifica lo spazio attorno a sé, come si calcola il campo che genera e come lo si disegna con le linee di campo.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#campo">Il vettore campo</a><a href="#puntiforme">Carica puntiforme</a><a href="#piu-cariche">Più cariche</a><a href="#linee">Linee di campo</a><a href="#uniforme">Campo uniforme</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<p class="libro">Sul libro di testo (Amaldi, Zanichelli): capitolo 23.</p>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>definire il campo elettrico come forza per unità di carica e usare \(\vec F=q\vec E\);</li>
+<li>calcolare il campo di una carica puntiforme e di più cariche con il principio di sovrapposizione;</li>
+<li>leggere e disegnare le linee di campo;</li>
+<li>descrivere il campo uniforme tra due lastre cariche e calcolare l’accelerazione di una carica al suo interno.</li></ul></div>
+
+<h2 id="campo"><span class="num">1</span>Il vettore campo elettrico</h2>
+<p>Con la gravitazione hai visto che la Terra modifica lo spazio attorno a sé: in ogni punto c’è un’accelerazione di gravità \(\vec g\), e un corpo di massa \(m\) messo in quel punto subisce la forza \(m\vec g\). Lo stesso si fa con le cariche elettriche.</p>
+<p>Una o più cariche, che chiami <b>cariche sorgenti</b>, modificano lo spazio attorno a sé. Per scoprire com’è fatto lo spazio in un punto P ci metti una piccola carica positiva \(q\), la <b>carica di prova</b>, e misuri la forza \(\vec F\) che subisce. La carica di prova deve essere così piccola da non spostare le cariche sorgenti.</p>
+<div class="box formula"><div class="bt">Campo elettrico</div><div class="bb">
+<p>Il <b>campo elettrico</b> nel punto P è la forza che agisce sulla carica di prova divisa per la carica di prova:</p>
+\[ \vec E=\frac{\vec F}{q} \]
+<p>Si misura in newton su coulomb (N/C). Non dipende dalla carica di prova: se raddoppi \(q\) raddoppia anche \(\vec F\), e il rapporto resta lo stesso. Dipende solo dalle cariche sorgenti e dalla posizione di P.</p>
+</div></div>
+<p>Se conosci il campo in un punto, la forza su una carica qualsiasi messa in quel punto è</p>
+\[ \vec F=q\,\vec E \]
+<ul><li>Se \(q\) è positiva, \(\vec F\) ha lo stesso verso di \(\vec E\).</li>
+<li>Se \(q\) è negativa, \(\vec F\) ha verso opposto a \(\vec E\).</li></ul>
+<div class="box esempio"><div class="bt">Esempio svolto: dalla forza al campo, e ritorno</div><div class="bb">
+<p>Una carica di prova di \(+2{,}0\) nC, messa nel punto P, subisce una forza di \(6{,}0\cdot10^{-5}\) N verso est. Quanto vale il campo in P? Che forza subirebbe un elettrone in P?</p>
+<ol><li>\(E=\dfrac{F}{q}=\dfrac{6{,}0\cdot10^{-5}}{2{,}0\cdot10^{-9}}=3{,}0\cdot10^{4}\) N/C. La carica è positiva, quindi il campo ha il verso della forza: verso est.</li>
+<li>Elettrone: \(F=eE=(1{,}602\cdot10^{-19})(3{,}0\cdot10^{4})=4{,}8\cdot10^{-15}\) N. La carica è negativa, quindi la forza è verso ovest.</li></ol>
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Il campo è come una mappa del vento: in ogni punto ti dice in che direzione e con che intensità verresti spinto. La mappa esiste anche se nessuno la usa; la carica di prova serve solo per leggerla. Una carica positiva si lascia portare dal vento, una carica negativa va controvento.</p>
+</div></div>
+
+<h2 id="puntiforme"><span class="num">2</span>Il campo di una carica puntiforme</h2>
+<p>Metti la carica di prova \(q\) a distanza \(r\) da una carica puntiforme \(Q\). Per la legge di Coulomb la forza ha modulo \(F=k_0\,\dfrac{|Q|\,q}{r^2}\). Dividendo per \(q\) ottieni il campo.</p>
+<div class="box formula"><div class="bt">Campo di una carica puntiforme</div><div class="bb">
+\[ E=k_0\,\frac{|Q|}{r^2}=\frac{1}{4\pi\varepsilon_0}\,\frac{|Q|}{r^2} \]
+<ul><li>Direzione: lungo la retta che unisce \(Q\) al punto. Si dice che il campo è <b>radiale</b>.</li>
+<li>Verso: <b>uscente</b> da \(Q\) se \(Q\) è positiva, <b>entrante</b> verso \(Q\) se è negativa.</li>
+<li>In un isolante di costante dielettrica relativa \(\varepsilon_r\) il campo è \(\varepsilon_r\) volte più piccolo.</li></ul>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: il campo a 30 cm</div><div class="bb">
+<p>Quanto vale il campo elettrico a 30 cm da una carica puntiforme di \(+5{,}0\) nC?</p>
+\[ E=8{,}988\cdot10^{9}\cdot\frac{5{,}0\cdot10^{-9}}{(0{,}30)^2}=5{,}0\cdot10^{2}\ \mathrm{N/C} \]
+<p>La carica è positiva: il campo punta in direzione opposta alla carica.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Nel campo di una carica puntiforme compare <b>una sola</b> carica, quella sorgente. La carica di prova non c’entra.</li>
+<li>Il verso del campo dipende soltanto dal segno della carica sorgente. Il segno della carica su cui agisce la forza decide invece il verso della forza.</li></ul>
+</div></div>
+
+<h2 id="piu-cariche"><span class="num">3</span>Il campo di più cariche</h2>
+<p>Se le cariche sorgenti sono più di una, su una carica di prova agiscono più forze, che si sommano come vettori. Dividendo per \(q\), anche i campi si sommano.</p>
+<div class="box formula"><div class="bt">Principio di sovrapposizione per il campo</div><div class="bb">
+\[ \vec E=\vec E_1+\vec E_2+\dots+\vec E_N \]
+<p>Il campo totale in un punto è la somma vettoriale dei campi che ogni carica produrrebbe da sola in quel punto.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: un punto in cui il campo è nullo</div><div class="bb">
+<p>Una carica \(Q_1=+8{,}0\) nC è nel punto \(x=0\) e una carica \(Q_2=-2{,}0\) nC nel punto \(x=10\) cm. Quanto vale il campo nel punto P in \(x=20\) cm?</p>
+<ol><li>P dista 0,20 m da \(Q_1\): \(E_1=8{,}988\cdot10^{9}\cdot\dfrac{8{,}0\cdot10^{-9}}{(0{,}20)^2}=1{,}8\cdot10^{3}\) N/C, uscente da \(Q_1\), quindi verso \(x\) crescenti.</li>
+<li>P dista 0,10 m da \(Q_2\): \(E_2=8{,}988\cdot10^{9}\cdot\dfrac{2{,}0\cdot10^{-9}}{(0{,}10)^2}=1{,}8\cdot10^{3}\) N/C, entrante verso \(Q_2\), quindi verso \(x\) decrescenti.</li>
+<li>I due campi hanno lo stesso modulo e versi opposti: in P il campo totale è zero.</li></ol>
+<p>La carica più grande è più lontana, quella più piccola è più vicina, e gli effetti si compensano esattamente. Una carica messa in P non subirebbe alcuna forza.</p>
+</div></div>
+
+<h2 id="linee"><span class="num">4</span>Le linee di campo</h2>
+<p>Disegnare una freccia in ogni punto renderebbe la figura illeggibile. Il fisico inglese Michael Faraday inventò un modo più chiaro: le <b>linee di campo</b>.</p>
+<div class="box formula"><div class="bt">Proprietà delle linee di campo</div><div class="bb">
+<ul><li>In ogni punto il campo è <b>tangente</b> alla linea che passa per quel punto e ha il verso indicato dalla freccia.</li>
+<li>Le linee <b>escono dalle cariche positive</b> ed <b>entrano nelle cariche negative</b>.</li>
+<li>Dove le linee sono più <b>fitte</b> il campo è più <b>intenso</b>.</li>
+<li>Due linee di campo <b>non si incrociano</b> mai.</li></ul>
+</div></div>
+<div class="fig w-md"><img src="../assets/fig/f38.svg" alt="A sinistra una carica positiva con linee radiali che escono; a destra una carica negativa con linee radiali che entrano"><div class="cap">Per una carica puntiforme le linee sono semirette. Vicino alla carica sono fitte, lontano si diradano: il campo diminuisce con la distanza.</div></div>
+<div class="fig w-lg"><img src="../assets/fig/f39.svg" alt="A sinistra linee di campo che escono dalla carica positiva e si incurvano fino a entrare nella carica negativa; a destra due cariche positive le cui linee si respingono lasciando una zona vuota a metà"><div class="cap">Con due cariche opposte le linee vanno dalla positiva alla negativa. Con due cariche uguali le linee si allontanano l’una dall’altra e a metà strada c’è un punto in cui il campo è nullo.</div></div>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Perché due linee di campo non possono incrociarsi?</p>
+<details><summary>Risposta</summary>Nel punto d’incrocio il campo dovrebbe essere tangente a due linee diverse, quindi avere due direzioni diverse. Ma in ogni punto il campo è un solo vettore, con una sola direzione.</details>
+</div></div>
+
+<h2 id="uniforme"><span class="num">5</span>Il campo uniforme</h2>
+<p>Prendi due lastre metalliche piane e parallele, una davanti all’altra, e dai loro cariche uguali e opposte. Questo dispositivo si chiama <b>condensatore piano</b>. Nello spazio tra le lastre, lontano dai bordi, il campo è <b>uniforme</b>: ha lo stesso modulo, la stessa direzione e lo stesso verso in ogni punto.</p>
+<div class="fig w-sm"><img src="../assets/fig/f40.svg" alt="Due lastre verticali, quella di sinistra positiva e quella di destra negativa; tra le lastre linee di campo orizzontali, parallele ed equidistanti, che vanno da sinistra a destra; una carica positiva subisce una forza verso destra, una negativa verso sinistra"><div class="cap">Tra le lastre le linee di campo sono parallele ed equidistanti, e vanno dalla lastra positiva alla negativa.</div></div>
+<p>In un campo uniforme la forza \(q\vec E\) è la stessa in ogni punto: una carica libera di muoversi ha un’accelerazione costante, come un sasso che cade nel campo di gravità vicino al suolo.</p>
+\[ a=\frac{F}{m}=\frac{|q|\,E}{m} \]
+<p>Per studiare il moto puoi quindi usare le formule del moto uniformemente accelerato, per esempio \(v^2=v_0^2+2ad\).</p>
+<div class="box esempio"><div class="bt">Esempio svolto: un elettrone tra due lastre</div><div class="bb">
+<p>Tra due lastre cariche c’è un campo uniforme di \(2{,}0\cdot10^{3}\) N/C. Quanto vale la forza su un elettrone? E la sua accelerazione? (\(m_e=9{,}11\cdot10^{-31}\) kg)</p>
+<ol><li>\(F=eE=(1{,}602\cdot10^{-19})(2{,}0\cdot10^{3})=3{,}2\cdot10^{-16}\) N, verso la lastra positiva.</li>
+<li>\(a=\dfrac{F}{m_e}=\dfrac{3{,}2\cdot10^{-16}}{9{,}11\cdot10^{-31}}=3{,}5\cdot10^{14}\ \mathrm{m/s^2}\).</li></ol>
+<p>È circa \(4\cdot10^{13}\) volte l’accelerazione di gravità: per un elettrone il peso è del tutto trascurabile rispetto alla forza elettrica.</p>
+</div></div>
+
+<h2 id="esercizi"><span class="num">6</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: \(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\), \(e=1{,}602\cdot10^{-19}\) C, \(m_e=9{,}11\cdot10^{-31}\) kg, \(m_p=1{,}673\cdot10^{-27}\) kg, \(g=9{,}81\ \mathrm{m/s^2}\).</p>
+
+<div class="ex" id="e2-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica di \(-4{,}0\) nC, messa in un punto, subisce una forza di \(2{,}0\cdot10^{-4}\) N verso l’alto.</p>
+<ul class="req"><li>Quanto vale il campo elettrico in quel punto?</li><li>Che verso ha?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(5{,}0\cdot10^{4}\) N/C, verso il basso.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(E=\dfrac{F}{|q|}=\dfrac{2{,}0\cdot10^{-4}}{4{,}0\cdot10^{-9}}=5{,}0\cdot10^{4}\) N/C.</li>
+<li>La carica è negativa, quindi la forza ha verso opposto al campo: il campo punta verso il basso.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>In un punto c’è un campo elettrico di \(1{,}5\cdot10^{3}\) N/C. Ci metti prima un protone, poi un elettrone.</p>
+<ul class="req"><li>Quanto vale la forza su ciascuno? Che verso ha?</li><li>Quanto vale l’accelerazione di ciascuno?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(2{,}4\cdot10^{-16}\) N per tutti e due; sul protone nel verso del campo, sull’elettrone in verso opposto. Accelerazioni: protone \(1{,}4\cdot10^{11}\ \mathrm{m/s^2}\), elettrone \(2{,}6\cdot10^{14}\ \mathrm{m/s^2}\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Le due cariche hanno lo stesso valore assoluto \(e\): \(F=eE=(1{,}602\cdot10^{-19})(1{,}5\cdot10^{3})=2{,}4\cdot10^{-16}\) N.</li>
+<li>Protone: \(a=\dfrac{2{,}4\cdot10^{-16}}{1{,}673\cdot10^{-27}}=1{,}4\cdot10^{11}\ \mathrm{m/s^2}\).</li>
+<li>Elettrone: \(a=\dfrac{2{,}4\cdot10^{-16}}{9{,}11\cdot10^{-31}}=2{,}6\cdot10^{14}\ \mathrm{m/s^2}\), circa 1800 volte quella del protone.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-3"><div class="head"><span class="n">3</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica puntiforme vale \(-2{,}0\ \mu\)C.</p>
+<ul class="req"><li>Quanto vale il campo a 50 cm dalla carica?</li><li>Il campo punta verso la carica o in verso opposto?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(7{,}2\cdot10^{4}\) N/C, verso la carica.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(E=8{,}988\cdot10^{9}\cdot\dfrac{2{,}0\cdot10^{-6}}{(0{,}50)^2}=7{,}2\cdot10^{4}\) N/C.</li>
+<li>La carica è negativa: il campo è entrante, punta verso la carica.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-4"><div class="head"><span class="n">4</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una carica puntiforme vale \(+1{,}0\) nC.</p>
+<ul class="req"><li>A che distanza dalla carica il campo vale 100 N/C?</li></ul>
+<details class="ris"><summary>Risultato</summary>30 cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Da \(E=k_0\,\dfrac{Q}{r^2}\) ricavi \(r=\sqrt{\dfrac{k_0\,Q}{E}}=\sqrt{\dfrac{(8{,}988\cdot10^{9})(1{,}0\cdot10^{-9})}{100}}=0{,}30\) m.</p>
+</details></div>
+
+<div class="ex" id="e2-5"><div class="head"><span class="n">5</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>In un punto P, a distanza \(r\) da una carica \(Q\), il campo vale \(E\). Raddoppi la carica e allontani P fino a distanza \(2r\).</p>
+<ul class="req"><li>Quanto vale ora il campo in P?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(\dfrac{E}{2}\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Raddoppiare la carica raddoppia il campo; raddoppiare la distanza lo divide per 4. In tutto il campo è moltiplicato per \(\dfrac{2}{4}=\dfrac{1}{2}\).</p>
+</details></div>
+
+<div class="ex" id="e2-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due cariche di \(+5{,}0\) nC sono nei punti A e B, a 40 cm di distanza.</p>
+<ul class="req"><li>Quanto vale il campo nel punto medio di AB?</li><li>Quanto vale il campo nel punto del segmento AB a 10 cm da A? Che verso ha?</li></ul>
+<details class="ris"><summary>Risultato</summary>Zero nel punto medio; \(4{,}0\cdot10^{3}\) N/C a 10 cm da A, diretto da A verso B.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Nel punto medio i due campi hanno lo stesso modulo e versi opposti (ognuno si allontana dalla sua carica): il campo totale è zero.</li>
+<li>A 10 cm da A: \(E_A=8{,}988\cdot10^{9}\cdot\dfrac{5{,}0\cdot10^{-9}}{(0{,}10)^2}=4{,}5\cdot10^{3}\) N/C, verso B.</li>
+<li>Lo stesso punto è a 30 cm da B: \(E_B=8{,}988\cdot10^{9}\cdot\dfrac{5{,}0\cdot10^{-9}}{(0{,}30)^2}=5{,}0\cdot10^{2}\) N/C, verso A.</li>
+<li>\(E=4494-499=4{,}0\cdot10^{3}\) N/C, verso B.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Il punto P è l’origine di un piano cartesiano. Una carica \(Q_1=+3{,}0\) nC si trova sull’asse \(x\) in \(x=-30\) cm, una carica \(Q_2=+4{,}0\) nC sull’asse \(y\) in \(y=-40\) cm.</p>
+<ul class="req"><li>Quanto vale il campo in P?</li><li>Che angolo forma con l’asse \(x\)?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(3{,}7\cdot10^{2}\) N/C, a 37° sopra l’asse \(x\) positivo.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(E_1=8{,}988\cdot10^{9}\cdot\dfrac{3{,}0\cdot10^{-9}}{(0{,}30)^2}=3{,}0\cdot10^{2}\) N/C, uscente da \(Q_1\): verso \(x\) positive.</li>
+<li>\(E_2=8{,}988\cdot10^{9}\cdot\dfrac{4{,}0\cdot10^{-9}}{(0{,}40)^2}=2{,}2\cdot10^{2}\) N/C, uscente da \(Q_2\): verso \(y\) positive.</li>
+<li>Sono perpendicolari: \(E=\sqrt{E_1^2+E_2^2}=\sqrt{(299{,}6)^2+(224{,}7)^2}=3{,}7\cdot10^{2}\) N/C.</li>
+<li>\(\tan\alpha=\dfrac{E_2}{E_1}=\dfrac{224{,}7}{299{,}6}=0{,}750\), quindi \(\alpha=37^\circ\).</li></ol>
+</details></div>
+
+<div class="ex" id="e2-8"><div class="head"><span class="n">8</span><span class="tag sesucc">Che cosa succede se</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Una goccia d’olio di massa \(3{,}3\cdot10^{-15}\) kg ha 5 elettroni in più. La metti tra due lastre orizzontali cariche e regoli il campo in modo che la goccia resti sospesa, ferma.</p>
+<ul class="req"><li>Quanto deve valere il campo?</li><li>Il campo deve puntare verso l’alto o verso il basso?</li><li>Che cosa succede se la goccia perde un elettrone?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(4{,}0\cdot10^{4}\) N/C, verso il basso. Con un elettrone in meno la forza elettrica non basta più e la goccia comincia a scendere.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>La carica della goccia è \(q=-5e=-8{,}0\cdot10^{-19}\) C.</li>
+<li>Per stare ferma la forza elettrica deve bilanciare il peso: \(|q|\,E=mg\), quindi \(E=\dfrac{mg}{|q|}=\dfrac{(3{,}3\cdot10^{-15})(9{,}81)}{8{,}0\cdot10^{-19}}=4{,}0\cdot10^{4}\) N/C.</li>
+<li>La forza deve essere verso l’alto e la carica è negativa: il campo punta verso il basso.</li>
+<li>Con 4 elettroni la forza elettrica diventa \(\dfrac{4}{5}\) del peso: la risultante è verso il basso e la goccia scende.</li></ol>
+<p>Con un esperimento di questo tipo, nel 1909, Robert Millikan misurò per la prima volta la carica elementare.</p>
+</details></div>
+
+<div class="ex" id="e2-9"><div class="head"><span class="n">9</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Guarda le linee di campo delle due cariche uguali nella figura del paragrafo 4.</p>
+<ul class="req"><li>In quale zona il campo è più intenso? E in quale è più debole?</li><li>Se metti un elettrone fermo vicino a una delle due cariche, verso dove si muove?</li></ul>
+<details class="ris"><summary>Risultato</summary>Più intenso vicino alle cariche, più debole a metà strada tra le due. L’elettrone si muove verso la carica positiva più vicina.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Le linee sono fitte vicino alle cariche e quasi assenti nella zona tra le due: lì il campo è debole, e nel punto medio è nullo.</li>
+<li>L’elettrone è negativo: subisce una forza opposta al campo, quindi controcorrente rispetto alle linee, verso le cariche positive da cui le linee escono.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un elettrone parte da fermo vicino alla lastra negativa di un condensatore piano, dove il campo è uniforme e vale 500 N/C. Le lastre distano 1,0 cm.</p>
+<ul class="req"><li>Quanto vale l’accelerazione dell’elettrone?</li><li>Con che velocità arriva sulla lastra positiva?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(8{,}8\cdot10^{13}\ \mathrm{m/s^2}\); \(1{,}3\cdot10^{6}\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(a=\dfrac{eE}{m_e}=\dfrac{(1{,}602\cdot10^{-19})(500)}{9{,}11\cdot10^{-31}}=8{,}8\cdot10^{13}\ \mathrm{m/s^2}\).</li>
+<li>Moto uniformemente accelerato da fermo: \(v=\sqrt{2ad}=\sqrt{2\,(8{,}8\cdot10^{13})(0{,}010)}=1{,}3\cdot10^{6}\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e2-11"><div class="head"><span class="n">11</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica di \(+6{,}0\) nC è immersa in un olio isolante con \(\varepsilon_r=2{,}5\).</p>
+<ul class="req"><li>Quanto vale il campo a 20 cm dalla carica?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(5{,}4\cdot10^{2}\) N/C.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(E=\dfrac{k_0}{\varepsilon_r}\cdot\dfrac{Q}{r^2}=\dfrac{8{,}988\cdot10^{9}}{2{,}5}\cdot\dfrac{6{,}0\cdot10^{-9}}{(0{,}20)^2}=5{,}4\cdot10^{2}\) N/C.</p>
+</details></div>
+
+<div class="ex" id="e2-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una carica puntiforme \(Q\) è nell’origine. A 20 cm dall’origine misuri un campo di 900 N/C diretto verso l’origine.</p>
+<ul class="req"><li>Quanto vale \(Q\), segno compreso?</li><li>Quanto vale il campo a 60 cm dall’origine?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(Q=-4{,}0\) nC; 100 N/C.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(|Q|=\dfrac{E\,r^2}{k_0}=\dfrac{900\cdot(0{,}20)^2}{8{,}988\cdot10^{9}}=4{,}0\cdot10^{-9}\) C. Il campo punta verso la carica, quindi \(Q\) è negativa: \(Q=-4{,}0\) nC.</li>
+<li>A distanza tripla il campo è 9 volte più piccolo: \(\dfrac{900}{9}=100\) N/C.</li></ol>
+</details></div>
+
+<div class="pager"><a href="1-carica-coulomb.html">Indietro: lezione 1, carica e legge di Coulomb</a><a href="3-gauss.html">Avanti: lezione 3, flusso e teorema di Gauss</a></div>
+</main>
+<footer>Fisica per le superiori, unità sull’elettrostatica</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

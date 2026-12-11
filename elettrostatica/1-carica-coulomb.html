@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Carica elettrica e legge di Coulomb</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Elettrostatica</a> / Lezione 1</div>
+<h1>Lezione 1: la carica elettrica e la legge di Coulomb</h1>
+<p class="sub">Che cos’è la carica elettrica, come si caricano i corpi e con quale forza due cariche si attraggono o si respingono.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#carica">La carica</a><a href="#conduttori">Conduttori e isolanti</a><a href="#coulomb">Legge di Coulomb</a><a href="#sovrapposizione">Più cariche</a><a href="#gravita">Confronto con la gravità</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<p class="libro">Sul libro di testo (Amaldi, Zanichelli): capitolo 22.</p>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>spiegare da dove viene la carica di un corpo e perché è sempre un multiplo della carica elementare;</li>
+<li>distinguere conduttori e isolanti e descrivere l’elettrizzazione per strofinio, contatto e induzione;</li>
+<li>calcolare la forza tra due cariche puntiformi con la legge di Coulomb, nel vuoto e in un materiale isolante;</li>
+<li>sommare come vettori le forze che più cariche esercitano su una stessa carica.</li></ul></div>
+
+<h2 id="carica"><span class="num">1</span>La carica elettrica</h2>
+<p>Strofina un palloncino sui capelli e avvicinalo a dei pezzetti di carta: li solleva. Una penna di plastica strofinata su un maglione fa lo stesso. Dopo lo strofinio questi oggetti sono <b>elettrizzati</b>: hanno acquistato una proprietà che prima non avevano, la <b>carica elettrica</b>.</p>
+<p>Gli esperimenti mostrano che esistono due tipi di carica, che per convenzione si chiamano <b>positiva</b> e <b>negativa</b>. Due corpi con carica dello stesso segno si respingono, due corpi con carica di segno opposto si attraggono.</p>
+<p>Per capire da dove viene la carica bisogna guardare dentro la materia. Ogni atomo ha un nucleo con i <b>protoni</b>, carichi positivamente, e i neutroni, senza carica; attorno al nucleo si muovono gli <b>elettroni</b>, carichi negativamente. Protone ed elettrone hanno cariche uguali e opposte. In un atomo gli elettroni sono tanti quanti i protoni, quindi l’atomo è neutro.</p>
+<div class="box formula"><div class="bt">Carica elettrica</div><div class="bb">
+<ul><li>Nel Sistema Internazionale la carica si misura in <b>coulomb</b> (C). Negli esercizi trovi spesso il microcoulomb, \(1\ \mu\mathrm{C}=10^{-6}\) C, e il nanocoulomb, \(1\ \mathrm{nC}=10^{-9}\) C.</li>
+<li>La carica più piccola che si trova libera in natura è la <b>carica elementare</b>
+\[ e=1{,}602\cdot10^{-19}\ \mathrm{C} \]
+Il protone ha carica \(+e\), l’elettrone \(-e\).</li>
+<li>La carica è <b>quantizzata</b>: la carica \(Q\) di un corpo è sempre un multiplo intero di \(e\), cioè \(Q=\pm Ne\), dove \(N\) è il numero di elettroni in più o in meno rispetto ai protoni.</li>
+<li>La carica <b>si conserva</b>: in un sistema isolato la carica totale non cambia. Gli elettroni possono passare da un corpo all’altro, ma non si creano e non si distruggono.</li></ul>
+</div></div>
+<p>Quando strofini il palloncino sui capelli, alcuni elettroni passano dai capelli al palloncino. Il palloncino ha elettroni in più e diventa negativo; i capelli ne hanno di meno e diventano positivi, con una carica uguale e opposta.</p>
+<div class="box esempio"><div class="bt">Esempio svolto: quanti elettroni?</div><div class="bb">
+<p>Una penna strofinata ha una carica di \(-1{,}0\) nC. Quanti elettroni in più ha?</p>
+\[ N=\frac{|Q|}{e}=\frac{1{,}0\cdot10^{-9}\ \mathrm{C}}{1{,}602\cdot10^{-19}\ \mathrm{C}}=6{,}2\cdot10^{9} \]
+<p>Sono più di sei miliardi di elettroni, eppure la carica è piccolissima: un nanocoulomb è già una carica “da laboratorio”.</p>
+</div></div>
+
+<h2 id="conduttori"><span class="num">2</span>Conduttori e isolanti</h2>
+<p>Nei metalli alcuni elettroni non restano legati al proprio atomo e possono spostarsi in tutto il pezzo di metallo. Questi materiali si chiamano <b>conduttori</b>: se metti un po’ di carica in un punto, si sparge subito su tutto il corpo. Sono conduttori i metalli, l’acqua del rubinetto, il corpo umano e il terreno.</p>
+<p>Nel vetro, nella plastica, nella gomma e nell’aria secca gli elettroni restano legati agli atomi. Questi materiali sono <b>isolanti</b>: la carica resta dove si è formata. Per questo puoi caricare per strofinio una penna di plastica tenendola in mano, mentre una sbarra di metallo tenuta in mano si scarica subito attraverso il tuo corpo.</p>
+<div class="box formula"><div class="bt">Tre modi per elettrizzare un corpo</div><div class="bb">
+<ul><li><b>Strofinio</b>: due materiali diversi strofinati tra loro si scambiano elettroni e si caricano con cariche uguali e opposte.</li>
+<li><b>Contatto</b>: un conduttore carico che tocca un conduttore scarico gli cede una parte della carica. Due sfere metalliche uguali, dopo il contatto, hanno la stessa carica: la metà della carica totale.</li>
+<li><b>Induzione</b>: avvicinando un corpo carico a un conduttore, senza toccarlo, le cariche del conduttore si separano. Gli elettroni liberi si spostano verso il corpo carico o lontano da esso, e il conduttore ha una parte positiva e una negativa.</li></ul>
+</div></div>
+<div class="fig w-md"><img src="../assets/fig/f36.svg" alt="Una bacchetta con cariche negative è vicina a una sfera metallica su un sostegno isolante; sul lato della sfera vicino alla bacchetta ci sono cariche positive, sul lato opposto cariche negative"><div class="cap">Induzione: la bacchetta negativa respinge gli elettroni liberi della sfera verso il lato lontano. Il lato vicino resta positivo e la sfera nel complesso è ancora neutra.</div></div>
+<p>Durante l’induzione la sfera non guadagna né perde carica. Se però la colleghi a terra con un filo mentre la bacchetta è vicina, gli elettroni respinti scendono a terra; staccando il filo e poi allontanando la bacchetta, la sfera resta carica positivamente.</p>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Pensa agli elettroni liberi di un metallo come a una folla in una piazza. Se da un lato arriva qualcosa che li respinge, la folla si ammassa dalla parte opposta e lascia vuoto il lato vicino. Nessuno è entrato o uscito dalla piazza: le persone si sono solo spostate.</p>
+</div></div>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Un palloncino carico attira i pezzetti di carta, che sono neutri. Come mai?</p>
+<details><summary>Risposta</summary>La carta è un isolante, ma le cariche dentro le sue molecole si spostano un poco: il lato vicino al palloncino diventa di segno opposto al palloncino, quello lontano dello stesso segno. Il lato vicino è attratto più forte di quanto il lato lontano sia respinto, perché la forza elettrica diminuisce con la distanza. Questo fenomeno si chiama polarizzazione.</details>
+</div></div>
+
+<h2 id="coulomb"><span class="num">3</span>La legge di Coulomb</h2>
+<p>Una <b>carica puntiforme</b> è un corpo carico così piccolo rispetto alle distanze in gioco da poterlo trattare come un punto. Tra il 1784 e il 1785 il fisico francese Charles-Augustin de Coulomb misurò la forza tra due piccole sfere cariche e trovò la legge che porta il suo nome.</p>
+<div class="box formula"><div class="bt">Legge di Coulomb</div><div class="bb">
+<p>Due cariche puntiformi \(Q_1\) e \(Q_2\), poste nel vuoto a distanza \(r\), si esercitano forze uguali e opposte, dirette lungo la retta che le unisce. Il modulo della forza è</p>
+\[ F=k_0\,\frac{|Q_1|\,|Q_2|}{r^2}\qquad\qquad k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2} \]
+<ul><li>La forza è direttamente proporzionale al prodotto dei valori assoluti delle cariche.</li>
+<li>È inversamente proporzionale al quadrato della distanza.</li>
+<li>È repulsiva tra cariche dello stesso segno, attrattiva tra cariche di segno opposto.</li></ul>
+</div></div>
+<div class="fig w-sm"><img src="../assets/fig/f34.svg" alt="Tre coppie di cariche alla distanza r: due positive con forze verso l'esterno, due negative con forze verso l'esterno, una positiva e una negativa con forze rivolte l'una verso l'altra"><div class="cap">Le due forze hanno sempre lo stesso modulo e versi opposti, come prevede il terzo principio della dinamica.</div></div>
+<p>Il grafico mostra come cambia la forza con la distanza, a cariche fisse. Se la distanza raddoppia, la forza diventa un quarto; se triplica, un nono.</p>
+<div class="fig w-md"><img src="../assets/fig/f35.svg" alt="Grafico decrescente della forza in funzione della distanza: a r0 vale F0, a 2r0 vale F0 su 4, a 3r0 vale F0 su 9"><div class="cap">La forza di Coulomb diminuisce con il quadrato della distanza.</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: due cariche nel vuoto</div><div class="bb">
+<p>Una carica di \(+4{,}0\ \mu\)C e una di \(-2{,}5\ \mu\)C sono a 30 cm di distanza, nel vuoto. Quanto vale la forza tra le due cariche? È attrattiva o repulsiva?</p>
+<ol><li>Porta tutto in unità SI: \(Q_1=4{,}0\cdot10^{-6}\) C, \(Q_2=-2{,}5\cdot10^{-6}\) C, \(r=0{,}30\) m.</li>
+<li>Nella formula metti i valori assoluti: \(F=8{,}988\cdot10^{9}\cdot\dfrac{(4{,}0\cdot10^{-6})(2{,}5\cdot10^{-6})}{(0{,}30)^2}=1{,}0\) N.</li>
+<li>Le cariche hanno segno opposto, quindi la forza è attrattiva.</li></ol>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Nella formula di Coulomb usa i <b>valori assoluti</b> delle cariche: il segno ti serve solo per capire se la forza è attrattiva o repulsiva.</li>
+<li>La distanza va in metri ed è <b>al quadrato</b>: 30 cm diventano 0,30 m e poi \(0{,}090\ \mathrm{m^2}\).</li>
+<li>Attento ai prefissi: \(\mu\)C vale \(10^{-6}\) C, nC vale \(10^{-9}\) C.</li></ul>
+</div></div>
+<h3>La forza in un materiale isolante</h3>
+<p>La costante \(k_0\) si scrive anche usando la <b>costante dielettrica del vuoto</b> \(\varepsilon_0\):</p>
+\[ k_0=\frac{1}{4\pi\varepsilon_0}\qquad\qquad \varepsilon_0=8{,}854\cdot10^{-12}\ \mathrm{C^2/(N\,m^2)} \]
+<p>Se le due cariche sono immerse in un isolante, come l’olio o l’acqua distillata, la forza è più debole che nel vuoto. Il materiale è caratterizzato dalla sua <b>costante dielettrica relativa</b> \(\varepsilon_r\), un numero puro maggiore di 1.</p>
+<div class="box formula"><div class="bt">Legge di Coulomb in un mezzo isolante</div><div class="bb">
+\[ F_{\text{mezzo}}=\frac{F_{\text{vuoto}}}{\varepsilon_r}=\frac{1}{4\pi\varepsilon_0\varepsilon_r}\,\frac{|Q_1|\,|Q_2|}{r^2} \]
+<p>Per l’aria \(\varepsilon_r\approx1\), quindi nell’aria la forza è praticamente quella nel vuoto. Per l’acqua distillata \(\varepsilon_r\approx80\).</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: le stesse cariche in acqua</div><div class="bb">
+<p>Le due cariche dell’esempio precedente sono ora in acqua distillata, sempre a 30 cm. Quanto vale la forza?</p>
+\[ F_{\text{acqua}}=\frac{1{,}0\ \mathrm{N}}{80}=0{,}012\ \mathrm{N} \]
+<p>L’acqua riduce la forza di ottanta volte. È uno dei motivi per cui molti sali, come il sale da cucina, si sciolgono in acqua: le forze elettriche che tengono uniti i loro ioni diventano molto più deboli.</p>
+</div></div>
+<div class="box approf"><div class="bt">Approfondimento: la bilancia di Coulomb</div><div class="bb">
+<p>Per misurare forze così piccole Coulomb usò una bilancia di torsione: un’asticella leggera appesa a un filo sottile, con una pallina carica a un’estremità. Avvicinando un’altra pallina carica, l’asticella ruotava e torceva il filo. Più grande era la forza, più grande era l’angolo di torsione, e dall’angolo Coulomb ricavava la forza. Cambiando la distanza tra le palline e dividendo a metà la carica con il contatto tra sfere uguali, scoprì come la forza dipende dalla distanza e dalle cariche.</p>
+</div></div>
+
+<h2 id="sovrapposizione"><span class="num">4</span>Più cariche: il principio di sovrapposizione</h2>
+<p>Se su una carica agiscono più cariche insieme, ognuna esercita la sua forza come se le altre non ci fossero. La forza totale è la somma vettoriale delle singole forze.</p>
+<div class="box formula"><div class="bt">Principio di sovrapposizione</div><div class="bb">
+\[ \vec F=\vec F_1+\vec F_2+\dots+\vec F_N \]
+<p>Ogni \(\vec F_i\) si calcola con la legge di Coulomb tra la carica che ti interessa e la carica \(i\)-esima. Poi le forze si sommano come vettori, tenendo conto di direzione e verso.</p>
+</div></div>
+<div class="fig w-sm"><img src="../assets/fig/f37.svg" alt="La carica q0 nell'origine è respinta verso sinistra dalla carica positiva q1 a destra e attratta verso l'alto dalla carica negativa q2 in alto; la forza totale è la diagonale del rettangolo formato dalle due forze"><div class="cap">Le due forze sono perpendicolari: la forza totale è la diagonale del rettangolo che formano, e il suo modulo si calcola con il teorema di Pitagora.</div></div>
+<div class="box richiamo"><div class="bt">Richiamo di matematica: sommare vettori</div><div class="bb">
+<ul><li>Due vettori sulla stessa retta: se hanno lo stesso verso sommi i moduli, se hanno versi opposti li sottrai e il risultato ha il verso del più grande.</li>
+<li>Due vettori perpendicolari di moduli \(F_1\) e \(F_2\): la somma ha modulo \(F=\sqrt{F_1^2+F_2^2}\) e forma con \(\vec F_1\) un angolo \(\alpha\) con \(\tan\alpha=\dfrac{F_2}{F_1}\).</li></ul>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: una carica in mezzo a due</div><div class="bb">
+<p>Una carica \(Q_A=+6{,}0\) nC è nel punto A e una carica \(Q_B=-6{,}0\) nC nel punto B, a 40 cm da A. Nel punto medio tra A e B metti una carica \(q=+2{,}0\) nC. Quanto vale la forza totale su \(q\)?</p>
+<ol><li>Le due distanze sono di 0,20 m. Le due forze hanno lo stesso modulo:
+\[ F_A=F_B=8{,}988\cdot10^{9}\cdot\frac{(6{,}0\cdot10^{-9})(2{,}0\cdot10^{-9})}{(0{,}20)^2}=2{,}7\cdot10^{-6}\ \mathrm{N} \]</li>
+<li>Versi: \(Q_A\) è positiva e respinge \(q\) verso B; \(Q_B\) è negativa e attira \(q\) verso B. Le due forze hanno lo stesso verso.</li>
+<li>Si sommano: \(F=2\cdot2{,}7\cdot10^{-6}=5{,}4\cdot10^{-6}\) N, diretta verso B.</li></ol>
+</div></div>
+
+<h2 id="gravita"><span class="num">5</span>Forza elettrica e forza gravitazionale</h2>
+<p>La legge di Coulomb somiglia molto alla legge di gravitazione universale \(F=G\,\dfrac{m_1m_2}{r^2}\), che hai studiato con la gravitazione. Tutte e due le forze diminuiscono con il quadrato della distanza e agiscono lungo la retta che unisce i due corpi. Ci sono però differenze importanti.</p>
+<div class="tw"><table>
+<tr><th></th><th>Forza gravitazionale</th><th>Forza elettrica</th></tr>
+<tr><td>Dipende da</td><td>le masse, sempre positive</td><td>le cariche, positive o negative</td></tr>
+<tr><td>Verso</td><td>sempre attrattiva</td><td>attrattiva o repulsiva</td></tr>
+<tr><td>Costante</td><td>\(G=6{,}67\cdot10^{-11}\ \mathrm{N\,m^2/kg^2}\)</td><td>\(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\)</td></tr>
+<tr><td>Dipende dal mezzo</td><td>no</td><td>sì, tramite \(\varepsilon_r\)</td></tr>
+</table></div>
+<div class="box esempio"><div class="bt">Esempio svolto: due protoni</div><div class="bb">
+<p>Confronta la forza elettrica e la forza gravitazionale tra due protoni. (\(m_p=1{,}673\cdot10^{-27}\) kg)</p>
+<p>La distanza compare con lo stesso quadrato nelle due formule, quindi nel rapporto si semplifica:</p>
+\[ \frac{F_e}{F_g}=\frac{k_0\,e^2}{G\,m_p^2}=\frac{(8{,}988\cdot10^{9})(1{,}602\cdot10^{-19})^2}{(6{,}67\cdot10^{-11})(1{,}673\cdot10^{-27})^2}=1{,}2\cdot10^{36} \]
+<p>A qualsiasi distanza la repulsione elettrica è più di un miliardo di miliardi di miliardi di miliardi di volte più forte dell’attrazione gravitazionale.</p>
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Se la forza elettrica è così più forte, perché i pianeti si muovono per la gravità? Perché i corpi grandi hanno quasi esattamente tante cariche positive quante negative, e le loro forze elettriche si annullano. Le masse invece si sommano sempre: per questo, su scala astronomica, vince la gravità.</p>
+</div></div>
+
+<h2 id="esercizi"><span class="num">6</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: \(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\), \(e=1{,}602\cdot10^{-19}\) C; dove non è detto altrimenti, le cariche sono nel vuoto.</p>
+
+<div class="ex" id="e1-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una bacchetta di vetro strofinata con un panno di seta acquista una carica di \(+3{,}2\) nC.</p>
+<ul class="req"><li>Ha elettroni in più o in meno?</li><li>Quanti?</li></ul>
+<details class="ris"><summary>Risultato</summary>In meno; \(2{,}0\cdot10^{10}\) elettroni.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>La carica è positiva: la bacchetta ha ceduto elettroni alla seta.</li>
+<li>\(N=\dfrac{Q}{e}=\dfrac{3{,}2\cdot10^{-9}}{1{,}602\cdot10^{-19}}=2{,}0\cdot10^{10}\).</li></ol>
+</details></div>
+
+<div class="ex" id="e1-2"><div class="head"><span class="n">2</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due cariche puntiformi di \(+2{,}0\ \mu\)C e \(+5{,}0\ \mu\)C sono a 40 cm di distanza.</p>
+<ul class="req"><li>Quanto vale la forza tra le due cariche?</li><li>È attrattiva o repulsiva?</li></ul>
+<details class="ris"><summary>Risultato</summary>0,56 N, repulsiva.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(F=8{,}988\cdot10^{9}\cdot\dfrac{(2{,}0\cdot10^{-6})(5{,}0\cdot10^{-6})}{(0{,}40)^2}=0{,}56\) N.</li>
+<li>Le cariche hanno lo stesso segno, quindi si respingono.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-3"><div class="head"><span class="n">3</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due cariche si attraggono con una forza \(F\). Triplichi una delle due cariche e dimezzi la distanza.</p>
+<ul class="req"><li>Quanto vale la nuova forza, rispetto a \(F\)?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(12\,F\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Triplicare una carica triplica la forza: fattore 3.</li>
+<li>Dimezzare la distanza divide \(r^2\) per 4, quindi moltiplica la forza per 4.</li>
+<li>In tutto: \(3\cdot4=12\). La nuova forza è \(12\,F\), sempre attrattiva.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-4"><div class="head"><span class="n">4</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due piccole sfere con la stessa carica si respingono con una forza di 0,80 N quando sono a 15 cm di distanza.</p>
+<ul class="req"><li>Quanto vale la carica di ciascuna sfera?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(1{,}4\cdot10^{-6}\) C, cioè \(1{,}4\ \mu\)C (positiva o negativa: dalla sola forza non si può dire).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Con \(|Q_1|=|Q_2|=q\) la legge diventa \(F=k_0\,\dfrac{q^2}{r^2}\).</li>
+<li>Ricava \(q\): \(q=r\,\sqrt{\dfrac{F}{k_0}}=0{,}15\cdot\sqrt{\dfrac{0{,}80}{8{,}988\cdot10^{9}}}=1{,}4\cdot10^{-6}\) C.</li>
+<li>Le sfere si respingono, quindi hanno lo stesso segno, ma il segno non si può ricavare.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-5"><div class="head"><span class="n">5</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una carica di \(+6{,}0\) nC e una di \(-4{,}0\) nC si attraggono con una forza di \(1{,}0\cdot10^{-4}\) N.</p>
+<ul class="req"><li>A che distanza si trovano?</li></ul>
+<details class="ris"><summary>Risultato</summary>4,6 cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Ricava \(r\) dalla legge di Coulomb: \(r=\sqrt{\dfrac{k_0\,|Q_1|\,|Q_2|}{F}}\).</li>
+<li>\(r=\sqrt{\dfrac{(8{,}988\cdot10^{9})(6{,}0\cdot10^{-9})(4{,}0\cdot10^{-9})}{1{,}0\cdot10^{-4}}}=4{,}6\cdot10^{-2}\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-6"><div class="head"><span class="n">6</span><span class="tag sesucc">Che cosa succede se</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due sfere metalliche uguali, con cariche \(+8{,}0\) nC e \(-2{,}0\) nC, sono a 10 cm di distanza. Le fai toccare e poi le rimetti a 10 cm.</p>
+<ul class="req"><li>Quanto vale la forza prima del contatto? È attrattiva o repulsiva?</li><li>Che carica ha ogni sfera dopo il contatto?</li><li>Quanto vale la forza dopo il contatto?</li></ul>
+<details class="ris"><summary>Risultato</summary>Prima: \(1{,}4\cdot10^{-5}\) N, attrattiva. Dopo il contatto ogni sfera ha \(+3{,}0\) nC. Dopo: \(8{,}1\cdot10^{-6}\) N, repulsiva.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Prima: \(F=8{,}988\cdot10^{9}\cdot\dfrac{(8{,}0\cdot10^{-9})(2{,}0\cdot10^{-9})}{(0{,}10)^2}=1{,}4\cdot10^{-5}\) N, attrattiva perché le cariche hanno segno opposto.</li>
+<li>La carica totale si conserva: \(+8{,}0-2{,}0=+6{,}0\) nC. Le sfere sono uguali e se la dividono a metà: \(+3{,}0\) nC ciascuna.</li>
+<li>Dopo: \(F=8{,}988\cdot10^{9}\cdot\dfrac{(3{,}0\cdot10^{-9})^2}{(0{,}10)^2}=8{,}1\cdot10^{-6}\) N, repulsiva.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Le due cariche dell’esercizio 2 sono immerse in acqua distillata (\(\varepsilon_r=80\)), sempre a 40 cm.</p>
+<ul class="req"><li>Quanto vale ora la forza?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(7{,}0\cdot10^{-3}\) N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(F_{\text{acqua}}=\dfrac{F_{\text{vuoto}}}{\varepsilon_r}=\dfrac{0{,}56}{80}=7{,}0\cdot10^{-3}\) N.</p>
+</details></div>
+
+<div class="ex" id="e1-8"><div class="head"><span class="n">8</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una retta ci sono tre cariche: \(q_1=+2{,}0\ \mu\)C nel punto \(x=0\), \(q_2=-3{,}0\ \mu\)C in \(x=30\) cm e \(q_3=+1{,}0\ \mu\)C in \(x=60\) cm.</p>
+<ul class="req"><li>Quanto vale la forza totale su \(q_3\)?</li><li>Che verso ha?</li></ul>
+<details class="ris"><summary>Risultato</summary>0,25 N, verso \(x\) decrescenti (verso \(q_2\)).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Forza di \(q_1\) su \(q_3\), a 0,60 m: \(F_{13}=8{,}988\cdot10^{9}\cdot\dfrac{(2{,}0\cdot10^{-6})(1{,}0\cdot10^{-6})}{(0{,}60)^2}=0{,}050\) N, repulsiva: spinge \(q_3\) verso \(x\) crescenti.</li>
+<li>Forza di \(q_2\) su \(q_3\), a 0,30 m: \(F_{23}=8{,}988\cdot10^{9}\cdot\dfrac{(3{,}0\cdot10^{-6})(1{,}0\cdot10^{-6})}{(0{,}30)^2}=0{,}30\) N, attrattiva: tira \(q_3\) verso \(q_2\), cioè verso \(x\) decrescenti.</li>
+<li>Le forze hanno versi opposti: \(F=0{,}30-0{,}050=0{,}25\) N, verso \(x\) decrescenti.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-9"><div class="head"><span class="n">9</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Una carica di \(+4{,}0\) nC è nel punto \(x=0\) e una di \(+1{,}0\) nC nel punto \(x=60\) cm. Vuoi mettere una terza carica sulla retta in modo che la forza totale su di essa sia nulla.</p>
+<ul class="req"><li>In che punto la devi mettere?</li><li>Il risultato dipende dal segno o dal valore della terza carica?</li></ul>
+<details class="ris"><summary>Risultato</summary>In \(x=40\) cm. Non dipende né dal segno né dal valore.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Fuori dal segmento le due forze hanno lo stesso verso e non possono annullarsi: il punto è tra le due cariche, a distanza \(x\) dalla prima e \(0{,}60-x\) dalla seconda.</li>
+<li>Le due forze devono avere lo stesso modulo: \(k_0\,\dfrac{(4{,}0\cdot10^{-9})\,q}{x^2}=k_0\,\dfrac{(1{,}0\cdot10^{-9})\,q}{(0{,}60-x)^2}\). \(k_0\) e \(q\) si semplificano.</li>
+<li>Resta \(\dfrac{4}{x^2}=\dfrac{1}{(0{,}60-x)^2}\). Estrai la radice quadrata (le distanze sono positive): \(\dfrac{2}{x}=\dfrac{1}{0{,}60-x}\), quindi \(2\,(0{,}60-x)=x\) e \(x=0{,}40\) m.</li>
+<li>La terza carica si è semplificata: il punto è lo stesso per qualunque carica, positiva o negativa. Se è negativa entrambe le forze cambiano verso, ma restano opposte.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Una carica \(q_0=+1{,}0\ \mu\)C è nell’origine di un piano cartesiano. Una carica \(q_1=+2{,}0\ \mu\)C è sull’asse \(x\) a 20 cm dall’origine, una carica \(q_2=-2{,}0\ \mu\)C è sull’asse \(y\) a 20 cm dall’origine. La disposizione è quella della figura del paragrafo 4, dove però le forze non sono disegnate in scala.</p>
+<ul class="req"><li>Quanto vale il modulo della forza totale su \(q_0\)?</li><li>Che direzione ha?</li></ul>
+<details class="ris"><summary>Risultato</summary>0,64 N, a 45° tra il verso negativo dell’asse \(x\) e il verso positivo dell’asse \(y\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Le due forze hanno lo stesso modulo: \(F_1=F_2=8{,}988\cdot10^{9}\cdot\dfrac{(1{,}0\cdot10^{-6})(2{,}0\cdot10^{-6})}{(0{,}20)^2}=0{,}45\) N.</li>
+<li>\(q_1\) respinge \(q_0\) verso le \(x\) negative; \(q_2\) attira \(q_0\) verso le \(y\) positive. Le due forze sono perpendicolari.</li>
+<li>\(F=\sqrt{F_1^2+F_2^2}=\sqrt{2}\cdot0{,}45=0{,}64\) N.</li>
+<li>Le due componenti sono uguali, quindi \(\tan\alpha=1\) e \(\alpha=45^\circ\): la forza punta in alto a sinistra, lungo la bisettrice.</li></ol>
+</details></div>
+
+<div class="ex" id="e1-11"><div class="head"><span class="n">11</span><span class="tag sesucc">Che cosa succede se</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Immagina di togliere la gravità e di dare alla Terra e alla Luna cariche uguali e opposte, \(+Q\) e \(-Q\), in modo che si attraggano con la stessa forza con cui le attrae la gravità. (\(M_T=5{,}97\cdot10^{24}\) kg, \(M_L=7{,}35\cdot10^{22}\) kg, \(G=6{,}67\cdot10^{-11}\ \mathrm{N\,m^2/kg^2}\))</p>
+<ul class="req"><li>Quanto dovrebbe valere \(Q\)?</li><li>Serve conoscere la distanza Terra-Luna?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(Q=5{,}7\cdot10^{13}\) C. La distanza non serve.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Uguaglia le due forze: \(k_0\,\dfrac{Q^2}{r^2}=G\,\dfrac{M_TM_L}{r^2}\). La distanza si semplifica.</li>
+<li>\(Q=\sqrt{\dfrac{G\,M_TM_L}{k_0}}=\sqrt{\dfrac{(6{,}67\cdot10^{-11})(5{,}97\cdot10^{24})(7{,}35\cdot10^{22})}{8{,}988\cdot10^{9}}}=5{,}7\cdot10^{13}\) C.</li></ol>
+<p>È una carica enorme, eppure corrisponde a circa \(3{,}6\cdot10^{32}\) elettroni, una frazione minuscola di quelli contenuti nella Terra: basterebbe uno squilibrio piccolissimo tra cariche positive e negative per superare la gravità.</p>
+</details></div>
+
+<div class="ex" id="e1-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Nel modello più semplice dell’atomo di idrogeno l’elettrone ruota attorno al protone a una distanza di \(5{,}3\cdot10^{-11}\) m. (\(m_e=9{,}11\cdot10^{-31}\) kg)</p>
+<ul class="req"><li>Quanto vale la forza di attrazione tra protone ed elettrone?</li><li>Che accelerazione dà all’elettrone?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(8{,}2\cdot10^{-8}\) N; \(9{,}0\cdot10^{22}\ \mathrm{m/s^2}\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(F=k_0\,\dfrac{e^2}{r^2}=8{,}988\cdot10^{9}\cdot\dfrac{(1{,}602\cdot10^{-19})^2}{(5{,}3\cdot10^{-11})^2}=8{,}2\cdot10^{-8}\) N.</li>
+<li>Dal secondo principio: \(a=\dfrac{F}{m_e}=\dfrac{8{,}2\cdot10^{-8}}{9{,}11\cdot10^{-31}}=9{,}0\cdot10^{22}\ \mathrm{m/s^2}\).</li></ol>
+<p>La forza è piccolissima, ma l’elettrone ha una massa così piccola che l’accelerazione è enorme: circa \(10^{22}\) volte quella di gravità.</p>
+</details></div>
+
+<div class="pager"><a href="index.html">Indietro: l’unità</a><a href="2-campo-elettrico.html">Avanti: lezione 2, il campo elettrico</a></div>
+</main>
+<footer>Fisica per le superiori, unità sull’elettrostatica</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
