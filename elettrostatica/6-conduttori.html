@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Conduttori in equilibrio elettrostatico</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Elettrostatica</a> / Lezione 6</div>
+<h1>Lezione 6: i conduttori in equilibrio elettrostatico</h1>
+<p class="sub">Dove si sistema la carica su un conduttore, perché dentro il campo è nullo, che cos’è il potere delle punte e come funziona la gabbia di Faraday.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#equilibrio">L’equilibrio</a><a href="#proprieta">Quattro proprietà</a><a href="#densita">Densità e punte</a><a href="#coulomb">Teorema di Coulomb</a><a href="#sfere">Sfere collegate</a><a href="#faraday">Gabbia di Faraday</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<p class="libro">Sul libro di testo (Amaldi, Zanichelli): capitolo 24.</p>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>descrivere le proprietà di un conduttore in equilibrio elettrostatico e spiegarne il motivo;</li>
+<li>calcolare la densità superficiale di carica e il campo appena fuori da un conduttore;</li>
+<li>calcolare il potenziale di una sfera conduttrice e la carica di due sfere collegate;</li>
+<li>spiegare il potere delle punte e la gabbia di Faraday.</li></ul></div>
+
+<h2 id="equilibrio"><span class="num">1</span>Che cos’è l’equilibrio elettrostatico</h2>
+<p>Tocca una sfera metallica scarica, montata su un sostegno isolante, con una bacchetta carica. Una parte della carica passa sulla sfera e si sposta finché non trova una sistemazione stabile. Il movimento dura una frazione di secondo; poi le cariche sono ferme.</p>
+<div class="box formula"><div class="bt">Equilibrio elettrostatico</div><div class="bb">
+<p>Un conduttore è in <b>equilibrio elettrostatico</b> quando le sue cariche sono ferme, cioè la distribuzione della carica non cambia nel tempo.</p>
+</div></div>
+
+<h2 id="proprieta"><span class="num">2</span>Le quattro proprietà di un conduttore in equilibrio</h2>
+<div class="box formula"><div class="bt">Conduttore in equilibrio elettrostatico</div><div class="bb">
+<ol><li>Il <b>campo elettrico all’interno</b> del conduttore è nullo.</li>
+<li>La <b>carica</b> si trova tutta sulla <b>superficie</b>; se il conduttore è cavo e nella cavità non ci sono cariche, tutta sulla superficie esterna.</li>
+<li>Il campo sulla superficie è <b>perpendicolare</b> alla superficie.</li>
+<li>Tutti i punti del conduttore, dentro e sulla superficie, hanno lo <b>stesso potenziale</b>.</li></ol>
+</div></div>
+<p>Tutte e quattro vengono da un fatto: nel conduttore ci sono elettroni liberi di muoversi, e in equilibrio sono fermi.</p>
+<ol><li><b>Campo nullo dentro.</b> Se dentro il metallo ci fosse un campo, gli elettroni liberi subirebbero una forza e si muoverebbero: non saremmo in equilibrio.</li>
+<li><b>Carica sulla superficie.</b> Prendi una superficie di Gauss chiusa tutta dentro il metallo. Il campo è nullo in ogni suo punto, quindi il flusso è zero e, per il teorema di Gauss, la carica contenuta è zero. Allora la carica non può stare all’interno: sta sulla superficie.</li>
+<li><b>Campo perpendicolare.</b> Se il campo sulla superficie avesse una componente parallela alla superficie, spingerebbe le cariche a scorrere lungo di essa.</li>
+<li><b>Stesso potenziale.</b> Per spostare una carica tra due punti del conduttore il campo, nullo dentro e perpendicolare sulla superficie, non compie lavoro. Quindi \(\Delta V=0\): il conduttore è una superficie equipotenziale.</li></ol>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Gli elettroni in eccesso si respingono tra loro e cercano di stare il più lontano possibile gli uni dagli altri. Dentro un pezzo di metallo, il posto più lontano possibile è la superficie esterna.</p>
+</div></div>
+
+<h2 id="densita"><span class="num">3</span>La densità superficiale di carica e il potere delle punte</h2>
+<p>Per dire quanto è fitta la carica sulla superficie si usa la <b>densità superficiale di carica</b>:</p>
+<div class="box formula"><div class="bt">Densità superficiale di carica</div><div class="bb">
+\[ \sigma=\frac{\Delta Q}{\Delta S} \]
+<p>è la carica \(\Delta Q\) che sta su un pezzetto di superficie, divisa per l’area \(\Delta S\) del pezzetto. Si misura in \(\mathrm{C/m^2}\). Su una sfera isolata la carica si distribuisce in modo uniforme: \(\sigma=\dfrac{Q}{4\pi R^2}\).</p>
+</div></div>
+<p>Su un conduttore di forma irregolare la densità non è uniforme: è più grande dove la superficie è più curva, cioè dove il raggio di curvatura è più piccolo, e massima sulle punte.</p>
+<div class="fig w-md"><img src="../assets/fig/f46.svg" alt="Un conduttore a forma di goccia con cariche positive lungo il bordo, molto più fitte sulla punta a destra; dalla punta esce una freccia lunga, dal lato arrotondato una freccia corta; all'interno è scritto E uguale a zero"><div class="cap">Sulla punta la carica è più fitta e il campo appena fuori è più intenso.</div></div>
+<p>Dove la densità è grande, anche il campo appena fuori dalla superficie è grande. Vicino a una punta il campo può diventare così intenso da strappare elettroni alle molecole dell’aria e farla diventare conduttrice: la punta si scarica con una piccola scintilla. È il <b>potere delle punte</b>, che spiega perché i fulmini colpiscono di preferenza campanili, alberi isolati e antenne. Il parafulmine sfrutta questo fenomeno: è una punta metallica collegata a terra, che attira il fulmine e porta la carica nel terreno lontano dall’edificio.</p>
+
+<h2 id="coulomb"><span class="num">4</span>Il teorema di Coulomb</h2>
+<p>Usando il teorema di Gauss con una piccola superficie chiusa, metà dentro e metà fuori dal conduttore, si trova il campo appena fuori dalla superficie.</p>
+<div class="box formula"><div class="bt">Teorema di Coulomb</div><div class="bb">
+\[ E=\frac{|\sigma|}{\varepsilon_0} \]
+<p>Appena fuori dalla superficie di un conduttore in equilibrio nel vuoto, il campo è perpendicolare alla superficie e ha modulo proporzionale alla densità di carica in quel punto. È uscente se \(\sigma\) è positiva, entrante se è negativa.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: una sfera conduttrice</div><div class="bb">
+<p>Una sfera conduttrice di raggio 15 cm ha una carica di \(+30\) nC. Quanto valgono la densità superficiale di carica, il campo appena fuori e il potenziale della sfera?</p>
+<ol><li>\(\sigma=\dfrac{Q}{4\pi R^2}=\dfrac{30\cdot10^{-9}}{4\pi\,(0{,}15)^2}=1{,}1\cdot10^{-7}\ \mathrm{C/m^2}\).</li>
+<li>Teorema di Coulomb: \(E=\dfrac{\sigma}{\varepsilon_0}=\dfrac{1{,}061\cdot10^{-7}}{8{,}854\cdot10^{-12}}=1{,}2\cdot10^{4}\) N/C. Lo stesso risultato viene dalla formula della lezione 3, \(E=k_0\,\dfrac{Q}{R^2}\).</li>
+<li>Fuori dalla sfera il potenziale è quello di una carica puntiforme nel centro; sulla superficie, e quindi in tutta la sfera, \(V=k_0\,\dfrac{Q}{R}=8{,}988\cdot10^{9}\cdot\dfrac{30\cdot10^{-9}}{0{,}15}=1{,}8\cdot10^{3}\) V.</li></ol>
+</div></div>
+
+<h2 id="sfere"><span class="num">5</span>Due sfere collegate da un filo</h2>
+<p>Collega con un lungo filo metallico due sfere conduttrici di raggi diversi, lontane tra loro, e dai al sistema una carica. Sfere e filo formano un solo conduttore, quindi alla fine hanno lo stesso potenziale.</p>
+<div class="fig w-md"><img src="../assets/fig/f47.svg" alt="Una sfera grande e una piccola collegate da un filo, tutte e due con cariche positive; sopra la scritta V1 uguale V2, quindi Q1 su R1 uguale Q2 su R2"><div class="cap">Allo stesso potenziale, la sfera più piccola ha meno carica ma più densità di carica.</div></div>
+\[ k_0\,\frac{Q_1}{R_1}=k_0\,\frac{Q_2}{R_2}\quad\Rightarrow\quad\frac{Q_1}{Q_2}=\frac{R_1}{R_2}\qquad\qquad \frac{\sigma_2}{\sigma_1}=\frac{R_1}{R_2} \]
+<p>La sfera grande prende più carica, ma la densità è più grande su quella piccola. È lo stesso effetto del potere delle punte: una punta si comporta come una sfera di raggio piccolissimo.</p>
+<div class="box esempio"><div class="bt">Esempio svolto: una sfera grande e una piccola</div><div class="bb">
+<p>Una sfera di raggio 10 cm e una di raggio 2,0 cm sono collegate da un filo e hanno in tutto una carica di 12 nC. Come si divide la carica? Quanto vale il rapporto tra le densità superficiali?</p>
+<ol><li>\(\dfrac{Q_1}{Q_2}=\dfrac{10}{2{,}0}=5\) e \(Q_1+Q_2=12\) nC, quindi \(Q_1=10\) nC e \(Q_2=2{,}0\) nC.</li>
+<li>\(\sigma_1=\dfrac{10\cdot10^{-9}}{4\pi\,(0{,}10)^2}=8{,}0\cdot10^{-8}\ \mathrm{C/m^2}\), \(\sigma_2=\dfrac{2{,}0\cdot10^{-9}}{4\pi\,(0{,}020)^2}=4{,}0\cdot10^{-7}\ \mathrm{C/m^2}\): sulla sfera piccola la densità è 5 volte più grande.</li>
+<li>Potenziale comune: \(V=8{,}988\cdot10^{9}\cdot\dfrac{10\cdot10^{-9}}{0{,}10}=9{,}0\cdot10^{2}\) V.</li></ol>
+</div></div>
+
+<h2 id="faraday"><span class="num">6</span>La gabbia di Faraday</h2>
+<p>Se il conduttore è cavo e nella cavità non ci sono cariche, anche nella cavità il campo è nullo, qualunque cosa succeda fuori. Lo si dimostra con il teorema di Gauss, come per il metallo pieno. Un esperimento mostra invece dove va la carica: carichi una sfera metallica, la racchiudi tra due gusci metallici scarichi che la toccano, poi apri i gusci. La sfera è scarica: tutta la carica è passata sulla superficie esterna dei gusci.</p>
+<div class="fig w-md"><img src="../assets/fig/f48.svg" alt="Linee di campo orizzontali; una scatola metallica al centro con cariche negative sul lato sinistro e positive sul lato destro; le linee si fermano sulla scatola e riprendono dall'altra parte; dentro la scatola E uguale a zero"><div class="cap">Le cariche indotte sulla superficie della scatola producono un campo che annulla quello esterno nella cavità.</div></div>
+<p>Il fisico inglese Michael Faraday scoprì che per schermare una zona dai campi elettrici esterni basta circondarla con un guscio conduttore, anche fatto di una rete metallica. Una struttura così si chiama <b>gabbia di Faraday</b>. Per questo durante un temporale l’abitacolo di un’automobile o di un aereo è un posto sicuro: se un fulmine li colpisce, la carica scorre sulla carrozzeria metallica e scende a terra, e all’interno il campo resta nullo.</p>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Una sfera metallica ha una carica positiva. Il potenziale nel suo centro è zero, come il campo?</p>
+<details><summary>Risposta</summary>No. Il campo nel centro è zero, ma il potenziale è lo stesso della superficie, \(k_0\,\dfrac{Q}{R}\), che è positivo. Dove il campo è nullo il potenziale è costante, ma può avere qualsiasi valore.</details>
+</div></div>
+
+<h2 id="esercizi"><span class="num">7</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: \(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\), \(\varepsilon_0=8{,}854\cdot10^{-12}\ \mathrm{C^2/(N\,m^2)}\). L’aria diventa conduttrice quando il campo supera circa \(3{,}0\cdot10^{6}\) N/C.</p>
+
+<div class="ex" id="e6-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una sfera conduttrice di raggio 20 cm ha una carica di \(-12\) nC.</p>
+<ul class="req"><li>Quanto vale la densità superficiale di carica?</li><li>Quanto vale il campo al centro? E appena fuori dalla superficie?</li><li>Quanto vale il potenziale della sfera?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(-2{,}4\cdot10^{-8}\ \mathrm{C/m^2}\); zero al centro, \(2{,}7\cdot10^{3}\) N/C entrante appena fuori; \(-5{,}4\cdot10^{2}\) V.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\sigma=\dfrac{-12\cdot10^{-9}}{4\pi\,(0{,}20)^2}=-2{,}4\cdot10^{-8}\ \mathrm{C/m^2}\).</li>
+<li>Al centro, dentro il conduttore, \(E=0\). Appena fuori: \(E=k_0\,\dfrac{|Q|}{R^2}=8{,}988\cdot10^{9}\cdot\dfrac{12\cdot10^{-9}}{(0{,}20)^2}=2{,}7\cdot10^{3}\) N/C, entrante perché la carica è negativa.</li>
+<li>\(V=k_0\,\dfrac{Q}{R}=8{,}988\cdot10^{9}\cdot\dfrac{-12\cdot10^{-9}}{0{,}20}=-5{,}4\cdot10^{2}\) V.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-2"><div class="head"><span class="n">2</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<ul class="req"><li>Perché durante un temporale è più sicuro stare in automobile che sotto un albero?</li></ul>
+<details class="ris"><summary>Risultato</summary>La carrozzeria metallica è una gabbia di Faraday; l’albero, alto e appuntito, attira il fulmine.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Se il fulmine colpisce l’automobile, la carica resta sulla superficie esterna della carrozzeria e scende a terra; all’interno il campo resta nullo. L’albero isolato, invece, è il punto più alto e appuntito della zona: per il potere delle punte il fulmine lo colpisce più facilmente, e la scarica può passare a chi sta vicino.</p>
+</details></div>
+
+<div class="ex" id="e6-3"><div class="head"><span class="n">3</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Appena fuori dalla superficie di un conduttore carico, in un certo punto, il campo vale \(2{,}0\cdot10^{4}\) N/C ed è uscente.</p>
+<ul class="req"><li>Quanto vale la densità superficiale di carica in quel punto?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(+1{,}8\cdot10^{-7}\ \mathrm{C/m^2}\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Dal teorema di Coulomb: \(\sigma=\varepsilon_0E=(8{,}854\cdot10^{-12})(2{,}0\cdot10^{4})=1{,}8\cdot10^{-7}\ \mathrm{C/m^2}\), positiva perché il campo è uscente.</p>
+</details></div>
+
+<div class="ex" id="e6-4"><div class="head"><span class="n">4</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una sfera metallica di raggio 5,0 cm è nell’aria.</p>
+<ul class="req"><li>Quanta carica può avere al massimo prima che l’aria attorno diventi conduttrice?</li><li>A che potenziale si trova in quel momento?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(8{,}3\cdot10^{-7}\) C; \(1{,}5\cdot10^{5}\) V.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Il campo massimo è sulla superficie: \(k_0\,\dfrac{Q}{R^2}=3{,}0\cdot10^{6}\) N/C, quindi \(Q=\dfrac{(3{,}0\cdot10^{6})(0{,}050)^2}{8{,}988\cdot10^{9}}=8{,}3\cdot10^{-7}\) C.</li>
+<li>\(V=k_0\,\dfrac{Q}{R}=E\,R=(3{,}0\cdot10^{6})(0{,}050)=1{,}5\cdot10^{5}\) V.</li></ol>
+<p>Con una sfera più piccola il potenziale massimo sarebbe più basso: per questo le macchine che producono alte tensioni hanno sfere grandi e lisce, senza punte.</p>
+</details></div>
+
+<div class="ex" id="e6-5"><div class="head"><span class="n">5</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due sfere conduttrici, di raggi 30 cm e 10 cm, lontane tra loro, sono collegate da un filo e hanno in tutto una carica di 8,0 nC.</p>
+<ul class="req"><li>Quanta carica ha ogni sfera?</li><li>Quanto vale il potenziale comune?</li><li>Quanto vale il campo appena fuori da ciascuna sfera?</li></ul>
+<details class="ris"><summary>Risultato</summary>6,0 nC e 2,0 nC; \(1{,}8\cdot10^{2}\) V; \(6{,}0\cdot10^{2}\) N/C sulla grande e \(1{,}8\cdot10^{3}\) N/C sulla piccola.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\dfrac{Q_1}{Q_2}=\dfrac{30}{10}=3\) e \(Q_1+Q_2=8{,}0\) nC: \(Q_1=6{,}0\) nC, \(Q_2=2{,}0\) nC.</li>
+<li>\(V=8{,}988\cdot10^{9}\cdot\dfrac{6{,}0\cdot10^{-9}}{0{,}30}=1{,}8\cdot10^{2}\) V.</li>
+<li>\(E_1=k_0\,\dfrac{Q_1}{R_1^2}=6{,}0\cdot10^{2}\) N/C; \(E_2=k_0\,\dfrac{Q_2}{R_2^2}=1{,}8\cdot10^{3}\) N/C. Sulla sfera piccola il campo è 3 volte più intenso.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Un guscio sferico metallico scarico ha raggio interno 10 cm e raggio esterno 12 cm. Al centro della cavità metti una carica puntiforme di \(+5{,}0\) nC.</p>
+<ul class="req"><li>Che carica si forma sulla superficie interna del guscio? E su quella esterna?</li><li>Quanto vale il campo dentro il metallo? E a 20 cm dal centro?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(-5{,}0\) nC all’interno, \(+5{,}0\) nC all’esterno; zero nel metallo; \(1{,}1\cdot10^{3}\) N/C a 20 cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Nel metallo \(E=0\). Una superficie di Gauss tutta nel metallo ha flusso nullo, quindi contiene carica totale zero: sulla superficie interna deve esserci \(-5{,}0\) nC.</li>
+<li>Il guscio è scarico: la carica totale del guscio resta zero, quindi sulla superficie esterna c’è \(+5{,}0\) nC.</li>
+<li>A 20 cm una sfera di Gauss contiene \(+5{,}0-5{,}0+5{,}0=+5{,}0\) nC: \(E=8{,}988\cdot10^{9}\cdot\dfrac{5{,}0\cdot10^{-9}}{(0{,}20)^2}=1{,}1\cdot10^{3}\) N/C.</li></ol>
+<p>Il guscio non scherma l’esterno da una carica che sta dentro: fuori il campo è lo stesso che ci sarebbe senza guscio.</p>
+</details></div>
+
+<div class="ex" id="e6-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>La sfera di un generatore di Van de Graaff ha raggio 15 cm e si trova a un potenziale di \(2{,}0\cdot10^{5}\) V.</p>
+<ul class="req"><li>Quanta carica ha?</li><li>Quanto vale il campo sulla superficie? L’aria resta isolante?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(3{,}3\cdot10^{-6}\) C; \(1{,}3\cdot10^{6}\) N/C, sotto il limite di \(3{,}0\cdot10^{6}\) N/C: l’aria resta isolante.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(Q=\dfrac{VR}{k_0}=\dfrac{(2{,}0\cdot10^{5})(0{,}15)}{8{,}988\cdot10^{9}}=3{,}3\cdot10^{-6}\) C.</li>
+<li>\(E=\dfrac{V}{R}=\dfrac{2{,}0\cdot10^{5}}{0{,}15}=1{,}3\cdot10^{6}\) N/C, meno della metà del limite.</li></ol>
+</details></div>
+
+<div class="ex" id="e6-8"><div class="head"><span class="n">8</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Su un conduttore carico in equilibrio sposti una piccola carica di prova da un punto A a un punto B della superficie.</p>
+<ul class="req"><li>Quanto lavoro compie la forza elettrica?</li></ul>
+<details class="ris"><summary>Risultato</summary>Zero.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Tutti i punti del conduttore hanno lo stesso potenziale, quindi \(V_B-V_A=0\) e \(W=-q\,(V_B-V_A)=0\).</p>
+</details></div>
+
+<div class="ex" id="e6-9"><div class="head"><span class="n">9</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una sfera conduttrice di raggio 6,0 cm è a potenziale +300 V.</p>
+<ul class="req"><li>Quanto valgono il potenziale e il campo a 12 cm dal centro?</li></ul>
+<details class="ris"><summary>Risultato</summary>150 V; \(1{,}25\cdot10^{3}\) N/C.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Fuori dalla sfera \(V=k_0\,\dfrac{Q}{r}\), e sulla superficie \(k_0Q=VR\). Quindi \(V(r)=\dfrac{VR}{r}=\dfrac{300\cdot0{,}060}{0{,}12}=150\) V.</li>
+<li>\(E(r)=k_0\,\dfrac{Q}{r^2}=\dfrac{VR}{r^2}=\dfrac{300\cdot0{,}060}{(0{,}12)^2}=1{,}25\cdot10^{3}\) N/C.</li></ol>
+</details></div>
+
+<div class="pager"><a href="5-potenziale.html">Indietro: lezione 5, il potenziale elettrico</a><a href="verifica.html">Avanti: verifica finale</a></div>
+</main>
+<footer>Fisica per le superiori, unità sull’elettrostatica</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

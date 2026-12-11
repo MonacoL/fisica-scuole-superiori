@@ -18,7 +18,10 @@ PAGINE = ["index.html", "gravitazione/index.html", "gravitazione/1-keplero-newto
           "onde/5-effetto-doppler.html", "onde/6-interferenza-battimenti.html",
           "onde/7-onde-stazionarie.html", "onde/verifica.html", "onde/formulario.html",
           "elettrostatica/index.html", "elettrostatica/1-carica-coulomb.html",
-          "elettrostatica/2-campo-elettrico.html", "elettrostatica/3-gauss.html"]
+          "elettrostatica/2-campo-elettrico.html", "elettrostatica/3-gauss.html",
+          "elettrostatica/4-energia-potenziale.html", "elettrostatica/5-potenziale.html",
+          "elettrostatica/6-conduttori.html", "elettrostatica/verifica.html",
+          "elettrostatica/formulario.html"]
 LARGHEZZE = {"telefono": 360, "tablet": 768}
 JS = """() => {
   document.querySelectorAll('details').forEach(d => d.open = true);

@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Energia potenziale elettrica</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Elettrostatica</a> / Lezione 4</div>
+<h1>Lezione 4: l’energia potenziale elettrica</h1>
+<p class="sub">Perché la forza elettrica, come la gravità, permette di definire un’energia potenziale, e come si usa per calcolare lavori e velocità.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#conservativa">Una forza conservativa</a><a href="#coppia">Due cariche</a><a href="#sistema">Più cariche</a><a href="#uniforme">Campo uniforme</a><a href="#conservazione">Conservazione dell’energia</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<p class="libro">Sul libro di testo (Amaldi, Zanichelli): capitolo 24.</p>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>spiegare perché la forza elettrica è conservativa e che legame c’è tra lavoro ed energia potenziale;</li>
+<li>calcolare l’energia potenziale di due cariche e di un sistema di più cariche;</li>
+<li>calcolare l’energia potenziale di una carica in un campo uniforme;</li>
+<li>usare la conservazione dell’energia per trovare velocità e distanze.</li></ul></div>
+
+<h2 id="conservativa"><span class="num">1</span>La forza elettrica è conservativa</h2>
+<p>Con la gravitazione hai visto che il lavoro della forza di gravità per portare un corpo da un punto A a un punto B dipende solo da A e da B, e non dalla strada seguita. Una forza con questa proprietà si dice <b>conservativa</b>, e per una forza conservativa si può definire un’<b>energia potenziale</b>.</p>
+<p>La forza di Coulomb ha la stessa forma matematica della forza di gravità, quindi anche lei è conservativa. Per ogni posizione delle cariche c’è un’energia potenziale elettrica \(U\), e il lavoro della forza elettrica è legato alla sua variazione.</p>
+<div class="box formula"><div class="bt">Lavoro ed energia potenziale</div><div class="bb">
+\[ W_{A\to B}=U_A-U_B=-\Delta U \]
+<ul><li>Quando la forza elettrica compie un lavoro positivo, l’energia potenziale diminuisce.</li>
+<li>Quando compie un lavoro negativo, perché tu spingi le cariche contro la forza, l’energia potenziale aumenta.</li>
+<li>L’energia potenziale si misura in joule (J).</li></ul>
+</div></div>
+
+<h2 id="coppia"><span class="num">2</span>L’energia potenziale di due cariche</h2>
+<p>Per l’energia potenziale bisogna scegliere dove vale zero. Per due cariche puntiformi la scelta più comoda è dire che \(U=0\) quando le cariche sono a distanza infinita, cioè così lontane da non sentirsi più.</p>
+<div class="box formula"><div class="bt">Energia potenziale di due cariche puntiformi</div><div class="bb">
+\[ U=k_0\,\frac{qQ}{r}=\frac{1}{4\pi\varepsilon_0}\,\frac{qQ}{r} \]
+<ul><li>Qui le cariche vanno inserite <b>con il loro segno</b>.</li>
+<li>Cariche dello stesso segno: \(U\) è positiva e diminuisce allontanandole, perché la forza le spinge via.</li>
+<li>Cariche di segno opposto: \(U\) è negativa e aumenta, verso zero, allontanandole, perché la forza le tiene unite.</li>
+<li>\(U\) è il lavoro che la forza elettrica compie quando le cariche si allontanano fino a distanza infinita.</li></ul>
+</div></div>
+<div class="fig w-sm"><img src="../assets/fig/f44.svg" alt="Grafico dell'energia potenziale in funzione della distanza: per cariche dello stesso segno è positiva e scende verso zero; per cariche di segno opposto è negativa e sale verso zero"><div class="cap">In tutti e due i casi \(U\) tende a zero quando la distanza cresce, come l’iperbole \(\dfrac{1}{r}\).</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: due cariche positive</div><div class="bb">
+<p>Una carica di \(+2{,}0\ \mu\)C e una di \(+5{,}0\ \mu\)C sono a 30 cm di distanza. Quanto vale la loro energia potenziale? Quanto lavoro devi fare per avvicinarle fino a quella distanza, partendo da molto lontano?</p>
+<ol><li>\(U=8{,}988\cdot10^{9}\cdot\dfrac{(2{,}0\cdot10^{-6})(5{,}0\cdot10^{-6})}{0{,}30}=0{,}30\) J.</li>
+<li>Da lontano \(U=0\). Per avvicinarle devi spingere contro la repulsione e il lavoro che fai diventa energia potenziale: 0,30 J.</li></ol>
+<p>Se lasci libere le due cariche, si allontanano e quei 0,30 J diventano energia cinetica.</p>
+</div></div>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul><li>Nella legge di Coulomb usi i valori assoluti, nell’energia potenziale le cariche con il segno: il segno di \(U\) ha un significato.</li>
+<li>Nella forza la distanza è al quadrato, nell’energia potenziale no: \(U\) va come \(\dfrac{1}{r}\).</li></ul>
+</div></div>
+
+<h2 id="sistema"><span class="num">3</span>L’energia potenziale di un sistema di cariche</h2>
+<p>Con tre o più cariche puntiformi, l’energia potenziale del sistema è la somma delle energie potenziali di tutte le possibili coppie. Con tre cariche le coppie sono tre:</p>
+\[ U=U_{12}+U_{13}+U_{23}=k_0\left(\frac{q_1q_2}{r_{12}}+\frac{q_1q_3}{r_{13}}+\frac{q_2q_3}{r_{23}}\right) \]
+<p>Questa somma è il lavoro che la forza elettrica compie mentre le cariche vengono allontanate tutte a distanza infinita, una alla volta. È anche il lavoro che devi fare tu per costruire il sistema portando le cariche, una alla volta, da molto lontano.</p>
+<div class="box esempio"><div class="bt">Esempio svolto: un triangolo equilatero</div><div class="bb">
+<p>Ai vertici di un triangolo equilatero di lato 10 cm ci sono le cariche \(+2{,}0\) nC, \(+2{,}0\) nC e \(-2{,}0\) nC. Quanto vale l’energia potenziale del sistema?</p>
+<ol><li>Tutte le distanze valgono 0,10 m. Le coppie sono: una di cariche positive, con prodotto \(+4{,}0\cdot10^{-18}\ \mathrm{C^2}\), e due con una carica positiva e una negativa, con prodotto \(-4{,}0\cdot10^{-18}\ \mathrm{C^2}\).</li>
+<li>\(U=\dfrac{8{,}988\cdot10^{9}}{0{,}10}\cdot(4{,}0-4{,}0-4{,}0)\cdot10^{-18}=-3{,}6\cdot10^{-7}\) J.</li></ol>
+<p>L’energia è negativa: per separare le tre cariche devi fornire energia.</p>
+</div></div>
+
+<h2 id="uniforme"><span class="num">4</span>L’energia potenziale in un campo uniforme</h2>
+<p>Tra le lastre di un condensatore piano il campo \(\vec E\) è uniforme, come il campo di gravità vicino al suolo. Una carica positiva \(q\) tra le lastre subisce la forza costante \(qE\) diretta verso la lastra negativa, come un sasso subisce il peso \(mg\) diretto verso il basso.</p>
+<div class="box formula"><div class="bt">Energia potenziale in un campo uniforme</div><div class="bb">
+\[ U=qEx \]
+<p>dove \(x\) è la distanza della carica dalla lastra negativa, su cui si sceglie \(U=0\). È l’analoga di \(U=mgh\), con la lastra negativa al posto del suolo.</p>
+<p>Se sposti la carica di un tratto \(d\) verso la lastra positiva, contro la forza, l’energia potenziale aumenta di \(\Delta U=qEd\). Se la carica si sposta di \(d\) verso la lastra negativa, diminuisce della stessa quantità.</p>
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Per una carica positiva la lastra positiva è “in alto” e la lastra negativa “in basso”: lasciata libera, la carica “cade” verso la lastra negativa, come un sasso cade verso terra. Per una carica negativa è il contrario: cade verso la lastra positiva.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: un protone spinto controcorrente</div><div class="bb">
+<p>Tra due lastre c’è un campo uniforme di \(4{,}0\cdot10^{3}\) N/C. Di quanto aumenta l’energia potenziale di un protone se lo sposti di 5,0 mm dalla lastra negativa verso quella positiva?</p>
+\[ \Delta U=eEd=(1{,}602\cdot10^{-19})(4{,}0\cdot10^{3})(5{,}0\cdot10^{-3})=3{,}2\cdot10^{-18}\ \mathrm{J} \]
+</div></div>
+
+<h2 id="conservazione"><span class="num">5</span>La conservazione dell’energia</h2>
+<p>Se sulle cariche agisce solo la forza elettrica, l’energia meccanica, cinetica più potenziale, si conserva:</p>
+\[ K_A+U_A=K_B+U_B \]
+<p>Così puoi trovare la velocità di una carica senza conoscere i dettagli del moto: basta sapere quanto cambia l’energia potenziale.</p>
+<div class="box lampo"><div class="bt">Quesito lampo</div><div class="bb">
+<p>Lasci libero un elettrone vicino a una carica positiva fissa. La sua energia potenziale aumenta o diminuisce mentre si muove? E la sua energia cinetica?</p>
+<details><summary>Risposta</summary>L’elettrone è attratto e si avvicina: la forza compie lavoro positivo, quindi l’energia potenziale diminuisce (diventa sempre più negativa) e l’energia cinetica aumenta della stessa quantità.</details>
+</div></div>
+
+<h2 id="esercizi"><span class="num">6</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: \(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\), \(e=1{,}602\cdot10^{-19}\) C, \(m_e=9{,}11\cdot10^{-31}\) kg, \(m_p=1{,}673\cdot10^{-27}\) kg.</p>
+
+<div class="ex" id="e4-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica di \(+4{,}0\) nC e una di \(-6{,}0\) nC sono a 12 cm di distanza.</p>
+<ul class="req"><li>Quanto vale la loro energia potenziale?</li><li>Che significato ha il segno?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(-1{,}8\cdot10^{-6}\) J; per separarle serve energia.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(U=8{,}988\cdot10^{9}\cdot\dfrac{(4{,}0\cdot10^{-9})(-6{,}0\cdot10^{-9})}{0{,}12}=-1{,}8\cdot10^{-6}\) J.</li>
+<li>\(U\) è negativa perché le cariche si attraggono: per portarle a distanza infinita, dove \(U=0\), devi fornire \(1{,}8\cdot10^{-6}\) J.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Due cariche di \(+1{,}0\ \mu\)C, inizialmente a 2,0 cm di distanza, vengono lasciate libere e si allontanano fino a 8,0 cm.</p>
+<ul class="req"><li>Quanto lavoro compie la forza elettrica?</li></ul>
+<details class="ris"><summary>Risultato</summary>0,34 J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(W=U_A-U_B=k_0\,q^2\left(\dfrac{1}{r_A}-\dfrac{1}{r_B}\right)\).</li>
+<li>\(W=(8{,}988\cdot10^{9})(1{,}0\cdot10^{-6})^2\left(\dfrac{1}{0{,}020}-\dfrac{1}{0{,}080}\right)=8{,}988\cdot10^{-3}\cdot37{,}5=0{,}34\) J.</li></ol>
+<p>Il lavoro è positivo: le cariche si respingono e si allontanano da sole.</p>
+</details></div>
+
+<div class="ex" id="e4-3"><div class="head"><span class="n">3</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due cariche di segno opposto si avvicinano.</p>
+<ul class="req"><li>La loro energia potenziale aumenta o diminuisce?</li><li>E se le cariche hanno lo stesso segno?</li></ul>
+<details class="ris"><summary>Risultato</summary>Segno opposto: diminuisce. Stesso segno: aumenta.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Con cariche opposte \(U=k_0\,\dfrac{qQ}{r}\) è negativa e, quando \(r\) diminuisce, diventa più negativa: diminuisce. La forza è attrattiva e compie lavoro positivo. Con cariche dello stesso segno \(U\) è positiva e cresce al diminuire di \(r\): per avvicinarle devi spingere contro la repulsione.</p>
+</details></div>
+
+<div class="ex" id="e4-4"><div class="head"><span class="n">4</span><span class="lvl" data-l="livello 2"></span></div>
+<p>In un campo uniforme di \(1{,}2\cdot10^{4}\) N/C sposti un elettrone di 3,0 cm nel verso del campo.</p>
+<ul class="req"><li>Di quanto cambia la sua energia potenziale?</li><li>Quanto lavoro compie la forza elettrica?</li></ul>
+<details class="ris"><summary>Risultato</summary>Aumenta di \(5{,}8\cdot10^{-17}\) J; il lavoro della forza elettrica è \(-5{,}8\cdot10^{-17}\) J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Sull’elettrone la forza è opposta al campo. Spostandolo nel verso del campo vai contro la forza: l’energia potenziale aumenta.</li>
+<li>\(\Delta U=eEd=(1{,}602\cdot10^{-19})(1{,}2\cdot10^{4})(0{,}030)=5{,}8\cdot10^{-17}\) J.</li>
+<li>\(W=-\Delta U=-5{,}8\cdot10^{-17}\) J.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-5"><div class="head"><span class="n">5</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Tre cariche di \(+1{,}0\ \mu\)C sono su una retta, nei punti \(x=0\), \(x=10\) cm e \(x=20\) cm.</p>
+<ul class="req"><li>Quanto vale l’energia potenziale del sistema?</li></ul>
+<details class="ris"><summary>Risultato</summary>0,22 J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Le coppie sono tre: due a 0,10 m e una a 0,20 m.</li>
+<li>\(U=(8{,}988\cdot10^{9})(1{,}0\cdot10^{-6})^2\left(\dfrac{1}{0{,}10}+\dfrac{1}{0{,}10}+\dfrac{1}{0{,}20}\right)=8{,}988\cdot10^{-3}\cdot25=0{,}22\) J.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Ai vertici di un quadrato di lato 20 cm ci sono quattro cariche di \(+2{,}0\) nC.</p>
+<ul class="req"><li>Quanto lavoro hai dovuto fare per costruire il sistema, portando le cariche da molto lontano?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(9{,}7\cdot10^{-7}\) J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Con quattro cariche le coppie sono sei: quattro lungo i lati, a distanza \(l=0{,}20\) m, e due lungo le diagonali, a distanza \(l\sqrt2=0{,}283\) m.</li>
+<li>\(U=k_0\,q^2\left(\dfrac{4}{0{,}20}+\dfrac{2}{0{,}283}\right)=(8{,}988\cdot10^{9})(4{,}0\cdot10^{-18})(20+7{,}07)=9{,}7\cdot10^{-7}\) J.</li>
+<li>Il lavoro che hai fatto è uguale all’energia potenziale del sistema.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un elettrone parte da fermo e percorre 4,0 cm in un campo uniforme di \(2{,}5\cdot10^{3}\) N/C.</p>
+<ul class="req"><li>Che energia cinetica acquista?</li><li>Con che velocità arriva?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(1{,}6\cdot10^{-17}\) J; \(5{,}9\cdot10^{6}\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>L’energia potenziale che perde diventa cinetica: \(K=eEd=(1{,}602\cdot10^{-19})(2{,}5\cdot10^{3})(0{,}040)=1{,}6\cdot10^{-17}\) J.</li>
+<li>\(v=\sqrt{\dfrac{2K}{m_e}}=\sqrt{\dfrac{2\cdot1{,}6\cdot10^{-17}}{9{,}11\cdot10^{-31}}}=5{,}9\cdot10^{6}\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-8"><div class="head"><span class="n">8</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Una carica di \(+5{,}0\) nC è fissa. Un protone arriva da molto lontano, dritto verso la carica, con velocità \(2{,}0\cdot10^{5}\) m/s.</p>
+<ul class="req"><li>Qual è la distanza minima a cui arriva prima di tornare indietro?</li></ul>
+<details class="ris"><summary>Risultato</summary>22 cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>All’inizio \(U=0\) e \(K=\dfrac12m_pv^2=\dfrac12(1{,}673\cdot10^{-27})(2{,}0\cdot10^{5})^2=3{,}3\cdot10^{-17}\) J.</li>
+<li>Nel punto più vicino il protone è fermo per un istante: tutta l’energia è potenziale, \(k_0\,\dfrac{Qe}{r}=K\).</li>
+<li>\(r=\dfrac{k_0\,Qe}{K}=\dfrac{(8{,}988\cdot10^{9})(5{,}0\cdot10^{-9})(1{,}602\cdot10^{-19})}{3{,}346\cdot10^{-17}}=0{,}22\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-9"><div class="head"><span class="n">9</span><span class="tag sesucc">Che cosa succede se</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Nel 1911 Rutherford lanciò particelle alfa (carica \(+2e\)) contro nuclei d’oro (carica \(+79e\)). Una particella alfa ha energia cinetica \(8{,}0\cdot10^{-13}\) J e punta dritta verso un nucleo, che resta fermo.</p>
+<ul class="req"><li>Quanto si avvicina al nucleo, al minimo?</li><li>Che cosa ne puoi dedurre sulle dimensioni del nucleo?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(4{,}6\cdot10^{-14}\) m; il nucleo è più piccolo di così.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Come nell’esercizio 8: \(r=\dfrac{k_0\,(2e)(79e)}{K}=\dfrac{(8{,}988\cdot10^{9})\cdot158\cdot(1{,}602\cdot10^{-19})^2}{8{,}0\cdot10^{-13}}=4{,}6\cdot10^{-14}\) m.</li>
+<li>La particella torna indietro senza toccare il nucleo, quindi il raggio del nucleo è minore di questa distanza: più di mille volte più piccolo dell’atomo, che misura circa \(10^{-10}\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e4-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Due protoni sono tenuti fermi a \(1{,}0\cdot10^{-12}\) m di distanza e poi lasciati liberi.</p>
+<ul class="req"><li>Quanto vale la loro energia potenziale iniziale?</li><li>Che velocità ha ciascun protone quando sono molto lontani?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(2{,}3\cdot10^{-16}\) J; \(3{,}7\cdot10^{5}\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(U=k_0\,\dfrac{e^2}{r}=\dfrac{(8{,}988\cdot10^{9})(1{,}602\cdot10^{-19})^2}{1{,}0\cdot10^{-12}}=2{,}3\cdot10^{-16}\) J.</li>
+<li>Alla fine \(U=0\) e tutta l’energia è cinetica, divisa in parti uguali tra i due protoni, che sono uguali: \(2\cdot\dfrac12m_pv^2=U\).</li>
+<li>\(v=\sqrt{\dfrac{U}{m_p}}=\sqrt{\dfrac{2{,}307\cdot10^{-16}}{1{,}673\cdot10^{-27}}}=3{,}7\cdot10^{5}\) m/s.</li></ol>
+</details></div>
+
+<div class="pager"><a href="3-gauss.html">Indietro: lezione 3, flusso e teorema di Gauss</a><a href="5-potenziale.html">Avanti: lezione 5, il potenziale elettrico</a></div>
+</main>
+<footer>Fisica per le superiori, unità sull’elettrostatica</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
