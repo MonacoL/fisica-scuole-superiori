@@ -34,7 +34,7 @@ Le pagine del libro di testo e le verifiche che uno studente porta, fotografate 
 _Avoid_: materiale preliminare, fonti, materiale dello studente
 
 **Libro di riferimento**:
-Il libro di testo dello studente su cui si basa un'unità; il sito ne cita autore, titolo e capitoli, perché lo studente sappia dove ritrovare gli argomenti, ma non ne riporta testo, figure o esercizi. Un'unità ha un solo libro di riferimento, anche quando altri studenti usano libri diversi.
+Il libro di testo dello studente su cui si basa un'unità; il sito ne cita autore, editore, titolo e capitoli, perché lo studente sappia dove ritrovare gli argomenti, ma non ne riporta testo, figure o esercizi. Un'unità ha un solo libro di riferimento, anche quando altri studenti usano libri diversi.
 _Avoid_: fonte, testo adottato
 
 ## Termini e simboli di fisica

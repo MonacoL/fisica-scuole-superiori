@@ -40,12 +40,6 @@ def lines(ch, box, nper=12, style="formula,thick"):
             a = 2 * pi * (i + 0.5) / nper
             pts = line(ch, cx + 0.2 * cos(a), cy + 0.2 * sin(a), +1, box)
             out.append(tikz(pts, style))
-    if all(q < 0 for *_, q in ch):
-        for (cx, cy, q) in ch:
-            for i in range(nper):
-                a = 2 * pi * (i + 0.5) / nper
-                pts = line(ch, cx + 0.2 * cos(a), cy + 0.2 * sin(a), -1, box)
-                pts.reverse(); out.append(tikz(pts, style))
     return "\n".join(out)
 
 kind = sys.argv[1]

@@ -8,7 +8,7 @@ from html.parser import HTMLParser
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-ESCLUSI = {"materiale_gravitazione", "materiale_nuovo", "materiale_elettromagnetismo", "figure", "tools", "docs", ".git"}
+ESCLUSI = {"figure", "tools", "docs", ".git"}  # più le cartelle materiale_*, come in .gitignore
 CDN_OK = ("https://cdn.jsdelivr.net/npm/mathjax@3.2.2/",)
 # Tracce del piano di lezione per il docente che non devono finire nel sito per gli studenti.
 # Il testo dentro class="libro" (la riga del libro di riferimento) è escluso da questo controllo.
@@ -77,7 +77,7 @@ class Pagina(HTMLParser):
 def pagine():
     for p in sorted(ROOT.rglob("*.html")):
         rel = p.relative_to(ROOT)
-        if rel.parts[0] in ESCLUSI or rel.name.startswith("Gravitazione"):
+        if rel.parts[0] in ESCLUSI or rel.parts[0].startswith("materiale_") or rel.name.startswith("Gravitazione"):
             continue
         yield p
 
