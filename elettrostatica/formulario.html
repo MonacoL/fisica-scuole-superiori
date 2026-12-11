@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formulario di elettrostatica</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Elettrostatica</a> / Formulario</div>
+<h1>Formulario e dati</h1>
+<p class="sub">Tutte le formule dell’unità in una pagina, con i dati che servono negli esercizi.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="index.html">Elettrostatica</a><a href="verifica.html">Verifica</a>
+<span class="sp"></span><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+<h2>Formule da ricordare</h2>
+<div class="grid">
+<div class="f"><h4>Carica</h4>\(Q=\pm Ne\)<br>\(1\ \mu\mathrm{C}=10^{-6}\) C, \(1\ \mathrm{nC}=10^{-9}\) C<br>contatto tra sfere uguali: ognuna ha metà della carica totale</div>
+<div class="f"><h4>Legge di Coulomb</h4>\(F=k_0\,\dfrac{|Q_1|\,|Q_2|}{r^2}\), \(k_0=\dfrac{1}{4\pi\varepsilon_0}\)<br>in un isolante: \(F=\dfrac{F_{\text{vuoto}}}{\varepsilon_r}\)<br>più cariche: \(\vec F=\vec F_1+\vec F_2+\dots\)</div>
+<div class="f"><h4>Campo elettrico</h4>\(\vec E=\dfrac{\vec F}{q}\), \(\vec F=q\vec E\)<br>carica puntiforme: \(E=k_0\,\dfrac{|Q|}{r^2}\)<br>più cariche: \(\vec E=\vec E_1+\vec E_2+\dots\)</div>
+<div class="f"><h4>Campo uniforme</h4>\(a=\dfrac{|q|\,E}{m}\)<br>\(E=\dfrac{|\Delta V|}{d}\) (V/m \(=\) N/C)<br>\(v^2=v_0^2+2ad\)</div>
+<div class="f"><h4>Flusso e Gauss</h4>superficie piana: \(\Phi=ES\cos\alpha\)<br>superficie chiusa: \(\Phi_\Omega(\vec E)=\dfrac{Q_{\text{tot}}}{\varepsilon_0}\) (solo cariche interne)</div>
+<div class="f"><h4>Sfera carica</h4>fuori: \(E=k_0\,\dfrac{Q}{r^2}\), \(V=k_0\,\dfrac{Q}{r}\)<br>carica sulla superficie, dentro: \(E=0\)</div>
+<div class="f"><h4>Energia potenziale</h4>\(W_{A\to B}=U_A-U_B\)<br>due cariche: \(U=k_0\,\dfrac{qQ}{r}\) (con i segni)<br>più cariche: somma su tutte le coppie<br>campo uniforme: \(U=qEx\)</div>
+<div class="f"><h4>Potenziale</h4>\(V=\dfrac{U}{q}\), \(\Delta U=q\,\Delta V\), \(W_{A\to B}=-q\,(V_B-V_A)\)<br>carica puntiforme: \(V=k_0\,\dfrac{Q}{r}\) (con il segno)<br>più cariche: \(V=V_1+V_2+\dots\)</div>
+<div class="f"><h4>Energia e conservazione</h4>\(K_A+U_A=K_B+U_B\)<br>\(1\ \mathrm{eV}=1{,}602\cdot10^{-19}\) J<br>carica accelerata da ferma: \(K=|q\,\Delta V|\)</div>
+<div class="f"><h4>Circuitazione</h4>\(\Gamma_{\mathcal L}(\vec E)=\sum\vec E_i\cdot\Delta\vec l_i=0\)<br>il campo elettrostatico è conservativo</div>
+<div class="f"><h4>Conduttori in equilibrio</h4>dentro \(E=0\), carica sulla superficie, \(V\) costante<br>\(\sigma=\dfrac{\Delta Q}{\Delta S}\); sfera: \(\sigma=\dfrac{Q}{4\pi R^2}\)<br>teorema di Coulomb: \(E=\dfrac{|\sigma|}{\varepsilon_0}\)</div>
+<div class="f"><h4>Sfere collegate</h4>stesso potenziale: \(\dfrac{Q_1}{R_1}=\dfrac{Q_2}{R_2}\)<br>\(\dfrac{\sigma_2}{\sigma_1}=\dfrac{R_1}{R_2}\): la sfera piccola ha densità maggiore</div>
+</div>
+
+<h2>Dati utili</h2>
+<div class="tw"><table class="mini">
+<tr><th>Grandezza</th><th>Valore</th></tr>
+<tr><td>costante di Coulomb nel vuoto</td><td>\(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\)</td></tr>
+<tr><td>costante dielettrica del vuoto</td><td>\(\varepsilon_0=8{,}854\cdot10^{-12}\ \mathrm{C^2/(N\,m^2)}\)</td></tr>
+<tr><td>carica elementare</td><td>\(e=1{,}602\cdot10^{-19}\) C</td></tr>
+<tr><td>massa dell’elettrone e del protone</td><td>\(m_e=9{,}11\cdot10^{-31}\) kg; \(m_p=1{,}673\cdot10^{-27}\) kg</td></tr>
+<tr><td>costante dielettrica relativa</td><td>aria circa 1; acqua distillata circa 80</td></tr>
+<tr><td>campo oltre cui l’aria diventa conduttrice</td><td>circa \(3{,}0\cdot10^{6}\) N/C</td></tr>
+</table></div>
+
+<h2>Errori tipici</h2>
+<div class="box attenzione"><div class="bt">Attenzione</div><div class="bb">
+<ul>
+<li>Lasciare le cariche in \(\mu\)C o nC e le distanze in centimetri.</li>
+<li>Mettere il segno delle cariche nella forza e nel campo, dove servono i valori assoluti; dimenticarlo nell’energia potenziale e nel potenziale.</li>
+<li>Confondere \(\dfrac{1}{r^2}\), per forza e campo, con \(\dfrac{1}{r}\), per energia potenziale e potenziale.</li>
+<li>Sommare come numeri forze o campi con direzioni diverse.</li>
+<li>Contare nel teorema di Gauss le cariche esterne alla superficie.</li>
+<li>Pensare che il campo punti verso i potenziali più alti: punta verso quelli più bassi.</li>
+<li>Confondere campo nullo con potenziale nullo.</li>
+<li>Dimenticare che dentro un conduttore in equilibrio il campo è zero ma il potenziale è quello della superficie.</li>
+</ul>
+</div></div>
+<div class="pager"><a href="verifica.html">Indietro: Verifica</a><a href="index.html">Indice dell’elettrostatica</a></div>
+</main>
+<footer>Fisica per le superiori, unità sull’elettrostatica</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

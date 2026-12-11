@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verifica finale sull’elettrostatica</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Elettrostatica</a> / Verifica</div>
+<h1>Verifica finale sull’elettrostatica</h1>
+<p class="sub">Quattordici domande di teoria e diciotto problemi su tutta l’unità, con tre compiti di prova.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#compiti">Compiti di prova</a><a href="#teoria">Domande</a><a href="#coulomb">Coulomb</a><a href="#campo">Campo</a><a href="#gauss">Gauss</a><a href="#energia">Energia</a><a href="#potenziale">Potenziale</a><a href="#conduttori">Conduttori</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<div class="box attenzione"><div class="bt">Come usarla</div><div class="bb">
+<p>Prova a rispondere senza guardare la teoria, poi apri il risultato. Se il tuo è diverso, rifai il calcolo prima di aprire la soluzione svolta. Nelle domande di teoria il link “Ripassa” porta alla parte della lezione da rileggere.</p>
+<p>Dati: \(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\), \(\varepsilon_0=8{,}854\cdot10^{-12}\ \mathrm{C^2/(N\,m^2)}\), \(e=1{,}602\cdot10^{-19}\) C, \(m_e=9{,}11\cdot10^{-31}\) kg, \(m_p=1{,}673\cdot10^{-27}\) kg. L’aria diventa conduttrice sopra circa \(3{,}0\cdot10^{6}\) N/C. Le formule sono nel <a href="formulario.html">formulario</a>.</p>
+</div></div>
+
+<h2 id="compiti">Compiti di prova</h2>
+<p>Per allenarti nelle condizioni di un compito in classe, fai di seguito gli esercizi di uno dei compiti, senza formulario e con il tempo misurato; puoi usare solo la calcolatrice. Correggi solo alla fine.</p>
+<div class="cards">
+<div class="card"><span class="k">1 ora</span><h3>Compito breve</h3><p>Lezioni 1-3. Domande <a href="#a1">A1</a> e <a href="#a3">A3</a>; problemi <a href="#b1">B1</a>, <a href="#b5">B5</a> e <a href="#b8">B8</a>.</p></div>
+<div class="card"><span class="k">2 ore</span><h3>Compito completo</h3><p>Lezioni 1-3. Domande <a href="#a1">A1</a>, <a href="#a3">A3</a>, <a href="#a5">A5</a> e <a href="#a7">A7</a>; problemi <a href="#b1">B1</a>, <a href="#b3">B3</a>, <a href="#b6">B6</a>, <a href="#b7">B7</a> e <a href="#b9">B9</a>.</p></div>
+<div class="card"><span class="k">2 ore</span><h3>Compito sulla seconda parte</h3><p>Lezioni 4-6. Domande <a href="#a9">A9</a>, <a href="#a11">A11</a> e <a href="#a12">A12</a>; problemi <a href="#b10">B10</a>, <a href="#b13">B13</a>, <a href="#b14">B14</a>, <a href="#b16">B16</a> e <a href="#b17">B17</a>.</p></div>
+</div>
+<p>In un compito conta anche come scrivi: parti dalla formula generale, ricava l’incognita in simboli e sostituisci i numeri solo alla fine, con le unità di misura.</p>
+<div class="box attenzione"><div class="bt">Errori frequenti nei compiti</div><div class="bb">
+<ul>
+<li>Dimenticare i prefissi: \(\mu\)C vale \(10^{-6}\) C, nC vale \(10^{-9}\) C, e le distanze vanno in metri.</li>
+<li>Non elevare al quadrato la distanza nella legge di Coulomb e nel campo, o elevarla al quadrato nell’energia potenziale e nel potenziale.</li>
+<li>Usare i segni delle cariche nella forza e nel campo, che si calcolano con i valori assoluti, e dimenticarli nell’energia potenziale e nel potenziale, dove servono.</li>
+<li>Sommare come numeri forze o campi che hanno direzioni diverse.</li>
+<li>Contare nel teorema di Gauss anche le cariche esterne alla superficie.</li>
+<li>Pensare che campo nullo voglia dire potenziale nullo, o il contrario.</li>
+<li>Dimenticare che dentro un conduttore in equilibrio il campo è zero e il potenziale è costante.</li>
+</ul>
+</div></div>
+
+<h2 id="teoria">Parte A: domande di teoria</h2>
+
+<div class="ex" id="a1"><div class="head"><span class="n">A1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Che cosa vuol dire che la carica elettrica è quantizzata? E che si conserva?</p>
+<details class="ris"><summary>Risultato</summary>Quantizzata: è sempre un multiplo intero di \(e\). Si conserva: in un sistema isolato la carica totale non cambia.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>La carica di un corpo viene da elettroni in più o in meno, quindi vale \(\pm Ne\) con \(N\) intero: non esiste una carica di mezzo elettrone. La carica non si crea e non si distrugge: quando strofini due corpi, uno guadagna gli elettroni che l’altro perde, e le due cariche sono uguali e opposte. <a href="1-carica-coulomb.html#carica">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a2"><div class="head"><span class="n">A2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Che differenza c’è tra un conduttore e un isolante? Descrivi l’elettrizzazione per induzione.</p>
+<details class="ris"><summary>Risultato</summary>Nei conduttori ci sono elettroni liberi di muoversi, negli isolanti no. Per induzione un corpo carico vicino a un conduttore ne separa le cariche senza toccarlo.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>In un metallo alcuni elettroni si spostano in tutto il corpo; nel vetro o nella plastica restano legati agli atomi. Avvicinando una bacchetta negativa a una sfera metallica isolata, gli elettroni liberi della sfera si allontanano dalla bacchetta: il lato vicino diventa positivo, quello lontano negativo, e la sfera resta neutra. Collegandola a terra e poi staccandola, resta carica. <a href="1-carica-coulomb.html#conduttori">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a3"><div class="head"><span class="n">A3</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Enuncia la legge di Coulomb. Come cambia la forza se raddoppi una carica e triplichi la distanza?</p>
+<details class="ris"><summary>Risultato</summary>\(F=k_0\,\dfrac{|Q_1|\,|Q_2|}{r^2}\); la forza diventa \(\dfrac{2}{9}\) di quella iniziale.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>La forza tra due cariche puntiformi è diretta lungo la retta che le unisce, repulsiva per cariche dello stesso segno e attrattiva per cariche opposte, proporzionale al prodotto delle cariche e inversamente proporzionale al quadrato della distanza. Raddoppiando una carica la forza raddoppia; triplicando la distanza diventa un nono. In tutto: \(\dfrac{2}{9}\). <a href="1-carica-coulomb.html#coulomb">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a4"><div class="head"><span class="n">A4</span><span class="lvl" data-l="livello 2"></span></div>
+<p>La forza elettrica tra due protoni è circa \(10^{36}\) volte più grande di quella gravitazionale. Perché allora il moto dei pianeti è governato dalla gravità?</p>
+<details class="ris"><summary>Risultato</summary>Perché i corpi grandi sono quasi esattamente neutri, mentre le masse sono sempre positive e si sommano.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Un pianeta contiene quasi esattamente tante cariche positive quante negative: le forze elettriche si annullano. La gravità invece è sempre attrattiva e cresce con la massa totale, quindi su scala astronomica vince. <a href="1-carica-coulomb.html#gravita">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a5"><div class="head"><span class="n">A5</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Come si definisce il campo elettrico? Perché non dipende dalla carica di prova?</p>
+<details class="ris"><summary>Risultato</summary>\(\vec E=\dfrac{\vec F}{q}\); raddoppiando \(q\) raddoppia anche \(\vec F\), e il rapporto non cambia.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Il campo in un punto è la forza su una piccola carica di prova positiva messa in quel punto, divisa per la carica. La forza è proporzionale a \(q\), quindi il rapporto dipende solo dalle cariche sorgenti e dal punto. <a href="2-campo-elettrico.html#campo">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a6"><div class="head"><span class="n">A6</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Elenca le proprietà delle linee di campo.</p>
+<details class="ris"><summary>Risultato</summary>Tangenti al campo, escono dalle cariche positive ed entrano nelle negative, più fitte dove il campo è più intenso, non si incrociano.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>In ogni punto il campo è tangente alla linea e ha il verso della freccia. Le linee partono dalle cariche positive e finiscono su quelle negative. La loro densità indica l’intensità del campo. Non si incrociano, perché in ogni punto il campo ha una sola direzione. <a href="2-campo-elettrico.html#linee">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a7"><div class="head"><span class="n">A7</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Enuncia il teorema di Gauss. Le cariche fuori dalla superficie contano?</p>
+<details class="ris"><summary>Risultato</summary>\(\Phi_\Omega(\vec E)=\dfrac{Q_{\text{tot}}}{\varepsilon_0}\); le cariche esterne non contano per il flusso.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Il flusso del campo attraverso una superficie chiusa è la carica totale interna divisa per \(\varepsilon_0\), qualunque sia la forma della superficie. Le linee prodotte da una carica esterna entrano e poi escono, e il loro contributo al flusso è nullo; contribuiscono però al campo sulla superficie. <a href="3-gauss.html#gauss">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a8"><div class="head"><span class="n">A8</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una sfera ha una carica distribuita in modo uniforme sulla superficie. Quanto vale il campo dentro? E fuori?</p>
+<details class="ris"><summary>Risultato</summary>Dentro zero; fuori \(k_0\,\dfrac{Q}{r^2}\), come una carica puntiforme nel centro.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Una sfera di Gauss interna non contiene carica: il flusso è nullo e, per la simmetria, il campo è nullo in ogni punto. Una sfera di Gauss esterna contiene \(Q\): \(E\cdot4\pi r^2=\dfrac{Q}{\varepsilon_0}\). <a href="3-gauss.html#sfera">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a9"><div class="head"><span class="n">A9</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Che legame c’è tra il lavoro della forza elettrica e l’energia potenziale? Che segno ha l’energia potenziale di due cariche opposte?</p>
+<details class="ris"><summary>Risultato</summary>\(W_{A\to B}=U_A-U_B\); negativo.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>La forza elettrica è conservativa: il lavoro dipende solo da partenza e arrivo ed è uguale alla diminuzione di energia potenziale. Con \(U=0\) a distanza infinita, \(U=k_0\,\dfrac{qQ}{r}\) è negativa per cariche opposte: per separarle bisogna fornire energia. <a href="4-energia-potenziale.html#coppia">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a10"><div class="head"><span class="n">A10</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Che differenza c’è tra energia potenziale e potenziale? Che cos’è un elettronvolt?</p>
+<details class="ris"><summary>Risultato</summary>\(V=\dfrac{U}{q}\) non dipende dalla carica di prova; 1 eV \(=1{,}602\cdot10^{-19}\) J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>L’energia potenziale riguarda una carica precisa e si misura in joule; il potenziale è l’energia potenziale per unità di carica, dipende solo dalle cariche sorgenti e si misura in volt. Un elettronvolt è l’energia che un elettrone acquista attraversando una differenza di potenziale di 1 V. <a href="5-potenziale.html#ddp">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a11"><div class="head"><span class="n">A11</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Perché le linee di campo sono perpendicolari alle superfici equipotenziali?</p>
+<details class="ris"><summary>Risultato</summary>Perché lungo una superficie equipotenziale il campo non compie lavoro.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Spostando una carica su una superficie equipotenziale \(\Delta V=0\), quindi il lavoro è nullo. Se il campo avesse una componente lungo la superficie, su uno spostamento in quella direzione compirebbe lavoro. Quindi il campo, e con lui le linee, è perpendicolare alla superficie. <a href="5-potenziale.html#equipotenziali">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a12"><div class="head"><span class="n">A12</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Elenca le proprietà di un conduttore in equilibrio elettrostatico e spiega perché il campo all’interno è nullo.</p>
+<details class="ris"><summary>Risultato</summary>Campo interno nullo, carica sulla superficie, campo perpendicolare alla superficie, stesso potenziale in ogni punto.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>In equilibrio gli elettroni liberi sono fermi. Se ci fosse un campo all’interno, subirebbero una forza e si muoverebbero; quindi il campo è nullo. Dal teorema di Gauss segue che la carica è sulla superficie; il campo è perpendicolare alla superficie, altrimenti le cariche scorrerebbero lungo di essa; e il conduttore è equipotenziale. <a href="6-conduttori.html#proprieta">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a13"><div class="head"><span class="n">A13</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Che cos’è il potere delle punte? Come funziona un parafulmine?</p>
+<details class="ris"><summary>Risultato</summary>Sulle punte la densità di carica e il campo sono più grandi; il parafulmine è una punta collegata a terra.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Su un conduttore la carica è più fitta dove la superficie è più curva. Per il teorema di Coulomb il campo appena fuori è proporzionale alla densità, quindi sulle punte è più intenso e può rendere conduttrice l’aria. Il parafulmine è una punta metallica sul tetto, collegata a terra: attira il fulmine e porta la carica nel terreno. <a href="6-conduttori.html#densita">Ripassa</a>.</p>
+</details></div>
+
+<div class="ex" id="a14"><div class="head"><span class="n">A14</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Che cos’è una gabbia di Faraday? Fai un esempio.</p>
+<details class="ris"><summary>Risultato</summary>Un involucro conduttore che annulla al suo interno i campi elettrici esterni; per esempio l’abitacolo di un’automobile.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>In una cavità vuota dentro un conduttore il campo è nullo: le cariche indotte sulla superficie esterna producono un campo che annulla quello esterno. Funziona anche con una rete metallica. Durante un temporale un’automobile o un aereo proteggono chi sta dentro. <a href="6-conduttori.html#faraday">Ripassa</a>.</p>
+</details></div>
+
+<h2 id="coulomb">Parte B: problemi</h2>
+<h3>Legge di Coulomb</h3>
+
+<div class="ex" id="b1"><div class="head"><span class="n">B1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica di \(+3{,}0\ \mu\)C e una di \(-3{,}0\ \mu\)C sono a 25 cm di distanza.</p>
+<ul class="req"><li>Quanto vale la forza tra le due cariche? È attrattiva o repulsiva?</li></ul>
+<details class="ris"><summary>Risultato</summary>1,3 N, attrattiva.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(F=8{,}988\cdot10^{9}\cdot\dfrac{(3{,}0\cdot10^{-6})^2}{(0{,}25)^2}=1{,}3\) N. Le cariche hanno segno opposto: si attraggono.</p>
+</details></div>
+
+<div class="ex" id="b2"><div class="head"><span class="n">B2</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due palline uguali hanno ciascuna una carica di \(-8{,}0\) nC e sono a 4,0 cm di distanza.</p>
+<ul class="req"><li>Quanti elettroni in più ha ogni pallina?</li><li>Con che forza si respingono?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(5{,}0\cdot10^{10}\) elettroni; \(3{,}6\cdot10^{-4}\) N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(N=\dfrac{8{,}0\cdot10^{-9}}{1{,}602\cdot10^{-19}}=5{,}0\cdot10^{10}\).</li>
+<li>\(F=8{,}988\cdot10^{9}\cdot\dfrac{(8{,}0\cdot10^{-9})^2}{(0{,}040)^2}=3{,}6\cdot10^{-4}\) N.</li></ol>
+</details></div>
+
+<div class="ex" id="b3"><div class="head"><span class="n">B3</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Su una retta ci sono due cariche di \(+5{,}0\) nC, nei punti \(x=0\) e \(x=20\) cm. Nel punto \(x=30\) cm metti una carica di \(-2{,}0\) nC.</p>
+<ul class="req"><li>Quanto vale la forza totale sulla carica negativa? Che verso ha?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(1{,}0\cdot10^{-5}\) N, verso \(x\) decrescenti.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Tutte e due le cariche positive attirano la carica negativa verso sinistra: le forze hanno lo stesso verso.</li>
+<li>Dalla carica in \(x=0\), a 0,30 m: \(F_1=8{,}988\cdot10^{9}\cdot\dfrac{(5{,}0\cdot10^{-9})(2{,}0\cdot10^{-9})}{(0{,}30)^2}=1{,}0\cdot10^{-6}\) N.</li>
+<li>Dalla carica in \(x=20\) cm, a 0,10 m: \(F_2=9{,}0\cdot10^{-6}\) N.</li>
+<li>\(F=F_1+F_2=1{,}0\cdot10^{-5}\) N, verso \(x\) decrescenti.</li></ol>
+</details></div>
+
+<div class="ex" id="b4"><div class="head"><span class="n">B4</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Una carica di \(+9{,}0\) nC è in \(x=0\) e una di \(+4{,}0\) nC in \(x=50\) cm.</p>
+<ul class="req"><li>In quale punto del segmento una terza carica resterebbe in equilibrio?</li></ul>
+<details class="ris"><summary>Risultato</summary>In \(x=30\) cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Le due forze devono avere lo stesso modulo: \(\dfrac{9{,}0}{x^2}=\dfrac{4{,}0}{(0{,}50-x)^2}\).</li>
+<li>Radice quadrata: \(\dfrac{3}{x}=\dfrac{2}{0{,}50-x}\Rightarrow3\,(0{,}50-x)=2x\Rightarrow x=0{,}30\) m.</li></ol>
+</details></div>
+
+<h3 id="campo">Campo elettrico</h3>
+
+<div class="ex" id="b5"><div class="head"><span class="n">B5</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica puntiforme vale \(+12\) nC.</p>
+<ul class="req"><li>Quanto vale il campo a 40 cm dalla carica? Che verso ha?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(6{,}7\cdot10^{2}\) N/C, uscente.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(E=8{,}988\cdot10^{9}\cdot\dfrac{12\cdot10^{-9}}{(0{,}40)^2}=6{,}7\cdot10^{2}\) N/C, uscente perché la carica è positiva.</p>
+</details></div>
+
+<div class="ex" id="b6"><div class="head"><span class="n">B6</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Un protone è in un campo di \(3{,}0\cdot10^{4}\) N/C.</p>
+<ul class="req"><li>Quanto valgono la forza e l’accelerazione del protone?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(4{,}8\cdot10^{-15}\) N; \(2{,}9\cdot10^{12}\ \mathrm{m/s^2}\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(F=eE=(1{,}602\cdot10^{-19})(3{,}0\cdot10^{4})=4{,}8\cdot10^{-15}\) N, nel verso del campo.</li>
+<li>\(a=\dfrac{F}{m_p}=\dfrac{4{,}8\cdot10^{-15}}{1{,}673\cdot10^{-27}}=2{,}9\cdot10^{12}\ \mathrm{m/s^2}\).</li></ol>
+</details></div>
+
+<div class="ex" id="b7"><div class="head"><span class="n">B7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una carica di \(+6{,}0\) nC e una di \(-6{,}0\) nC sono a 30 cm di distanza.</p>
+<ul class="req"><li>Quanto vale il campo nel punto medio? Che verso ha?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(4{,}8\cdot10^{3}\) N/C, verso la carica negativa.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Ogni carica, a 0,15 m: \(E_1=E_2=8{,}988\cdot10^{9}\cdot\dfrac{6{,}0\cdot10^{-9}}{(0{,}15)^2}=2{,}4\cdot10^{3}\) N/C.</li>
+<li>Il campo della positiva si allontana da lei, quello della negativa punta verso di lei: tutti e due verso la carica negativa. \(E=2\cdot2397=4{,}8\cdot10^{3}\) N/C.</li></ol>
+</details></div>
+
+<h3 id="gauss">Flusso e teorema di Gauss</h3>
+
+<div class="ex" id="b8"><div class="head"><span class="n">B8</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una superficie chiusa contiene una carica di \(+7{,}0\) nC e una di \(-2{,}0\) nC.</p>
+<ul class="req"><li>Quanto vale il flusso del campo attraverso la superficie?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(5{,}6\cdot10^{2}\ \mathrm{N\,m^2/C}\).</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(\Phi=\dfrac{(7{,}0-2{,}0)\cdot10^{-9}}{8{,}854\cdot10^{-12}}=5{,}6\cdot10^{2}\ \mathrm{N\,m^2/C}\).</p>
+</details></div>
+
+<div class="ex" id="b9"><div class="head"><span class="n">B9</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un guscio sferico sottile di raggio 8,0 cm ha una carica di \(+16\) nC distribuita in modo uniforme.</p>
+<ul class="req"><li>Quanto vale il campo a 4,0 cm dal centro?</li><li>E a 16 cm dal centro?</li></ul>
+<details class="ris"><summary>Risultato</summary>Zero; \(5{,}6\cdot10^{3}\) N/C.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>A 4,0 cm sei dentro il guscio: \(E=0\).</li>
+<li>Fuori: \(E=8{,}988\cdot10^{9}\cdot\dfrac{16\cdot10^{-9}}{(0{,}16)^2}=5{,}6\cdot10^{3}\) N/C, uscente.</li></ol>
+</details></div>
+
+<h3 id="energia">Energia potenziale</h3>
+
+<div class="ex" id="b10"><div class="head"><span class="n">B10</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica di \(+5{,}0\ \mu\)C e una di \(-2{,}0\ \mu\)C sono a 50 cm di distanza.</p>
+<ul class="req"><li>Quanto vale la loro energia potenziale?</li><li>Quanto lavoro devi fare per separarle del tutto?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(-0{,}18\) J; \(+0{,}18\) J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(U=8{,}988\cdot10^{9}\cdot\dfrac{(5{,}0\cdot10^{-6})(-2{,}0\cdot10^{-6})}{0{,}50}=-0{,}18\) J.</li>
+<li>Per portarle a distanza infinita, dove \(U=0\), devi fornire \(0-(-0{,}18)=0{,}18\) J.</li></ol>
+</details></div>
+
+<div class="ex" id="b11"><div class="head"><span class="n">B11</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un elettrone parte da fermo e percorre 2,0 cm in un campo uniforme di \(1{,}5\cdot10^{4}\) N/C.</p>
+<ul class="req"><li>Che energia cinetica e che velocità raggiunge?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(4{,}8\cdot10^{-17}\) J; \(1{,}0\cdot10^{7}\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(K=eEd=(1{,}602\cdot10^{-19})(1{,}5\cdot10^{4})(0{,}020)=4{,}8\cdot10^{-17}\) J.</li>
+<li>\(v=\sqrt{\dfrac{2K}{m_e}}=\sqrt{\dfrac{2\cdot4{,}8\cdot10^{-17}}{9{,}11\cdot10^{-31}}}=1{,}0\cdot10^{7}\) m/s.</li></ol>
+</details></div>
+
+<h3 id="potenziale">Potenziale elettrico</h3>
+
+<div class="ex" id="b12"><div class="head"><span class="n">B12</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica puntiforme vale \(-5{,}0\) nC.</p>
+<ul class="req"><li>Quanto vale il potenziale a 25 cm dalla carica?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(-1{,}8\cdot10^{2}\) V.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(V=8{,}988\cdot10^{9}\cdot\dfrac{-5{,}0\cdot10^{-9}}{0{,}25}=-1{,}8\cdot10^{2}\) V.</p>
+</details></div>
+
+<div class="ex" id="b13"><div class="head"><span class="n">B13</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un elettrone parte da fermo e attraversa una differenza di potenziale di 1500 V.</p>
+<ul class="req"><li>Che energia cinetica acquista, in eV e in J?</li><li>Che velocità raggiunge?</li></ul>
+<details class="ris"><summary>Risultato</summary>1500 eV \(=2{,}4\cdot10^{-16}\) J; \(2{,}3\cdot10^{7}\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(K=1500\) eV \(=1500\cdot1{,}602\cdot10^{-19}=2{,}4\cdot10^{-16}\) J.</li>
+<li>\(v=\sqrt{\dfrac{2K}{m_e}}=\sqrt{\dfrac{2\cdot2{,}403\cdot10^{-16}}{9{,}11\cdot10^{-31}}}=2{,}3\cdot10^{7}\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="b14"><div class="head"><span class="n">B14</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due lastre parallele a 4,0 mm di distanza sono collegate a una batteria da 24 V.</p>
+<ul class="req"><li>Quanto vale il campo tra le lastre?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(6{,}0\cdot10^{3}\) V/m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(E=\dfrac{\Delta V}{d}=\dfrac{24}{4{,}0\cdot10^{-3}}=6{,}0\cdot10^{3}\) V/m.</p>
+</details></div>
+
+<div class="ex" id="b15"><div class="head"><span class="n">B15</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Due vertici di un triangolo equilatero di lato 10 cm sono occupati da una carica di \(+3{,}0\) nC e da una di \(-1{,}0\) nC.</p>
+<ul class="req"><li>Quanto vale il potenziale nel terzo vertice?</li><li>Quanto lavoro serve per portare in quel vertice, da molto lontano, una carica di \(+2{,}0\) nC?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(1{,}8\cdot10^{2}\) V; \(3{,}6\cdot10^{-7}\) J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Le due cariche sono alla stessa distanza dal vertice: \(V=\dfrac{8{,}988\cdot10^{9}}{0{,}10}\cdot(3{,}0-1{,}0)\cdot10^{-9}=1{,}8\cdot10^{2}\) V.</li>
+<li>Da lontano, dove \(V=0\), al vertice: \(W=q\,\Delta V=(2{,}0\cdot10^{-9})(179{,}8)=3{,}6\cdot10^{-7}\) J.</li></ol>
+</details></div>
+
+<h3 id="conduttori">Conduttori in equilibrio</h3>
+
+<div class="ex" id="b16"><div class="head"><span class="n">B16</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una sfera conduttrice di raggio 10 cm ha una carica di \(+5{,}0\) nC.</p>
+<ul class="req"><li>Quanto valgono la densità superficiale di carica, il campo appena fuori e il potenziale della sfera?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(4{,}0\cdot10^{-8}\ \mathrm{C/m^2}\); \(4{,}5\cdot10^{3}\) N/C; \(4{,}5\cdot10^{2}\) V.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\sigma=\dfrac{5{,}0\cdot10^{-9}}{4\pi\,(0{,}10)^2}=4{,}0\cdot10^{-8}\ \mathrm{C/m^2}\).</li>
+<li>\(E=\dfrac{\sigma}{\varepsilon_0}=k_0\,\dfrac{Q}{R^2}=4{,}5\cdot10^{3}\) N/C.</li>
+<li>\(V=k_0\,\dfrac{Q}{R}=8{,}988\cdot10^{9}\cdot\dfrac{5{,}0\cdot10^{-9}}{0{,}10}=4{,}5\cdot10^{2}\) V.</li></ol>
+</details></div>
+
+<div class="ex" id="b17"><div class="head"><span class="n">B17</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Due sfere conduttrici lontane, di raggi 12 cm e 4,0 cm, sono collegate da un filo e hanno in tutto una carica di 16 nC.</p>
+<ul class="req"><li>Quanta carica ha ciascuna sfera?</li><li>Quanto vale il potenziale comune?</li><li>Su quale sfera il campo appena fuori è più intenso? Quanto vale su ciascuna?</li></ul>
+<details class="ris"><summary>Risultato</summary>12 nC e 4,0 nC; \(9{,}0\cdot10^{2}\) V; sulla piccola: \(2{,}2\cdot10^{4}\) N/C, contro \(7{,}5\cdot10^{3}\) N/C sulla grande.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Stesso potenziale: \(\dfrac{Q_1}{Q_2}=\dfrac{R_1}{R_2}=3\), con \(Q_1+Q_2=16\) nC: \(Q_1=12\) nC, \(Q_2=4{,}0\) nC.</li>
+<li>\(V=8{,}988\cdot10^{9}\cdot\dfrac{12\cdot10^{-9}}{0{,}12}=9{,}0\cdot10^{2}\) V.</li>
+<li>\(E_1=k_0\,\dfrac{Q_1}{R_1^2}=7{,}5\cdot10^{3}\) N/C; \(E_2=k_0\,\dfrac{Q_2}{R_2^2}=2{,}2\cdot10^{4}\) N/C. Sulla sfera piccola il campo è tre volte più intenso.</li></ol>
+</details></div>
+
+<div class="ex" id="b18"><div class="head"><span class="n">B18</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Una pallina metallica di raggio 2,0 cm è nell’aria.</p>
+<ul class="req"><li>Quanta carica può avere al massimo senza che l’aria attorno diventi conduttrice?</li><li>A che potenziale si trova allora?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(1{,}3\cdot10^{-7}\) C; \(6{,}0\cdot10^{4}\) V.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(Q=\dfrac{E\,R^2}{k_0}=\dfrac{(3{,}0\cdot10^{6})(0{,}020)^2}{8{,}988\cdot10^{9}}=1{,}3\cdot10^{-7}\) C.</li>
+<li>\(V=E\,R=(3{,}0\cdot10^{6})(0{,}020)=6{,}0\cdot10^{4}\) V.</li></ol>
+</details></div>
+
+<div class="pager"><a href="6-conduttori.html">Indietro: lezione 6, conduttori in equilibrio</a><a href="formulario.html">Avanti: formulario</a></div>
+</main>
+<footer>Fisica per le superiori, unità sull’elettrostatica</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>

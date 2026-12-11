@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Il potenziale elettrico</title>
+<link rel="stylesheet" href="../assets/style.css">
+<script>window.MathJax={tex:{inlineMath:[['\\(','\\)']],displayMath:[['\\[','\\]']]},svg:{fontCache:'global'}};</script>
+<script defer src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js"></script>
+</head>
+<body>
+<header class="top">
+<div class="crumbs"><a href="../index.html">Fisica</a> / <a href="index.html">Elettrostatica</a> / Lezione 5</div>
+<h1>Lezione 5: il potenziale elettrico</h1>
+<p class="sub">Dall’energia potenziale al potenziale, il volt e l’elettronvolt, le superfici equipotenziali e la circuitazione del campo elettrico.</p>
+</header>
+<nav class="bar"><div class="in">
+<a href="#ddp">Differenza di potenziale</a><a href="#volt">Volt ed elettronvolt</a><a href="#puntiforme">Carica puntiforme</a><a href="#equipotenziali">Equipotenziali</a><a href="#campo">Campo e potenziale</a><a href="#circuitazione">Circuitazione</a><a href="#esercizi">Esercizi</a>
+<span class="sp"></span><button id="tog">Apri tutte le soluzioni</button><button id="theme" title="Passa dal tema chiaro a quello scuro">Tema</button>
+</div></nav>
+<main>
+
+<p class="libro">Sul libro di testo (Amaldi, Zanichelli): capitolo 24, paragrafi 2 e 3.</p>
+
+<div class="obiettivi"><b>Alla fine di questa lezione sai:</b>
+<ul><li>definire potenziale e differenza di potenziale e usare \(\Delta U=q\,\Delta V\);</li>
+<li>passare da joule a elettronvolt e viceversa;</li>
+<li>calcolare il potenziale di una o più cariche puntiformi;</li>
+<li>riconoscere le superfici equipotenziali e ricavare il campo uniforme dalla differenza di potenziale;</li>
+<li>spiegare che cosa significa che la circuitazione del campo elettrostatico è nulla.</li></ul></div>
+
+<h2 id="ddp"><span class="num">1</span>Dall’energia potenziale al potenziale</h2>
+<p>L’energia potenziale di una carica \(q\) in un punto dipende sia dalle cariche sorgenti sia da \(q\): se raddoppi \(q\), raddoppia anche \(U\). Come hai fatto per passare dalla forza al campo, puoi dividere per \(q\) e ottenere una grandezza che dipende solo dalle cariche sorgenti e dal punto.</p>
+<div class="box formula"><div class="bt">Potenziale e differenza di potenziale</div><div class="bb">
+<p>Il <b>potenziale elettrico</b> in un punto A è l’energia potenziale di una carica di prova divisa per la carica:</p>
+\[ V_A=\frac{U_A}{q} \]
+<p>La <b>differenza di potenziale</b> tra B e A, detta anche <b>tensione</b>, è</p>
+\[ \Delta V=V_B-V_A=\frac{\Delta U}{q}=-\frac{W_{A\to B}}{q} \]
+<p>Si misura in <b>volt</b>: \(1\ \mathrm{V}=1\ \dfrac{\mathrm{J}}{\mathrm{C}}\). Il potenziale è uno scalare: ha un valore, con il segno, ma non una direzione.</p>
+</div></div>
+<p>Al contrario, conoscendo la differenza di potenziale trovi la variazione di energia potenziale di qualsiasi carica:</p>
+\[ \Delta U=q\,\Delta V \]
+<ul><li>Una carica <b>positiva</b> lasciata libera si muove verso potenziali <b>più bassi</b>.</li>
+<li>Una carica <b>negativa</b> si muove verso potenziali <b>più alti</b>.</li></ul>
+<p>In tutti e due i casi l’energia potenziale diminuisce e l’energia cinetica aumenta.</p>
+<div class="box esempio"><div class="bt">Esempio svolto: una pila da 9 V</div><div class="bb">
+<p>Tra i due poli di una pila c’è una differenza di potenziale di 9,0 V. Quanta energia cede la pila quando fa passare 2,0 C di carica attraverso una lampadina?</p>
+\[ |\Delta U|=q\,|\Delta V|=(2{,}0\ \mathrm{C})(9{,}0\ \mathrm{V})=18\ \mathrm{J} \]
+</div></div>
+
+<h2 id="volt"><span class="num">2</span>Il volt e l’elettronvolt</h2>
+<p>Nella fisica degli atomi le energie in joule sono numeri piccolissimi. Si usa allora un’unità più comoda, l’<b>elettronvolt</b> (eV): l’energia che un elettrone acquista, o perde, attraversando una differenza di potenziale di 1 V.</p>
+<div class="box formula"><div class="bt">Elettronvolt</div><div class="bb">
+\[ 1\ \mathrm{eV}=(1{,}602\cdot10^{-19}\ \mathrm{C})(1\ \mathrm{V})=1{,}602\cdot10^{-19}\ \mathrm{J} \]
+<p>Si usano anche il keV (\(10^{3}\) eV) e il MeV (\(10^{6}\) eV).</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: un elettrone accelerato</div><div class="bb">
+<p>Un elettrone parte da fermo e attraversa una differenza di potenziale di 200 V. Che energia cinetica acquista? Con che velocità arriva?</p>
+<ol><li>\(K=e\,\Delta V=200\) eV \(=200\cdot1{,}602\cdot10^{-19}=3{,}2\cdot10^{-17}\) J.</li>
+<li>\(v=\sqrt{\dfrac{2K}{m_e}}=\sqrt{\dfrac{2\cdot3{,}2\cdot10^{-17}}{9{,}11\cdot10^{-31}}}=8{,}4\cdot10^{6}\) m/s.</li></ol>
+</div></div>
+
+<h2 id="puntiforme"><span class="num">3</span>Il potenziale di una carica puntiforme</h2>
+<p>Dividendo per \(q\) l’energia potenziale \(U=k_0\,\dfrac{qQ}{r}\) ottieni il potenziale generato da una carica puntiforme \(Q\). Anche qui il potenziale vale zero a distanza infinita.</p>
+<div class="box formula"><div class="bt">Potenziale di una carica puntiforme</div><div class="bb">
+\[ V=k_0\,\frac{Q}{r}=\frac{1}{4\pi\varepsilon_0}\,\frac{Q}{r} \]
+<p>\(Q\) va inserita con il segno: il potenziale è positivo attorno a una carica positiva, negativo attorno a una carica negativa.</p>
+<p>Con più cariche, il potenziale totale è la <b>somma algebrica</b> dei potenziali: \(V=V_1+V_2+\dots\). Sommare numeri con il segno è molto più semplice che sommare vettori.</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: potenziale e campo nel punto medio</div><div class="bb">
+<p>Una carica di \(+8{,}0\) nC è a 20 cm dal punto P. Quanto vale il potenziale in P? Se a 20 cm da P, dalla parte opposta, metti una carica di \(-8{,}0\) nC, quanto valgono il potenziale e il campo in P?</p>
+<ol><li>Una carica: \(V=8{,}988\cdot10^{9}\cdot\dfrac{8{,}0\cdot10^{-9}}{0{,}20}=3{,}6\cdot10^{2}\) V.</li>
+<li>Due cariche opposte alla stessa distanza: \(V=+3{,}6\cdot10^{2}-3{,}6\cdot10^{2}=0\).</li>
+<li>Il campo invece non si annulla: i due campi puntano tutti e due verso la carica negativa e si sommano, \(E=2\cdot8{,}988\cdot10^{9}\cdot\dfrac{8{,}0\cdot10^{-9}}{(0{,}20)^2}=3{,}6\cdot10^{3}\) N/C.</li></ol>
+<p>Potenziale nullo non vuol dire campo nullo, e viceversa.</p>
+</div></div>
+
+<h2 id="equipotenziali"><span class="num">4</span>Le superfici equipotenziali</h2>
+<p>Una <b>superficie equipotenziale</b> è formata da tutti i punti che hanno lo stesso potenziale. Attorno a una carica puntiforme il potenziale dipende solo dalla distanza, quindi le superfici equipotenziali sono sfere con il centro sulla carica. In un campo uniforme sono piani paralleli alle lastre.</p>
+<div class="fig w-md"><img src="../assets/fig/f45.svg" alt="A sinistra una carica positiva con linee di campo radiali e cerchi tratteggiati concentrici; a destra linee di campo orizzontali parallele e linee tratteggiate verticali equidistanti"><div class="cap">Le superfici equipotenziali, tratteggiate, sono sempre perpendicolari alle linee di campo.</div></div>
+<div class="box formula"><div class="bt">Proprietà delle superfici equipotenziali</div><div class="bb">
+<ul><li>Spostare una carica lungo una superficie equipotenziale non richiede lavoro: \(\Delta V=0\), quindi \(W=0\).</li>
+<li>Le linee di campo sono <b>perpendicolari</b> alle superfici equipotenziali.</li>
+<li>Il campo punta verso i potenziali <b>decrescenti</b>.</li></ul>
+</div></div>
+<div class="box semplice"><div class="bt">In parole semplici</div><div class="bb">
+<p>Le superfici equipotenziali sono come le curve di livello di una carta dei sentieri di montagna. Camminare lungo una curva di livello non ti fa salire né scendere. L’acqua che scorre sul pendio segue la strada più ripida, perpendicolare alle curve di livello, come le linee di campo.</p>
+</div></div>
+
+<h2 id="campo"><span class="num">5</span>Il campo dal potenziale</h2>
+<p>In un campo uniforme, spostando una carica \(q\) di un tratto \(d\) lungo le linee di campo, la forza compie il lavoro \(W=qEd\). Quindi la differenza di potenziale tra i due punti è \(\Delta V=-\dfrac{W}{q}=-Ed\). In modulo:</p>
+<div class="box formula"><div class="bt">Campo uniforme e differenza di potenziale</div><div class="bb">
+\[ E=\frac{|\Delta V|}{d} \]
+<p>Il campo elettrico si può misurare anche in volt al metro: \(1\ \dfrac{\mathrm{V}}{\mathrm{m}}=1\ \dfrac{\mathrm{N}}{\mathrm{C}}\).</p>
+</div></div>
+<div class="box esempio"><div class="bt">Esempio svolto: due lastre collegate a una batteria</div><div class="bb">
+<p>Due lastre parallele, a 1,5 cm di distanza, sono collegate ai poli di una batteria da 12 V. Quanto vale il campo tra le lastre?</p>
+\[ E=\frac{12\ \mathrm{V}}{0{,}015\ \mathrm{m}}=8{,}0\cdot10^{2}\ \mathrm{V/m} \]
+</div></div>
+
+<h2 id="circuitazione"><span class="num">6</span>La circuitazione del campo elettrico</h2>
+<p>Prendi una linea chiusa \(\mathcal L\) e scegli un verso per percorrerla. Dividila in tanti piccoli tratti \(\Delta\vec l_i\), così piccoli che su ognuno il campo \(\vec E_i\) si possa considerare costante. La <b>circuitazione</b> del campo lungo \(\mathcal L\) è la somma dei prodotti scalari:</p>
+\[ \Gamma_{\mathcal L}(\vec E)=\sum_i \vec E_i\cdot\Delta\vec l_i \]
+<p>Ogni termine \(\vec E_i\cdot\Delta\vec l_i\) è il lavoro della forza elettrica sul tratto, diviso per la carica, cioè l’opposto della differenza di potenziale sul tratto. Sommando su tutta la linea chiusa si torna al punto di partenza, dove il potenziale è lo stesso.</p>
+<div class="box formula"><div class="bt">Circuitazione del campo elettrostatico</div><div class="bb">
+\[ \Gamma_{\mathcal L}(\vec E)=0 \]
+<p>La circuitazione del campo elettrostatico è nulla lungo qualsiasi linea chiusa. È un altro modo di dire che la forza elettrica è conservativa: il lavoro su un percorso chiuso è zero.</p>
+</div></div>
+<div class="box approf"><div class="bt">Approfondimento: i vortici</div><div class="bb">
+<p>Il nome circuitazione viene dallo studio dei fluidi. Nell’acqua di un fiume con un mulinello, se sommi la velocità dell’acqua lungo un giro attorno al mulinello ottieni un numero diverso da zero: l’acqua gira. Dire che la circuitazione del campo elettrostatico è sempre zero significa che le linee di questo campo non si chiudono mai su se stesse: partono dalle cariche positive e finiscono su quelle negative. Più avanti incontrerai campi, legati al magnetismo, che invece si chiudono su se stessi.</p>
+</div></div>
+
+<h2 id="esercizi"><span class="num">7</span>Esercizi</h2>
+<p class="note">Il livello indica la difficoltà. Per ogni esercizio puoi vedere prima solo il risultato, per controllare il tuo, e poi la soluzione svolta. Dati: \(k_0=8{,}988\cdot10^{9}\ \mathrm{N\,m^2/C^2}\), \(e=1{,}602\cdot10^{-19}\) C, \(m_e=9{,}11\cdot10^{-31}\) kg, \(m_p=1{,}673\cdot10^{-27}\) kg.</p>
+
+<div class="ex" id="e5-1"><div class="head"><span class="n">1</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Il punto A è a potenziale 20 V, il punto B a 150 V. Sposti una carica di \(+3{,}0\ \mu\)C da A a B.</p>
+<ul class="req"><li>Quanto lavoro devi fare tu?</li><li>Quanto lavoro compie la forza elettrica?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(3{,}9\cdot10^{-4}\) J; \(-3{,}9\cdot10^{-4}\) J.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(\Delta U=q\,\Delta V=(3{,}0\cdot10^{-6})(150-20)=3{,}9\cdot10^{-4}\) J: la carica positiva va verso un potenziale più alto, la sua energia aumenta.</li>
+<li>Il lavoro che fai tu è \(+3{,}9\cdot10^{-4}\) J; quello della forza elettrica è \(W=-\Delta U=-3{,}9\cdot10^{-4}\) J.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-2"><div class="head"><span class="n">2</span><span class="lvl" data-l="livello 1"></span></div>
+<ul class="req"><li>Quanti joule sono 5,0 keV?</li><li>Quanti elettronvolt sono \(3{,}2\cdot10^{-19}\) J?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(8{,}0\cdot10^{-16}\) J; 2,0 eV.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(5{,}0\cdot10^{3}\cdot1{,}602\cdot10^{-19}=8{,}0\cdot10^{-16}\) J.</li>
+<li>\(\dfrac{3{,}2\cdot10^{-19}}{1{,}602\cdot10^{-19}}=2{,}0\) eV.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-3"><div class="head"><span class="n">3</span><span class="tag prova">Ora prova tu</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Una carica puntiforme vale \(-6{,}0\) nC.</p>
+<ul class="req"><li>Quanto vale il potenziale a 30 cm dalla carica?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(-1{,}8\cdot10^{2}\) V.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>\(V=8{,}988\cdot10^{9}\cdot\dfrac{-6{,}0\cdot10^{-9}}{0{,}30}=-1{,}8\cdot10^{2}\) V.</p>
+</details></div>
+
+<div class="ex" id="e5-4"><div class="head"><span class="n">4</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Una carica di \(+4{,}0\) nC è nel punto \(x=0\) e una di \(-1{,}0\) nC nel punto \(x=50\) cm.</p>
+<ul class="req"><li>In quali punti dell’asse \(x\) il potenziale è nullo?</li></ul>
+<details class="ris"><summary>Risultato</summary>In \(x=40\) cm e in \(x=67\) cm.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Serve \(k_0\,\dfrac{4{,}0}{r_1}=k_0\,\dfrac{1{,}0}{r_2}\) (in nC), cioè \(r_1=4\,r_2\): il punto deve essere quattro volte più lontano dalla carica positiva che dalla negativa. A sinistra di \(x=0\) è sempre più vicino alla positiva: nessuna soluzione.</li>
+<li>Tra le due cariche: \(r_1=x\), \(r_2=0{,}50-x\). \(x=4\,(0{,}50-x)\Rightarrow x=0{,}40\) m.</li>
+<li>A destra della carica negativa: \(r_1=x\), \(r_2=x-0{,}50\). \(x=4\,(x-0{,}50)\Rightarrow x=0{,}67\) m.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-5"><div class="head"><span class="n">5</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Ai vertici di un quadrato di lato 10 cm ci sono tre cariche di \(+2{,}0\) nC e una di \(-2{,}0\) nC.</p>
+<ul class="req"><li>Quanto vale il potenziale nel centro del quadrato?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(5{,}1\cdot10^{2}\) V.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Il centro dista da ogni vertice metà della diagonale: \(d=\dfrac{0{,}10\cdot\sqrt2}{2}=0{,}0707\) m.</li>
+<li>Le distanze sono uguali, quindi conta la somma delle cariche: \(+2{,}0+2{,}0+2{,}0-2{,}0=+4{,}0\) nC.</li>
+<li>\(V=8{,}988\cdot10^{9}\cdot\dfrac{4{,}0\cdot10^{-9}}{0{,}0707}=5{,}1\cdot10^{2}\) V.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-6"><div class="head"><span class="n">6</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Due lastre parallele distano 2,0 mm e tra loro c’è una differenza di potenziale di 6,0 V.</p>
+<ul class="req"><li>Quanto vale il campo tra le lastre?</li><li>Che forza subisce un elettrone tra le lastre?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(3{,}0\cdot10^{3}\) V/m; \(4{,}8\cdot10^{-16}\) N.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(E=\dfrac{6{,}0}{2{,}0\cdot10^{-3}}=3{,}0\cdot10^{3}\) V/m.</li>
+<li>\(F=eE=(1{,}602\cdot10^{-19})(3{,}0\cdot10^{3})=4{,}8\cdot10^{-16}\) N, verso la lastra positiva.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-7"><div class="head"><span class="n">7</span><span class="lvl" data-l="livello 2"></span></div>
+<p>In un vecchio televisore a tubo gli elettroni partono quasi fermi e sono accelerati da una differenza di potenziale di 1,0 kV.</p>
+<ul class="req"><li>Con che velocità arrivano allo schermo?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(1{,}9\cdot10^{7}\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>\(K=e\,\Delta V=1{,}0\) keV \(=1{,}602\cdot10^{-16}\) J.</li>
+<li>\(v=\sqrt{\dfrac{2K}{m_e}}=\sqrt{\dfrac{2\cdot1{,}602\cdot10^{-16}}{9{,}11\cdot10^{-31}}}=1{,}9\cdot10^{7}\) m/s, circa il 6% della velocità della luce.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-8"><div class="head"><span class="n">8</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 2"></span></div>
+<ul class="req"><li>Può esserci un punto in cui il campo è nullo ma il potenziale no?</li><li>E un punto in cui il potenziale è nullo ma il campo no?</li></ul>
+<details class="ris"><summary>Risultato</summary>Sì a tutte e due: il punto medio tra due cariche uguali; il punto medio tra due cariche opposte.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Tra due cariche positive uguali, nel punto medio, i campi si annullano, ma i potenziali sono positivi e si sommano.</li>
+<li>Tra una carica positiva e una negativa uguali, nel punto medio, i potenziali si annullano, ma i campi puntano tutti e due verso la carica negativa e si sommano. È l’esempio del paragrafo 3.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-9"><div class="head"><span class="n">9</span><span class="tag pensa">Fermati a pensare</span><span class="lvl" data-l="livello 1"></span></div>
+<p>Sposti una carica di 5,0 nC da un punto a un altro della stessa superficie equipotenziale, seguendo un percorso lungo e tortuoso.</p>
+<ul class="req"><li>Quanto lavoro compie la forza elettrica?</li></ul>
+<details class="ris"><summary>Risultato</summary>Zero.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<p>Il lavoro della forza elettrica dipende solo dai punti di partenza e di arrivo: \(W=-q\,\Delta V\). I due punti hanno lo stesso potenziale, quindi \(\Delta V=0\) e \(W=0\), qualunque sia il percorso.</p>
+</details></div>
+
+<div class="ex" id="e5-10"><div class="head"><span class="n">10</span><span class="lvl" data-l="livello 2"></span></div>
+<p>Un protone parte da fermo da un punto a potenziale +500 V e si muove fino a un punto a potenziale 0 V.</p>
+<ul class="req"><li>Che energia cinetica acquista, in eV e in J?</li><li>Che velocità raggiunge?</li></ul>
+<details class="ris"><summary>Risultato</summary>500 eV, cioè \(8{,}0\cdot10^{-17}\) J; \(3{,}1\cdot10^{5}\) m/s.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Il protone è positivo e va verso il potenziale più basso: perde energia potenziale \(e\cdot500\ \mathrm{V}=500\) eV, che diventa cinetica. \(K=500\cdot1{,}602\cdot10^{-19}=8{,}0\cdot10^{-17}\) J.</li>
+<li>\(v=\sqrt{\dfrac{2K}{m_p}}=\sqrt{\dfrac{2\cdot8{,}01\cdot10^{-17}}{1{,}673\cdot10^{-27}}}=3{,}1\cdot10^{5}\) m/s.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-11"><div class="head"><span class="n">11</span><span class="lvl" data-l="livello 2"></span></div>
+<p>In un campo uniforme di 200 N/C disegni un rettangolo con i lati lunghi, di 30 cm, paralleli al campo e i lati corti, di 10 cm, perpendicolari.</p>
+<ul class="req"><li>Calcola la circuitazione del campo lungo il rettangolo, lato per lato.</li></ul>
+<details class="ris"><summary>Risultato</summary>\(+60\) V, 0, \(-60\) V, 0: in tutto zero.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Lato lungo percorso nel verso del campo: \(\vec E\cdot\Delta\vec l=200\cdot0{,}30=+60\) V.</li>
+<li>Lati corti: il campo è perpendicolare allo spostamento, il prodotto scalare è zero.</li>
+<li>Lato lungo percorso in verso opposto al campo: \(-60\) V.</li>
+<li>Somma: \(60+0-60+0=0\), come previsto per un campo elettrostatico.</li></ol>
+</details></div>
+
+<div class="ex" id="e5-12"><div class="head"><span class="n">12</span><span class="lvl" data-l="livello 3"></span></div>
+<p>Una sfera di raggio 10 cm ha una carica distribuita in modo uniforme sulla superficie. Il potenziale sulla superficie è 900 V.</p>
+<ul class="req"><li>Quanto vale la carica della sfera?</li><li>Quanto vale il campo appena fuori dalla superficie?</li></ul>
+<details class="ris"><summary>Risultato</summary>\(+10\) nC; \(9{,}0\cdot10^{3}\) V/m.</details>
+<details class="sol"><summary>Soluzione svolta</summary>
+<ol><li>Fuori dalla sfera campo e potenziale sono quelli di una carica puntiforme nel centro: sulla superficie \(V=k_0\,\dfrac{Q}{R}\).</li>
+<li>\(Q=\dfrac{VR}{k_0}=\dfrac{900\cdot0{,}10}{8{,}988\cdot10^{9}}=1{,}0\cdot10^{-8}\) C.</li>
+<li>\(E=k_0\,\dfrac{Q}{R^2}=\dfrac{V}{R}=\dfrac{900}{0{,}10}=9{,}0\cdot10^{3}\) V/m.</li></ol>
+</details></div>
+
+<div class="pager"><a href="4-energia-potenziale.html">Indietro: lezione 4, energia potenziale</a><a href="6-conduttori.html">Avanti: lezione 6, conduttori in equilibrio</a></div>
+</main>
+<footer>Fisica per le superiori, unità sull’elettrostatica</footer>
+<script src="../assets/site.js"></script>
+</body>
+</html>
